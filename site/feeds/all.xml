@@ -2,9 +2,51 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://akshit9162.github.io/rayo/feeds/all.xml</id>
   <title>Rayo: changes on the open agentic web</title>
-  <updated>2026-12-11T00:00:00Z</updated>
+  <updated>2026-12-12T00:00:00Z</updated>
   <link rel="self" href="https://akshit9162.github.io/rayo/feeds/all.xml"/>
   <link href="https://akshit9162.github.io/rayo/"/>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/all.xml#2026-12-12-added-https://jeonse-guard.pages.dev/jeonse_guard</id>
+    <title>Added to Rayo: https://jeonse-guard.pages.dev</title>
+    <updated>2026-12-12T00:00:00Z</updated>
+    <link href="https://jeonse-guard.pages.dev/jeonse_guard"/>
+    <summary>jeonse_guard, ranked 170 of 314</summary>
+  </entry>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/all.xml#2026-12-12-added-https://lease-law-desk.pages.dev/korean_lease_law</id>
+    <title>Added to Rayo: https://lease-law-desk.pages.dev</title>
+    <updated>2026-12-12T00:00:00Z</updated>
+    <link href="https://lease-law-desk.pages.dev/korean_lease_law"/>
+    <summary>korean_lease_law, ranked 168 of 314</summary>
+  </entry>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/all.xml#2026-12-12-added-https://mohamed-oda245.github.io/shiftrelay/shiftrelay_handover</id>
+    <title>Added to Rayo: https://mohamed-oda245.github.io</title>
+    <updated>2026-12-12T00:00:00Z</updated>
+    <link href="https://mohamed-oda245.github.io/shiftrelay/shiftrelay_handover"/>
+    <summary>shiftrelay_handover, ranked 236 of 314</summary>
+  </entry>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/all.xml#2026-12-12-added-https://registry-reader.pages.dev/registry_reader</id>
+    <title>Added to Rayo: https://registry-reader.pages.dev</title>
+    <updated>2026-12-12T00:00:00Z</updated>
+    <link href="https://registry-reader.pages.dev/registry_reader"/>
+    <summary>registry_reader, ranked 169 of 314</summary>
+  </entry>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/all.xml#2026-12-12-added-https://seed949.github.io/character-sheet-desk/character_sheet_desk</id>
+    <title>Added to Rayo: https://seed949.github.io</title>
+    <updated>2026-12-12T00:00:00Z</updated>
+    <link href="https://seed949.github.io/character-sheet-desk/character_sheet_desk"/>
+    <summary>character_sheet_desk, ranked 129 of 314</summary>
+  </entry>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/all.xml#2026-12-12-added-https://seed949.github.io/dramadesk/dramadesk</id>
+    <title>Added to Rayo: https://seed949.github.io</title>
+    <updated>2026-12-12T00:00:00Z</updated>
+    <link href="https://seed949.github.io/dramadesk/dramadesk"/>
+    <summary>dramadesk, ranked 136 of 314</summary>
+  </entry>
   <entry>
     <id>https://akshit9162.github.io/rayo/feeds/all.xml#2026-12-11-added-https://luj704209-coder.github.io/eurostudy-oaw-navigator/eurostudy_navigator</id>
     <title>Added to Rayo: https://luj704209-coder.github.io</title>

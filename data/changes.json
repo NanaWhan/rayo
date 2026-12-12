@@ -1,6 +1,48 @@
 {
- "updated": "2026-12-11T19:42:58.933Z",
+ "updated": "2026-12-12T18:22:01.658Z",
  "events": [
+  {
+   "date": "2026-12-12",
+   "origin": "https://jeonse-guard.pages.dev",
+   "kind": "added",
+   "network": "https://jeonse-guard.pages.dev/jeonse_guard",
+   "detail": "jeonse_guard, ranked 170 of 314"
+  },
+  {
+   "date": "2026-12-12",
+   "origin": "https://lease-law-desk.pages.dev",
+   "kind": "added",
+   "network": "https://lease-law-desk.pages.dev/korean_lease_law",
+   "detail": "korean_lease_law, ranked 168 of 314"
+  },
+  {
+   "date": "2026-12-12",
+   "origin": "https://mohamed-oda245.github.io",
+   "kind": "added",
+   "network": "https://mohamed-oda245.github.io/shiftrelay/shiftrelay_handover",
+   "detail": "shiftrelay_handover, ranked 236 of 314"
+  },
+  {
+   "date": "2026-12-12",
+   "origin": "https://registry-reader.pages.dev",
+   "kind": "added",
+   "network": "https://registry-reader.pages.dev/registry_reader",
+   "detail": "registry_reader, ranked 169 of 314"
+  },
+  {
+   "date": "2026-12-12",
+   "origin": "https://seed949.github.io",
+   "kind": "added",
+   "network": "https://seed949.github.io/character-sheet-desk/character_sheet_desk",
+   "detail": "character_sheet_desk, ranked 129 of 314"
+  },
+  {
+   "date": "2026-12-12",
+   "origin": "https://seed949.github.io",
+   "kind": "added",
+   "network": "https://seed949.github.io/dramadesk/dramadesk",
+   "detail": "dramadesk, ranked 136 of 314"
+  },
   {
    "date": "2026-12-11",
    "origin": "https://luj704209-coder.github.io",

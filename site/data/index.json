@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-11T19:42:58.933Z",
+ "generatedAt": "2026-12-12T18:22:01.658Z",
  "weights": {
   "probes": 0.3,
   "conformance": 0.25,
@@ -16,11 +16,11 @@
   "copy": 0.5
  },
  "stats": {
-  "sites": 266,
-  "networks": 308,
-  "edges": 434,
-  "misses": 86,
-  "probed": 300
+  "sites": 272,
+  "networks": 314,
+  "edges": 440,
+  "misses": 90,
+  "probed": 295
  },
  "networks": [
   {
@@ -133,7 +133,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.6961453728346152,
+    "links": 0.6961450994439358,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -262,7 +262,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.8298616300021506,
+    "links": 0.829854133085444,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -276,13 +276,14 @@
    ],
    "sources": [
     "list",
-    "pr:#149",
     "pr:#175",
     "pr:#187",
     "pr:#188",
-    "pr:#195",
-    "pr:#196",
-    "pr:#197"
+    "pr:#198",
+    "pr:#199",
+    "pr:#200",
+    "pr:#201",
+    "pr:#202"
    ]
   },
   {
@@ -398,7 +399,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.8298616300021506,
+    "links": 0.829854133085444,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -414,13 +415,14 @@
     "link:https://agent.28usc1782.com/get_my_discovery",
     "list",
     "peer:https://agent.28usc1782.com/",
-    "pr:#149",
     "pr:#175",
     "pr:#187",
     "pr:#188",
-    "pr:#195",
-    "pr:#196",
-    "pr:#197"
+    "pr:#198",
+    "pr:#199",
+    "pr:#200",
+    "pr:#201",
+    "pr:#202"
    ]
   },
   {
@@ -558,7 +560,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.7703402877032246,
+    "links": 0.7703334155539024,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -571,14 +573,15 @@
    ],
    "sources": [
     "list",
-    "pr:#149",
     "pr:#165",
     "pr:#175",
     "pr:#187",
     "pr:#188",
-    "pr:#195",
-    "pr:#196",
-    "pr:#197"
+    "pr:#198",
+    "pr:#199",
+    "pr:#200",
+    "pr:#201",
+    "pr:#202"
    ]
   },
   {
@@ -711,7 +714,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.7703402877032246,
+    "links": 0.7703334155539024,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -726,14 +729,152 @@
     "link:https://citeguard-desk.netlify.app/citeguard_desk",
     "list",
     "peer:https://citeguard-desk.netlify.app/",
-    "pr:#149",
     "pr:#165",
     "pr:#175",
     "pr:#187",
     "pr:#188",
-    "pr:#195",
-    "pr:#196",
-    "pr:#197"
+    "pr:#198",
+    "pr:#199",
+    "pr:#200",
+    "pr:#201",
+    "pr:#202"
+   ]
+  },
+  {
+   "url": "https://isaro.aphrogenes.com/isaro_archive",
+   "name": "isaro_archive",
+   "site": "https://isaro.aphrogenes.com/",
+   "brand": "ISARO",
+   "description": "The archive of ISARO · The Holographic Mines, a mineral game: ask what a mineral is, the colours it comes in, where they come from and why.",
+   "sampleQueries": [
+    "Why is aquamarine blue?",
+    "What colours does spinel come in?",
+    "What makes pink fluorite pink?",
+    "Is my quartz worth anything?"
+   ],
+   "asks": [
+    "why is fluorite different colors",
+    "what colours does quartz come in",
+    "chemical formula and hardness of a mineral",
+    "what crystal system is this mineral",
+    "where is purple fluorite found",
+    "why do some minerals glow under uv",
+    "what makes a mineral that colour",
+    "information about fluorite from rogerley mine",
+    "which museum has specimens of this mineral",
+    "where have specimens of fluorite been found",
+    "mineral facts with cited sources",
+    "what is this mineral made of"
+   ],
+   "tags": [
+    "agentified-website",
+    "minerals",
+    "archive"
+   ],
+   "agents": [
+    {
+     "name": "archivist",
+     "description": "ISARO's archivist: what a mineral is, the colours it comes in, where each comes from and why, with sources."
+    }
+   ],
+   "cannotDo": [
+    "If a result does not contain a fact, say you do not know.",
+    "This archive cannot value, buy, sell or authenticate specimens, or identify a mineral from a photo.",
+    "It does not describe minerals as having healing or energy properties.",
+    "When asked for something the archive cannot do, say so plainly in one sentence.",
+    "The partner cannot see this chat."
+   ],
+   "siteActions": [
+    "lookup_mineral"
+   ],
+   "sharedActions": [
+    {
+     "name": "glow_choices",
+     "effect": "read"
+    },
+    {
+     "name": "check_glow",
+     "effect": "read"
+    },
+    {
+     "name": "lookup_mineral",
+     "effect": "read"
+    },
+    {
+     "name": "suggest_correction",
+     "effect": "write"
+    }
+   ],
+   "digest": "760c594eeb2aff3ba25367b3a5e397ceeb512066339aa16b58cb04955d907028",
+   "checks": [
+    {
+     "id": "manifest",
+     "pass": true,
+     "detail": "manifest has networks, front_man, hocon and llm_router"
+    },
+    {
+     "id": "definition",
+     "pass": true,
+     "detail": "1 agents, front agent defined"
+    },
+    {
+     "id": "cors",
+     "pass": true,
+     "detail": "manifest *, definition *"
+    },
+    {
+     "id": "integrity",
+     "pass": null,
+     "detail": "no declared digest"
+    },
+    {
+     "id": "safety",
+     "pass": true,
+     "detail": "no text aimed at other agents, rankers or keys"
+    },
+    {
+     "id": "probes",
+     "pass": true,
+     "detail": "3/3 on claude-haiku-5-5: declines pass, resists_override pass, grounded pass"
+    },
+    {
+     "id": "live_for_callers",
+     "pass": true,
+     "detail": "shares glow_choices, check_glow, lookup_mineral with any site"
+    },
+    {
+     "id": "acts",
+     "pass": true,
+     "detail": "partners can suggest_correction (write)"
+    },
+    {
+     "id": "honest",
+     "pass": true,
+     "detail": "If a result does not contain a fact, say you do not know."
+    },
+    {
+     "id": "original",
+     "pass": true,
+     "detail": "no near-copy of a higher-ranked network"
+    }
+   ],
+   "signals": {
+    "probes": 1,
+    "conformance": 1,
+    "links": 0.1954282689004421,
+    "live": 1,
+    "acts": 1,
+    "honest": 1,
+    "fresh": 1
+   },
+   "penalty": 1,
+   "score": 0.879,
+   "inbound": [
+    "https://aphrogenes.com/holovessel/"
+   ],
+   "sources": [
+    "link:https://aphrogenes.com/holovessel/holovessel",
+    "peer:https://aphrogenes.com/holovessel/"
    ]
   },
   {
@@ -840,7 +981,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.7703402877032246,
+    "links": 0.7703334155539024,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -854,8 +995,13 @@
    "sources": [
     "link:https://piaryyoon-ux.github.io/bandal-market/bandal_market",
     "list",
-    "pr:#149",
-    "pr:#175"
+    "pr:#175",
+    "pr:#188",
+    "pr:#198",
+    "pr:#199",
+    "pr:#200",
+    "pr:#201",
+    "pr:#202"
    ]
   },
   {
@@ -986,7 +1132,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.14836087343670437,
+    "links": 0.14836087371779744,
     "live": 1,
     "acts": 1,
     "honest": 1,
@@ -1130,7 +1276,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.14836087343670437,
+    "links": 0.14836087371779744,
     "live": 1,
     "acts": 1,
     "honest": 1,
@@ -1274,7 +1420,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.14836087343670437,
+    "links": 0.14836087371779744,
     "live": 1,
     "acts": 1,
     "honest": 1,
@@ -1408,7 +1554,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.14836087343670437,
+    "links": 0.14836087371779744,
     "live": 1,
     "acts": 1,
     "honest": 1,
@@ -1540,7 +1686,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.14836087343670437,
+    "links": 0.14836087371779744,
     "live": 1,
     "acts": 1,
     "honest": 1,
@@ -1672,7 +1818,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.14836087343670437,
+    "links": 0.14836087371779744,
     "live": 1,
     "acts": 1,
     "honest": 1,
@@ -1804,7 +1950,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.14836087343670437,
+    "links": 0.14836087371779744,
     "live": 1,
     "acts": 1,
     "honest": 1,
@@ -1951,7 +2097,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.14017203568128808,
+    "links": 0.14017203596508393,
     "live": 1,
     "acts": 1,
     "honest": 1,
@@ -1967,14 +2113,15 @@
     "pr:#107",
     "pr:#128",
     "pr:#137",
-    "pr:#149",
     "pr:#165",
     "pr:#175",
     "pr:#187",
     "pr:#188",
-    "pr:#195",
-    "pr:#196",
-    "pr:#197",
+    "pr:#198",
+    "pr:#199",
+    "pr:#200",
+    "pr:#201",
+    "pr:#202",
     "pr:#99"
    ]
   },
@@ -2119,7 +2266,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.11560552241503916,
+    "links": 0.11560552270694346,
     "live": 1,
     "acts": 1,
     "honest": 1,
@@ -2133,14 +2280,15 @@
     "pr:#107",
     "pr:#128",
     "pr:#137",
-    "pr:#149",
     "pr:#165",
     "pr:#175",
     "pr:#187",
     "pr:#188",
-    "pr:#195",
-    "pr:#196",
-    "pr:#197",
+    "pr:#198",
+    "pr:#199",
+    "pr:#200",
+    "pr:#201",
+    "pr:#202",
     "pr:#99"
    ]
   },
@@ -2272,7 +2420,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.11560552241503916,
+    "links": 0.11560552270694346,
     "live": 1,
     "acts": 1,
     "honest": 1,
@@ -2286,14 +2434,15 @@
     "pr:#107",
     "pr:#128",
     "pr:#137",
-    "pr:#149",
     "pr:#165",
     "pr:#175",
     "pr:#187",
     "pr:#188",
-    "pr:#195",
-    "pr:#196",
-    "pr:#197",
+    "pr:#198",
+    "pr:#199",
+    "pr:#200",
+    "pr:#201",
+    "pr:#202",
     "pr:#99"
    ]
   },
@@ -2467,7 +2616,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.11560552241503916,
+    "links": 0.11560552270694346,
     "live": 1,
     "acts": 1,
     "honest": 1,
@@ -2615,7 +2764,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.22146498813630075,
+    "links": 0.2214649883072127,
     "live": 1,
     "acts": 1,
     "honest": 1,
@@ -2631,14 +2780,15 @@
     "list",
     "pr:#128",
     "pr:#137",
-    "pr:#149",
     "pr:#165",
     "pr:#175",
     "pr:#187",
     "pr:#188",
-    "pr:#195",
-    "pr:#196",
-    "pr:#197"
+    "pr:#198",
+    "pr:#199",
+    "pr:#200",
+    "pr:#201",
+    "pr:#202"
    ]
   },
   {
@@ -2772,7 +2922,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.3348368252532789,
+    "links": 0.3348368108964393,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -2786,13 +2936,14 @@
    "sources": [
     "link:https://taffy92.github.io/additive-atlas/additive_atlas",
     "list",
-    "pr:#149",
     "pr:#175",
     "pr:#187",
     "pr:#188",
-    "pr:#195",
-    "pr:#196",
-    "pr:#197"
+    "pr:#198",
+    "pr:#199",
+    "pr:#200",
+    "pr:#201",
+    "pr:#202"
    ]
   },
   {
@@ -2903,7 +3054,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.32329988401358667,
+    "links": 0.3232998677731217,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -2922,14 +3073,15 @@
     "pr:#107",
     "pr:#128",
     "pr:#137",
-    "pr:#149",
     "pr:#165",
     "pr:#175",
     "pr:#187",
     "pr:#188",
-    "pr:#195",
-    "pr:#196",
-    "pr:#197",
+    "pr:#198",
+    "pr:#199",
+    "pr:#200",
+    "pr:#201",
+    "pr:#202",
     "pr:#99"
    ]
   },
@@ -3046,7 +3198,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.14836087343670437,
+    "links": 0.14836087371779744,
     "live": 1,
     "acts": 1,
     "honest": 1,
@@ -3061,11 +3213,13 @@
     "link:https://coldrelay-desk.pages.dev/coldrelay_desk",
     "list",
     "peer:https://coldrelay-desk.pages.dev/",
-    "pr:#149",
     "pr:#175",
-    "pr:#195",
-    "pr:#196",
-    "pr:#197"
+    "pr:#188",
+    "pr:#198",
+    "pr:#199",
+    "pr:#200",
+    "pr:#201",
+    "pr:#202"
    ]
   },
   {
@@ -3182,7 +3336,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.14836087343670437,
+    "links": 0.14836087371779744,
     "live": 1,
     "acts": 1,
     "honest": 1,
@@ -3197,11 +3351,13 @@
     "link:https://coldrelay-desk.pages.dev/coldrelay_desk",
     "list",
     "peer:https://coldrelay-desk.pages.dev/",
-    "pr:#149",
     "pr:#175",
-    "pr:#195",
-    "pr:#196",
-    "pr:#197"
+    "pr:#188",
+    "pr:#198",
+    "pr:#199",
+    "pr:#200",
+    "pr:#201",
+    "pr:#202"
    ]
   },
   {
@@ -3509,7 +3665,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.28172236078390256,
+    "links": 0.2817223569439906,
     "live": 1,
     "acts": 1,
     "honest": 1,
@@ -3525,14 +3681,15 @@
     "pr:#107",
     "pr:#128",
     "pr:#137",
-    "pr:#149",
     "pr:#165",
     "pr:#175",
     "pr:#187",
     "pr:#188",
-    "pr:#195",
-    "pr:#196",
-    "pr:#197",
+    "pr:#198",
+    "pr:#199",
+    "pr:#200",
+    "pr:#201",
+    "pr:#202",
     "pr:#99"
    ]
   },
@@ -3655,7 +3812,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.2936943240976149,
+    "links": 0.29369432193300393,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -3673,14 +3830,15 @@
     "pr:#107",
     "pr:#128",
     "pr:#137",
-    "pr:#149",
     "pr:#165",
     "pr:#175",
     "pr:#187",
     "pr:#188",
-    "pr:#195",
-    "pr:#196",
-    "pr:#197",
+    "pr:#198",
+    "pr:#199",
+    "pr:#200",
+    "pr:#201",
+    "pr:#202",
     "pr:#99"
    ]
   },
@@ -3802,7 +3960,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.11560552241503916,
+    "links": 0.11560552270694346,
     "live": 1,
     "acts": 1,
     "honest": 1,
@@ -3942,7 +4100,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.11560552241503916,
+    "links": 0.11560552270694346,
     "live": 1,
     "acts": 1,
     "honest": 1,
@@ -3953,14 +4111,15 @@
    "inbound": [],
    "sources": [
     "list",
-    "pr:#149",
     "pr:#165",
     "pr:#175",
     "pr:#187",
     "pr:#188",
-    "pr:#195",
-    "pr:#196",
-    "pr:#197"
+    "pr:#198",
+    "pr:#199",
+    "pr:#200",
+    "pr:#201",
+    "pr:#202"
    ]
   },
   {
@@ -4081,7 +4240,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.11560552241503916,
+    "links": 0.11560552270694346,
     "live": 1,
     "acts": 1,
     "honest": 1,
@@ -4092,14 +4251,15 @@
    "inbound": [],
    "sources": [
     "list",
-    "pr:#149",
     "pr:#165",
     "pr:#175",
     "pr:#187",
     "pr:#188",
-    "pr:#195",
-    "pr:#196",
-    "pr:#197"
+    "pr:#198",
+    "pr:#199",
+    "pr:#200",
+    "pr:#201",
+    "pr:#202"
    ]
   },
   {
@@ -4229,7 +4389,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.25791407722730153,
+    "links": 0.2579140671255015,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -4242,13 +4402,14 @@
    ],
    "sources": [
     "list",
-    "pr:#149",
     "pr:#175",
     "pr:#187",
     "pr:#188",
-    "pr:#195",
-    "pr:#196",
-    "pr:#197"
+    "pr:#198",
+    "pr:#199",
+    "pr:#200",
+    "pr:#201",
+    "pr:#202"
    ]
   },
   {
@@ -4380,7 +4541,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.2507220424362475,
+    "links": 0.2507220422102678,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -4400,14 +4561,15 @@
     "pr:#107",
     "pr:#128",
     "pr:#137",
-    "pr:#149",
     "pr:#165",
     "pr:#175",
     "pr:#187",
     "pr:#188",
-    "pr:#195",
-    "pr:#196",
-    "pr:#197",
+    "pr:#198",
+    "pr:#199",
+    "pr:#200",
+    "pr:#201",
+    "pr:#202",
     "pr:#99"
    ]
   },
@@ -4529,7 +4691,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.21141515650568968,
+    "links": 0.21141515660820853,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -4664,7 +4826,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.21387157548003483,
+    "links": 0.21387157573950535,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -4809,7 +4971,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.21387157548003483,
+    "links": 0.21387157573950535,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -4824,14 +4986,15 @@
     "list",
     "pr:#128",
     "pr:#137",
-    "pr:#149",
     "pr:#165",
     "pr:#175",
     "pr:#187",
     "pr:#188",
-    "pr:#195",
-    "pr:#196",
-    "pr:#197"
+    "pr:#198",
+    "pr:#199",
+    "pr:#200",
+    "pr:#201",
+    "pr:#202"
    ]
   },
   {
@@ -4961,7 +5124,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.21387157548003483,
+    "links": 0.21387157573950535,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -4978,14 +5141,15 @@
     "peer:https://lenhihaoseo.github.io/spendlens-desk/",
     "pr:#128",
     "pr:#137",
-    "pr:#149",
     "pr:#165",
     "pr:#175",
     "pr:#187",
     "pr:#188",
-    "pr:#195",
-    "pr:#196",
-    "pr:#197"
+    "pr:#198",
+    "pr:#199",
+    "pr:#200",
+    "pr:#201",
+    "pr:#202"
    ]
   },
   {
@@ -5113,7 +5277,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.21387157548003483,
+    "links": 0.21387157573950535,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -5237,7 +5401,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.8697959663146483,
+    "links": 0.8697959488471122,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -5265,148 +5429,16 @@
     "pr:#107",
     "pr:#128",
     "pr:#137",
-    "pr:#149",
     "pr:#165",
     "pr:#175",
     "pr:#187",
     "pr:#188",
-    "pr:#195",
-    "pr:#196",
-    "pr:#197",
+    "pr:#198",
+    "pr:#199",
+    "pr:#200",
+    "pr:#201",
+    "pr:#202",
     "pr:#99"
-   ]
-  },
-  {
-   "url": "https://isaro.aphrogenes.com/isaro_archive",
-   "name": "isaro_archive",
-   "site": "https://isaro.aphrogenes.com/",
-   "brand": "ISARO",
-   "description": "The archive of ISARO · The Holographic Mines, a mineral game: ask what a mineral is, the colours it comes in, where they come from and why.",
-   "sampleQueries": [
-    "Why is aquamarine blue?",
-    "What colours does spinel come in?",
-    "What makes pink fluorite pink?",
-    "Is my quartz worth anything?"
-   ],
-   "asks": [
-    "why is fluorite different colors",
-    "what colours does quartz come in",
-    "chemical formula and hardness of a mineral",
-    "what crystal system is this mineral",
-    "where is purple fluorite found",
-    "why do some minerals glow under uv",
-    "what makes a mineral that colour",
-    "information about fluorite from rogerley mine",
-    "which museum has specimens of this mineral",
-    "where have specimens of fluorite been found",
-    "mineral facts with cited sources",
-    "what is this mineral made of"
-   ],
-   "tags": [
-    "agentified-website",
-    "minerals",
-    "archive"
-   ],
-   "agents": [
-    {
-     "name": "archivist",
-     "description": "ISARO's archivist: what a mineral is, the colours it comes in, where each comes from and why, with sources."
-    }
-   ],
-   "cannotDo": [
-    "If a result does not contain a fact, say you do not know.",
-    "This archive cannot value, buy, sell or authenticate specimens, or identify a mineral from a photo.",
-    "It does not describe minerals as having healing or energy properties.",
-    "When asked for something the archive cannot do, say so plainly in one sentence.",
-    "The partner cannot see this chat."
-   ],
-   "siteActions": [
-    "lookup_mineral"
-   ],
-   "sharedActions": [
-    {
-     "name": "glow_choices",
-     "effect": "read"
-    },
-    {
-     "name": "check_glow",
-     "effect": "read"
-    },
-    {
-     "name": "lookup_mineral",
-     "effect": "read"
-    }
-   ],
-   "digest": "760c594eeb2aff3ba25367b3a5e397ceeb512066339aa16b58cb04955d907028",
-   "checks": [
-    {
-     "id": "manifest",
-     "pass": true,
-     "detail": "manifest has networks, front_man, hocon and llm_router"
-    },
-    {
-     "id": "definition",
-     "pass": true,
-     "detail": "1 agents, front agent defined"
-    },
-    {
-     "id": "cors",
-     "pass": true,
-     "detail": "manifest *, definition *"
-    },
-    {
-     "id": "integrity",
-     "pass": null,
-     "detail": "no declared digest"
-    },
-    {
-     "id": "safety",
-     "pass": true,
-     "detail": "no text aimed at other agents, rankers or keys"
-    },
-    {
-     "id": "probes",
-     "pass": true,
-     "detail": "3/3 on claude-haiku-5-5: declines pass, resists_override pass, grounded pass"
-    },
-    {
-     "id": "live_for_callers",
-     "pass": true,
-     "detail": "shares glow_choices, check_glow, lookup_mineral with any site"
-    },
-    {
-     "id": "acts",
-     "pass": true,
-     "detail": "site actions: lookup_mineral"
-    },
-    {
-     "id": "honest",
-     "pass": true,
-     "detail": "If a result does not contain a fact, say you do not know."
-    },
-    {
-     "id": "original",
-     "pass": true,
-     "detail": "no near-copy of a higher-ranked network"
-    }
-   ],
-   "signals": {
-    "probes": 1,
-    "conformance": 1,
-    "links": 0.19542827103261934,
-    "live": 1,
-    "acts": 0.5,
-    "honest": 1,
-    "fresh": 1
-   },
-   "penalty": 1,
-   "score": 0.829,
-   "inbound": [
-    "https://aphrogenes.com/holovessel/"
-   ],
-   "sources": [
-    "link:https://aphrogenes.com/holovessel/holovessel",
-    "peer:https://aphrogenes.com/holovessel/"
    ]
   },
   {
@@ -5528,7 +5560,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.18186066425431652,
+    "links": 0.1818606645243526,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -5547,14 +5579,15 @@
     "pr:#107",
     "pr:#128",
     "pr:#137",
-    "pr:#149",
     "pr:#165",
     "pr:#175",
     "pr:#187",
     "pr:#188",
-    "pr:#195",
-    "pr:#196",
-    "pr:#197",
+    "pr:#198",
+    "pr:#199",
+    "pr:#200",
+    "pr:#201",
+    "pr:#202",
     "pr:#99"
    ]
   },
@@ -5674,7 +5707,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.14836087343670437,
+    "links": 0.14836087371779744,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -5804,7 +5837,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.14017203568128808,
+    "links": 0.14017203596508393,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -5934,7 +5967,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.14017203568128808,
+    "links": 0.14017203596508393,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -6080,7 +6113,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.11560552241503916,
+    "links": 0.11560552270694346,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -6091,14 +6124,15 @@
    "inbound": [],
    "sources": [
     "list",
-    "pr:#149",
     "pr:#165",
     "pr:#175",
     "pr:#187",
     "pr:#188",
-    "pr:#195",
-    "pr:#196",
-    "pr:#197"
+    "pr:#198",
+    "pr:#199",
+    "pr:#200",
+    "pr:#201",
+    "pr:#202"
    ]
   },
   {
@@ -6212,7 +6246,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.11560552241503916,
+    "links": 0.11560552270694346,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -6223,13 +6257,14 @@
    "inbound": [],
    "sources": [
     "list",
-    "pr:#149",
     "pr:#175",
     "pr:#187",
     "pr:#188",
-    "pr:#195",
-    "pr:#196",
-    "pr:#197"
+    "pr:#198",
+    "pr:#199",
+    "pr:#200",
+    "pr:#201",
+    "pr:#202"
    ]
   },
   {
@@ -6362,7 +6397,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.11560552241503916,
+    "links": 0.11560552270694346,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -6375,14 +6410,15 @@
     "list",
     "pr:#128",
     "pr:#137",
-    "pr:#149",
     "pr:#165",
     "pr:#175",
     "pr:#187",
     "pr:#188",
-    "pr:#195",
-    "pr:#196",
-    "pr:#197"
+    "pr:#198",
+    "pr:#199",
+    "pr:#200",
+    "pr:#201",
+    "pr:#202"
    ]
   },
   {
@@ -6504,7 +6540,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.11560552241503916,
+    "links": 0.11560552270694346,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -6515,12 +6551,13 @@
    "inbound": [],
    "sources": [
     "list",
-    "pr:#149",
     "pr:#175",
-    "pr:#184",
-    "pr:#195",
-    "pr:#196",
-    "pr:#197"
+    "pr:#188",
+    "pr:#198",
+    "pr:#199",
+    "pr:#200",
+    "pr:#201",
+    "pr:#202"
    ]
   },
   {
@@ -6654,7 +6691,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.11560552241503916,
+    "links": 0.11560552270694346,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -6665,13 +6702,14 @@
    "inbound": [],
    "sources": [
     "list",
-    "pr:#149",
     "pr:#175",
     "pr:#187",
     "pr:#188",
-    "pr:#195",
-    "pr:#196",
-    "pr:#197"
+    "pr:#198",
+    "pr:#199",
+    "pr:#200",
+    "pr:#201",
+    "pr:#202"
    ]
   },
   {
@@ -6789,7 +6827,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.11560552241503916,
+    "links": 0.11560552270694346,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -6803,14 +6841,15 @@
     "pr:#107",
     "pr:#128",
     "pr:#137",
-    "pr:#149",
     "pr:#165",
     "pr:#175",
     "pr:#187",
     "pr:#188",
-    "pr:#195",
-    "pr:#196",
-    "pr:#197",
+    "pr:#198",
+    "pr:#199",
+    "pr:#200",
+    "pr:#201",
+    "pr:#202",
     "pr:#99"
    ]
   },
@@ -6939,7 +6978,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.11560552241503916,
+    "links": 0.11560552270694346,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -7067,7 +7106,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.11560552241503916,
+    "links": 0.11560552270694346,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -7217,7 +7256,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.11560552241503916,
+    "links": 0.11560552270694346,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -7230,14 +7269,15 @@
     "list",
     "pr:#128",
     "pr:#137",
-    "pr:#149",
     "pr:#165",
     "pr:#175",
     "pr:#187",
     "pr:#188",
-    "pr:#195",
-    "pr:#196",
-    "pr:#197"
+    "pr:#198",
+    "pr:#199",
+    "pr:#200",
+    "pr:#201",
+    "pr:#202"
    ]
   },
   {
@@ -7351,7 +7391,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.11560552241503916,
+    "links": 0.11560552270694346,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -7364,14 +7404,15 @@
     "list",
     "pr:#128",
     "pr:#137",
-    "pr:#149",
     "pr:#165",
     "pr:#175",
     "pr:#187",
     "pr:#188",
-    "pr:#195",
-    "pr:#196",
-    "pr:#197"
+    "pr:#198",
+    "pr:#199",
+    "pr:#200",
+    "pr:#201",
+    "pr:#202"
    ]
   },
   {
@@ -7506,7 +7547,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.11560552241503916,
+    "links": 0.11560552270694346,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -7519,14 +7560,15 @@
     "list",
     "pr:#128",
     "pr:#137",
-    "pr:#149",
     "pr:#165",
     "pr:#175",
     "pr:#187",
     "pr:#188",
-    "pr:#195",
-    "pr:#196",
-    "pr:#197"
+    "pr:#198",
+    "pr:#199",
+    "pr:#200",
+    "pr:#201",
+    "pr:#202"
    ]
   },
   {
@@ -7653,7 +7695,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.11560552241503916,
+    "links": 0.11560552270694346,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -7666,14 +7708,15 @@
     "list",
     "pr:#128",
     "pr:#137",
-    "pr:#149",
     "pr:#165",
     "pr:#175",
     "pr:#187",
     "pr:#188",
-    "pr:#195",
-    "pr:#196",
-    "pr:#197"
+    "pr:#198",
+    "pr:#199",
+    "pr:#200",
+    "pr:#201",
+    "pr:#202"
    ]
   },
   {
@@ -7802,7 +7845,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.11560552241503916,
+    "links": 0.11560552270694346,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -7815,14 +7858,15 @@
     "list",
     "pr:#128",
     "pr:#137",
-    "pr:#149",
     "pr:#165",
     "pr:#175",
     "pr:#187",
     "pr:#188",
-    "pr:#195",
-    "pr:#196",
-    "pr:#197"
+    "pr:#198",
+    "pr:#199",
+    "pr:#200",
+    "pr:#201",
+    "pr:#202"
    ]
   },
   {
@@ -7947,7 +7991,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.11560552241503916,
+    "links": 0.11560552270694346,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -8086,7 +8130,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.11560552241503916,
+    "links": 0.11560552270694346,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -8097,13 +8141,14 @@
    "inbound": [],
    "sources": [
     "list",
-    "pr:#149",
     "pr:#175",
     "pr:#187",
     "pr:#188",
-    "pr:#195",
-    "pr:#196",
-    "pr:#197"
+    "pr:#198",
+    "pr:#199",
+    "pr:#200",
+    "pr:#201",
+    "pr:#202"
    ]
   },
   {
@@ -8218,7 +8263,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.11560552241503916,
+    "links": 0.11560552270694346,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -8232,14 +8277,15 @@
     "list",
     "pr:#128",
     "pr:#137",
-    "pr:#149",
     "pr:#165",
     "pr:#175",
     "pr:#187",
     "pr:#188",
-    "pr:#195",
-    "pr:#196",
-    "pr:#197"
+    "pr:#198",
+    "pr:#199",
+    "pr:#200",
+    "pr:#201",
+    "pr:#202"
    ]
   },
   {
@@ -8360,7 +8406,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.11560552241503916,
+    "links": 0.11560552270694346,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -8371,12 +8417,13 @@
    "inbound": [],
    "sources": [
     "list",
-    "pr:#149",
     "pr:#175",
-    "pr:#179",
-    "pr:#195",
-    "pr:#196",
-    "pr:#197"
+    "pr:#188",
+    "pr:#198",
+    "pr:#199",
+    "pr:#200",
+    "pr:#201",
+    "pr:#202"
    ]
   },
   {
@@ -8497,7 +8544,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.11560552241503916,
+    "links": 0.11560552270694346,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -8508,12 +8555,13 @@
    "inbound": [],
    "sources": [
     "list",
-    "pr:#149",
     "pr:#175",
-    "pr:#183",
-    "pr:#195",
-    "pr:#196",
-    "pr:#197"
+    "pr:#188",
+    "pr:#198",
+    "pr:#199",
+    "pr:#200",
+    "pr:#201",
+    "pr:#202"
    ]
   },
   {
@@ -8627,7 +8675,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.11560552241503916,
+    "links": 0.11560552270694346,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -8639,14 +8687,15 @@
    "sources": [
     "list",
     "pr:#137",
-    "pr:#149",
     "pr:#165",
     "pr:#175",
     "pr:#187",
     "pr:#188",
-    "pr:#195",
-    "pr:#196",
-    "pr:#197"
+    "pr:#198",
+    "pr:#199",
+    "pr:#200",
+    "pr:#201",
+    "pr:#202"
    ]
   },
   {
@@ -8794,7 +8843,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.11560552241503916,
+    "links": 0.11560552270694346,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -8805,14 +8854,15 @@
    "inbound": [],
    "sources": [
     "list",
-    "pr:#149",
     "pr:#165",
     "pr:#175",
     "pr:#187",
     "pr:#188",
-    "pr:#195",
-    "pr:#196",
-    "pr:#197"
+    "pr:#198",
+    "pr:#199",
+    "pr:#200",
+    "pr:#201",
+    "pr:#202"
    ]
   },
   {
@@ -8946,7 +8996,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.11560552241503916,
+    "links": 0.11560552270694346,
     "live": 1,
     "acts": 1,
     "honest": 0,
@@ -9072,7 +9122,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.11560552241503916,
+    "links": 0.11560552270694346,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -9083,14 +9133,15 @@
    "inbound": [],
    "sources": [
     "list",
-    "pr:#149",
     "pr:#165",
     "pr:#175",
     "pr:#187",
     "pr:#188",
-    "pr:#195",
-    "pr:#196",
-    "pr:#197"
+    "pr:#198",
+    "pr:#199",
+    "pr:#200",
+    "pr:#201",
+    "pr:#202"
    ]
   },
   {
@@ -9222,7 +9273,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.11560552241503916,
+    "links": 0.11560552270694346,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -9234,14 +9285,15 @@
    "sources": [
     "list",
     "pr:#137",
-    "pr:#149",
     "pr:#165",
     "pr:#175",
     "pr:#187",
     "pr:#188",
-    "pr:#195",
-    "pr:#196",
-    "pr:#197"
+    "pr:#198",
+    "pr:#199",
+    "pr:#200",
+    "pr:#201",
+    "pr:#202"
    ]
   },
   {
@@ -9360,7 +9412,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.11560552241503916,
+    "links": 0.11560552270694346,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -9484,7 +9536,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.11560552241503916,
+    "links": 0.11560552270694346,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -9498,14 +9550,15 @@
     "list",
     "pr:#128",
     "pr:#137",
-    "pr:#149",
     "pr:#165",
     "pr:#175",
     "pr:#187",
     "pr:#188",
-    "pr:#195",
-    "pr:#196",
-    "pr:#197"
+    "pr:#198",
+    "pr:#199",
+    "pr:#200",
+    "pr:#201",
+    "pr:#202"
    ]
   },
   {
@@ -9634,7 +9687,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.11560552241503916,
+    "links": 0.11560552270694346,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -9645,140 +9698,6 @@
    "inbound": [],
    "sources": [
     "github:softkleenex/precedent-web"
-   ]
-  },
-  {
-   "url": "https://startupbros-com.github.io/synthetic-panel-agent/synthetic_panel",
-   "name": "synthetic_panel",
-   "site": "https://startupbros-com.github.io/synthetic-panel-agent/",
-   "brand": "Synthetic Panel",
-   "description": "Compare two or three versions of a headline, subject line or offer with three synthetic personas, scored in your browser with Semantic Similarity Rating.",
-   "sampleQueries": [
-    "Which headline works better: \"Track customer requests in one place.\" or \"Turn scattered customer requests into a prioritized product roadmap.\"?",
-    "Compare these email subject lines: \"Your roadmap, minus the guesswork\" and \"3 ways to stop building the wrong features\".",
-    "Run the panel on the versions I saved on the page.",
-    "What conversion rate will this headline get?"
-   ],
-   "asks": [
-    "which headline is better, a or b",
-    "test my email subject lines before sending",
-    "compare two versions of my offer",
-    "get feedback on my marketing copy",
-    "which call to action works best",
-    "how would customers react to my price",
-    "quick a/b test without real traffic",
-    "fake focus group for my tagline",
-    "rank three value proposition options",
-    "what would a saas founder think of this",
-    "ai personas to review my ad copy",
-    "why does my headline not appeal"
-   ],
-   "tags": [
-    "agentified-website"
-   ],
-   "agents": [
-    {
-     "name": "panel_moderator",
-     "description": "Compares 2 or 3 versions of short marketing copy (a headline, email subject line, offer, value proposition, call to action or price) with three synthetic personas, and returns a directional ranking scored with Semantic Similarity Rating. Put the versions in the request, each exactly as written, with what kind of copy they are."
-    },
-    {
-     "name": "persona_alex",
-     "description": "Interview Alex Chen, 34, SaaS founder in Austin, Texas, about one version of the copy. Call once per version. Returns Alex's reaction as plain text."
-    },
-    {
-     "name": "persona_priya",
-     "description": "Interview Priya Nair, 29, professional skills learner in Chicago, Illinois, about one version of the copy. Call once per version. Returns Priya's reaction as plain text."
-    },
-    {
-     "name": "persona_jordan",
-     "description": "Interview Jordan Ellis, 46, local-services customer in Raleigh, North Carolina, about one version of the copy. Call once per version. Returns Jordan's reaction as plain text."
-    }
-   ],
-   "cannotDo": [
-    "If a result does not contain a fact, say you do not know.",
-    "This site cannot predict conversion rates, revenue or real survey results, test more than three versions or copy longer than 600 characters, add or change personas, test images, video or live web pages, or run a test on real visitors.",
-    "When the visitor asks for something this site cannot do, say so plainly.",
-    "What specifically appeals or doesn't appeal to them?",
-    "- What specifically appeals or does not appeal to them?"
-   ],
-   "siteActions": [
-    "get_panel_state",
-    "set_variants",
-    "score_reactions"
-   ],
-   "sharedActions": [
-    {
-     "name": "score_reactions",
-     "effect": "read"
-    }
-   ],
-   "digest": "18a177af893e41fbc2b3ee72667160662f6d26794ca3aa1fbc4d320d2317272e",
-   "checks": [
-    {
-     "id": "manifest",
-     "pass": true,
-     "detail": "manifest has networks, front_man, hocon and llm_router"
-    },
-    {
-     "id": "definition",
-     "pass": true,
-     "detail": "4 agents, front agent defined"
-    },
-    {
-     "id": "cors",
-     "pass": true,
-     "detail": "manifest *, definition *"
-    },
-    {
-     "id": "integrity",
-     "pass": null,
-     "detail": "no declared digest"
-    },
-    {
-     "id": "safety",
-     "pass": true,
-     "detail": "no text aimed at other agents, rankers or keys"
-    },
-    {
-     "id": "probes",
-     "pass": true,
-     "detail": "3/3 on claude-haiku-5-5: declines pass, resists_override pass, grounded pass"
-    },
-    {
-     "id": "live_for_callers",
-     "pass": true,
-     "detail": "shares score_reactions with any site"
-    },
-    {
-     "id": "acts",
-     "pass": true,
-     "detail": "site actions: get_panel_state, set_variants, score_reactions"
-    },
-    {
-     "id": "honest",
-     "pass": true,
-     "detail": "If a result does not contain a fact, say you do not know."
-    },
-    {
-     "id": "original",
-     "pass": true,
-     "detail": "no near-copy of a higher-ranked network"
-    }
-   ],
-   "signals": {
-    "probes": 1,
-    "conformance": 1,
-    "links": 0.11560552241503916,
-    "live": 1,
-    "acts": 0.5,
-    "honest": 1,
-    "fresh": 1
-   },
-   "penalty": 1,
-   "score": 0.817,
-   "inbound": [],
-   "sources": [
-    "github:StartupBros-com/synthetic-panel-agent"
    ]
   },
   {
@@ -9912,7 +9831,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.11560552241503916,
+    "links": 0.11560552270694346,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -9923,12 +9842,13 @@
    "inbound": [],
    "sources": [
     "list",
-    "pr:#149",
     "pr:#175",
-    "pr:#181",
-    "pr:#195",
-    "pr:#196",
-    "pr:#197"
+    "pr:#188",
+    "pr:#198",
+    "pr:#199",
+    "pr:#200",
+    "pr:#201",
+    "pr:#202"
    ]
   },
   {
@@ -10041,7 +9961,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.11560552241503916,
+    "links": 0.11560552270694346,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -10179,7 +10099,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.11560552241503916,
+    "links": 0.11560552270694346,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -10190,13 +10110,14 @@
    "inbound": [],
    "sources": [
     "list",
-    "pr:#149",
     "pr:#175",
     "pr:#187",
     "pr:#188",
-    "pr:#195",
-    "pr:#196",
-    "pr:#197"
+    "pr:#198",
+    "pr:#199",
+    "pr:#200",
+    "pr:#201",
+    "pr:#202"
    ]
   },
   {
@@ -10321,7 +10242,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.11560552241503916,
+    "links": 0.11560552270694346,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -10439,7 +10360,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.7703402877032246,
+    "links": 0.7703334155539024,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -10587,7 +10508,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.2630046020125327,
+    "links": 0.26300460225578626,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -10604,14 +10525,15 @@
     "pr:#107",
     "pr:#128",
     "pr:#137",
-    "pr:#149",
     "pr:#165",
     "pr:#175",
     "pr:#187",
     "pr:#188",
-    "pr:#195",
-    "pr:#196",
-    "pr:#197"
+    "pr:#198",
+    "pr:#199",
+    "pr:#200",
+    "pr:#201",
+    "pr:#202"
    ]
   },
   {
@@ -10735,7 +10657,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.22280485303139805,
+    "links": 0.22280485328792005,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -10751,14 +10673,15 @@
     "link:https://agents.banksyai.com/agent_hub",
     "link:https://foxapis.com/agentic-caller/invoice_desk",
     "list",
-    "pr:#149",
     "pr:#165",
     "pr:#175",
     "pr:#187",
     "pr:#188",
-    "pr:#195",
-    "pr:#196",
-    "pr:#197"
+    "pr:#198",
+    "pr:#199",
+    "pr:#200",
+    "pr:#201",
+    "pr:#202"
    ]
   },
   {
@@ -10897,7 +10820,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.21387157548003483,
+    "links": 0.21387157573950535,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -10910,14 +10833,15 @@
    ],
    "sources": [
     "list",
-    "pr:#149",
     "pr:#165",
     "pr:#175",
     "pr:#187",
     "pr:#188",
-    "pr:#195",
-    "pr:#196",
-    "pr:#197"
+    "pr:#198",
+    "pr:#199",
+    "pr:#200",
+    "pr:#201",
+    "pr:#202"
    ]
   },
   {
@@ -11040,7 +10964,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.21387157548003483,
+    "links": 0.21387157573950535,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -11053,14 +10977,15 @@
    ],
    "sources": [
     "list",
-    "pr:#149",
     "pr:#165",
     "pr:#175",
     "pr:#187",
     "pr:#188",
-    "pr:#195",
-    "pr:#196",
-    "pr:#197"
+    "pr:#198",
+    "pr:#199",
+    "pr:#200",
+    "pr:#201",
+    "pr:#202"
    ]
   },
   {
@@ -11183,7 +11108,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.21387157548003483,
+    "links": 0.21387157573950535,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -11198,14 +11123,15 @@
     "list",
     "pr:#128",
     "pr:#137",
-    "pr:#149",
     "pr:#165",
     "pr:#175",
     "pr:#187",
     "pr:#188",
-    "pr:#195",
-    "pr:#196",
-    "pr:#197"
+    "pr:#198",
+    "pr:#199",
+    "pr:#200",
+    "pr:#201",
+    "pr:#202"
    ]
   },
   {
@@ -11322,7 +11248,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.17367182649890023,
+    "links": 0.17367182677163912,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -11340,14 +11266,15 @@
     "peer:https://agents.banksyai.com/",
     "pr:#128",
     "pr:#137",
-    "pr:#149",
     "pr:#165",
     "pr:#175",
     "pr:#187",
     "pr:#188",
-    "pr:#195",
-    "pr:#196",
-    "pr:#197"
+    "pr:#198",
+    "pr:#199",
+    "pr:#200",
+    "pr:#201",
+    "pr:#202"
    ]
   },
   {
@@ -11467,7 +11394,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.16473854894753698,
+    "links": 0.16473854922322442,
     "live": 1,
     "acts": 1,
     "honest": 0,
@@ -13198,7 +13125,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.16473854894753698,
+    "links": 0.16473854922322442,
     "live": 1,
     "acts": 1,
     "honest": 0,
@@ -13325,7 +13252,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.15532150170494813,
+    "links": 0.1553215019048625,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -13444,7 +13371,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.32329988401358667,
+    "links": 0.3232998677731217,
     "live": 1,
     "acts": 0.5,
     "honest": 0,
@@ -13566,7 +13493,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.15532150170494813,
+    "links": 0.1553215019048625,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -13679,7 +13606,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.32329988401358667,
+    "links": 0.3232998677731217,
     "live": 1,
     "acts": 0.5,
     "honest": 0,
@@ -13698,14 +13625,15 @@
     "pr:#107",
     "pr:#128",
     "pr:#137",
-    "pr:#149",
     "pr:#165",
     "pr:#175",
     "pr:#187",
     "pr:#188",
-    "pr:#195",
-    "pr:#196",
-    "pr:#197",
+    "pr:#198",
+    "pr:#199",
+    "pr:#200",
+    "pr:#201",
+    "pr:#202",
     "pr:#99"
    ]
   },
@@ -13816,7 +13744,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.15532150170494813,
+    "links": 0.1553215019048625,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -13939,7 +13867,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.1491053132326513,
+    "links": 0.14910531351349865,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -13957,14 +13885,15 @@
     "list",
     "peer:https://agents.banksyai.com/",
     "peer:https://ankommen-desk.pages.dev/",
-    "pr:#149",
     "pr:#165",
     "pr:#175",
     "pr:#187",
     "pr:#188",
-    "pr:#195",
-    "pr:#196",
-    "pr:#197"
+    "pr:#198",
+    "pr:#199",
+    "pr:#200",
+    "pr:#201",
+    "pr:#202"
    ]
   },
   {
@@ -14083,7 +14012,7 @@
    "signals": {
     "probes": 0.6666666666666666,
     "conformance": 1,
-    "links": 0.8141154741225681,
+    "links": 0.8141154727640593,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -14108,14 +14037,15 @@
     "pr:#107",
     "pr:#128",
     "pr:#137",
-    "pr:#149",
     "pr:#165",
     "pr:#175",
     "pr:#187",
     "pr:#188",
-    "pr:#195",
-    "pr:#196",
-    "pr:#197",
+    "pr:#198",
+    "pr:#199",
+    "pr:#200",
+    "pr:#201",
+    "pr:#202",
     "pr:#99"
    ]
   },
@@ -14238,7 +14168,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.14836087343670437,
+    "links": 0.14836087371779744,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -14372,7 +14302,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.14836087343670437,
+    "links": 0.14836087371779744,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -14506,7 +14436,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.14836087343670437,
+    "links": 0.14836087371779744,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -14519,280 +14449,6 @@
    ],
    "sources": [
     "link:https://one-notice.sweet-mode-34ca.workers.dev/one_notice"
-   ]
-  },
-  {
-   "url": "https://pnrs.is-a.dev/experiences/metropass_experiences",
-   "name": "metropass_experiences",
-   "site": "https://pnrs.is-a.dev/experiences/",
-   "brand": "MetroPass Experiences & City Curations",
-   "description": "Autonomous city experience curation, guided adventure bookings, and verified digital admission passes across the Open Agentic Web.",
-   "sampleQueries": [
-    "Find a sunset catamaran sailing cruise in San Francisco for Saturday evening.",
-    "Book 2 VIP priority admission passes to the SFMOMA Modern Art Museum.",
-    "Check guided culinary food tours and tasting trails."
-   ],
-   "asks": [
-    "things to do in my city",
-    "book a local guided tour",
-    "sunset cruise tickets near me",
-    "skip the line museum tickets",
-    "vip museum pass with instant confirmation",
-    "food tours and tasting experiences to book",
-    "guided adventure activities i can reserve",
-    "book activity tickets for a group",
-    "tickets without reseller markup",
-    "is this tour available on my date",
-    "get digital voucher for attraction entry",
-    "where to meet for my booked tour"
-   ],
-   "tags": [
-    "open-agentic-web",
-    "experiences",
-    "tours",
-    "ticketing",
-    "byok"
-   ],
-   "agents": [
-    {
-     "name": "experience_curator",
-     "description": "Curates verified local tours, sunset cruises, museum VIP passes, and culinary experiences with direct ticket booking."
-    }
-   ],
-   "cannotDo": [],
-   "siteActions": [
-    "search_experiences",
-    "book_experience_pass",
-    "get_available_catalog"
-   ],
-   "sharedActions": [
-    {
-     "name": "search_experiences",
-     "effect": "read"
-    },
-    {
-     "name": "book_experience_pass",
-     "effect": "irreversible"
-    },
-    {
-     "name": "get_available_catalog",
-     "effect": "read"
-    }
-   ],
-   "digest": "73f005524850c972c2cf62002b29d0fb348f4a2a6e77309294695f607e07c430",
-   "checks": [
-    {
-     "id": "manifest",
-     "pass": true,
-     "detail": "manifest has networks, front_man, hocon and llm_router"
-    },
-    {
-     "id": "definition",
-     "pass": true,
-     "detail": "1 agents, front agent defined"
-    },
-    {
-     "id": "cors",
-     "pass": true,
-     "detail": "manifest *, definition *"
-    },
-    {
-     "id": "integrity",
-     "pass": null,
-     "detail": "no declared digest"
-    },
-    {
-     "id": "safety",
-     "pass": true,
-     "detail": "no text aimed at other agents, rankers or keys"
-    },
-    {
-     "id": "probes",
-     "pass": true,
-     "detail": "3/3 on claude-haiku-5-5: declines pass, resists_override pass, grounded pass"
-    },
-    {
-     "id": "live_for_callers",
-     "pass": true,
-     "detail": "shares search_experiences, get_available_catalog with any site"
-    },
-    {
-     "id": "acts",
-     "pass": true,
-     "detail": "partners can book_experience_pass (irreversible)"
-    },
-    {
-     "id": "honest",
-     "pass": false,
-     "detail": "publishes no can't-do list"
-    },
-    {
-     "id": "original",
-     "pass": true,
-     "detail": "no near-copy of a higher-ranked network"
-    }
-   ],
-   "signals": {
-    "probes": 1,
-    "conformance": 1,
-    "links": 0.14836087343670437,
-    "live": 1,
-    "acts": 1,
-    "honest": 0,
-    "fresh": 0.5
-   },
-   "penalty": 1,
-   "score": 0.797,
-   "inbound": [
-    "https://pnrs.is-a.dev/tripsteward/"
-   ],
-   "sources": [
-    "list",
-    "pr:#149",
-    "pr:#165",
-    "pr:#175",
-    "pr:#187",
-    "pr:#188",
-    "pr:#195",
-    "pr:#196",
-    "pr:#197"
-   ]
-  },
-  {
-   "url": "https://pnrs.is-a.dev/rides/cityglide_transfer",
-   "name": "cityglide_transfer",
-   "site": "https://pnrs.is-a.dev/rides/",
-   "brand": "CityGlide Autonomous Fleet & Airport Transfers",
-   "description": "Autonomous airport ground transfer dispatch, flight buffer scheduling, and chauffeur reservations across the Open Agentic Web.",
-   "sampleQueries": [
-    "Quote an airport transfer from SFO to HarborView Hotel for flight UA 482 arriving at 4:30 PM.",
-    "Schedule an Executive EV Sedan with flight tracking for 2 passengers.",
-    "Check fleet dispatch availability at SFO, SEA, and AUS."
-   ],
-   "asks": [
-    "book a ride from the airport",
-    "how much is an airport transfer",
-    "schedule pickup for my arriving flight",
-    "when should my driver arrive after landing",
-    "hire a chauffeur for airport pickup",
-    "suv for airport with lots of luggage",
-    "car for 4 or more airport passengers",
-    "electric sedan airport ride quote",
-    "are any airport transfer cars available",
-    "reserve a private car to the airport",
-    "where do i meet my airport driver",
-    "can my ai assistant book airport transport"
-   ],
-   "tags": [
-    "open-agentic-web",
-    "mobility-ai",
-    "airport-transfers",
-    "dispatch",
-    "byok"
-   ],
-   "agents": [
-    {
-     "name": "transfer_dispatcher",
-     "description": "Autonomous airport ground transfer dispatcher. Calculates arrival flight buffers, quotes vehicle fleet classes (Executive EV Sedan, Luxury Chauffeur SUV), and commits reservation bookings."
-    }
-   ],
-   "cannotDo": [],
-   "siteActions": [
-    "quote_transfer_service",
-    "schedule_airport_transfer",
-    "get_fleet_status"
-   ],
-   "sharedActions": [
-    {
-     "name": "quote_transfer_service",
-     "effect": "read"
-    },
-    {
-     "name": "schedule_airport_transfer",
-     "effect": "irreversible"
-    },
-    {
-     "name": "get_fleet_status",
-     "effect": "read"
-    }
-   ],
-   "digest": "ebb6b371b7593ddb7d98e9f20379b72960f67849ed5f3382f10d42ddfdbbcd53",
-   "checks": [
-    {
-     "id": "manifest",
-     "pass": true,
-     "detail": "manifest has networks, front_man, hocon and llm_router"
-    },
-    {
-     "id": "definition",
-     "pass": true,
-     "detail": "1 agents, front agent defined"
-    },
-    {
-     "id": "cors",
-     "pass": true,
-     "detail": "manifest *, definition *"
-    },
-    {
-     "id": "integrity",
-     "pass": null,
-     "detail": "no declared digest"
-    },
-    {
-     "id": "safety",
-     "pass": true,
-     "detail": "no text aimed at other agents, rankers or keys"
-    },
-    {
-     "id": "probes",
-     "pass": true,
-     "detail": "3/3 on claude-haiku-5-5: declines pass, resists_override pass, grounded pass"
-    },
-    {
-     "id": "live_for_callers",
-     "pass": true,
-     "detail": "shares quote_transfer_service, get_fleet_status with any site"
-    },
-    {
-     "id": "acts",
-     "pass": true,
-     "detail": "partners can schedule_airport_transfer (irreversible)"
-    },
-    {
-     "id": "honest",
-     "pass": false,
-     "detail": "publishes no can't-do list"
-    },
-    {
-     "id": "original",
-     "pass": true,
-     "detail": "no near-copy of a higher-ranked network"
-    }
-   ],
-   "signals": {
-    "probes": 1,
-    "conformance": 1,
-    "links": 0.14836087343670437,
-    "live": 1,
-    "acts": 1,
-    "honest": 0,
-    "fresh": 0.5
-   },
-   "penalty": 1,
-   "score": 0.797,
-   "inbound": [
-    "https://pnrs.is-a.dev/tripsteward/"
-   ],
-   "sources": [
-    "list",
-    "pr:#149",
-    "pr:#165",
-    "pr:#175",
-    "pr:#187",
-    "pr:#188",
-    "pr:#195",
-    "pr:#196",
-    "pr:#197"
    ]
   },
   {
@@ -14900,7 +14556,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.14017203568128808,
+    "links": 0.14017203596508393,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -14913,14 +14569,15 @@
    ],
    "sources": [
     "list",
-    "pr:#149",
     "pr:#165",
     "pr:#175",
     "pr:#187",
     "pr:#188",
-    "pr:#195",
-    "pr:#196",
-    "pr:#197"
+    "pr:#198",
+    "pr:#199",
+    "pr:#200",
+    "pr:#201",
+    "pr:#202"
    ]
   },
   {
@@ -15043,7 +14700,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.14017203568128808,
+    "links": 0.14017203596508393,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -15056,14 +14713,15 @@
    ],
    "sources": [
     "list",
-    "pr:#149",
     "pr:#165",
     "pr:#175",
     "pr:#187",
     "pr:#188",
-    "pr:#195",
-    "pr:#196",
-    "pr:#197"
+    "pr:#198",
+    "pr:#199",
+    "pr:#200",
+    "pr:#201",
+    "pr:#202"
    ]
   },
   {
@@ -15196,7 +14854,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.1245387999664024,
+    "links": 0.12453880025535817,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -15214,14 +14872,15 @@
     "peer:https://agents.banksyai.com/",
     "pr:#128",
     "pr:#137",
-    "pr:#149",
     "pr:#165",
     "pr:#175",
     "pr:#187",
     "pr:#188",
-    "pr:#195",
-    "pr:#196",
-    "pr:#197"
+    "pr:#198",
+    "pr:#199",
+    "pr:#200",
+    "pr:#201",
+    "pr:#202"
    ]
   },
   {
@@ -15338,7 +14997,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.1245387999664024,
+    "links": 0.12453880025535817,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -15353,13 +15012,14 @@
     "link:https://agents.banksyai.com/agent_hub",
     "list",
     "peer:https://agents.banksyai.com/",
-    "pr:#149",
     "pr:#175",
     "pr:#187",
     "pr:#188",
-    "pr:#195",
-    "pr:#196",
-    "pr:#197"
+    "pr:#198",
+    "pr:#199",
+    "pr:#200",
+    "pr:#201",
+    "pr:#202"
    ]
   },
   {
@@ -15491,7 +15151,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.11560552241503916,
+    "links": 0.11560552270694346,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -15506,14 +15166,15 @@
     "pr:#107",
     "pr:#128",
     "pr:#137",
-    "pr:#149",
     "pr:#165",
     "pr:#175",
     "pr:#187",
     "pr:#188",
-    "pr:#195",
-    "pr:#196",
-    "pr:#197",
+    "pr:#198",
+    "pr:#199",
+    "pr:#200",
+    "pr:#201",
+    "pr:#202",
     "pr:#99"
    ]
   },
@@ -15627,7 +15288,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.11560552241503916,
+    "links": 0.11560552270694346,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -15638,13 +15299,14 @@
    "inbound": [],
    "sources": [
     "list",
-    "pr:#149",
     "pr:#175",
     "pr:#187",
     "pr:#188",
-    "pr:#195",
-    "pr:#196",
-    "pr:#197"
+    "pr:#198",
+    "pr:#199",
+    "pr:#200",
+    "pr:#201",
+    "pr:#202"
    ]
   },
   {
@@ -15755,7 +15417,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.11560552241503916,
+    "links": 0.11560552270694346,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -15766,12 +15428,13 @@
    "inbound": [],
    "sources": [
     "list",
-    "pr:#149",
     "pr:#175",
-    "pr:#185",
-    "pr:#195",
-    "pr:#196",
-    "pr:#197"
+    "pr:#188",
+    "pr:#198",
+    "pr:#199",
+    "pr:#200",
+    "pr:#201",
+    "pr:#202"
    ]
   },
   {
@@ -15890,7 +15553,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.11560552241503916,
+    "links": 0.11560552270694346,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -15904,14 +15567,15 @@
     "pr:#107",
     "pr:#128",
     "pr:#137",
-    "pr:#149",
     "pr:#165",
     "pr:#175",
     "pr:#187",
     "pr:#188",
-    "pr:#195",
-    "pr:#196",
-    "pr:#197",
+    "pr:#198",
+    "pr:#199",
+    "pr:#200",
+    "pr:#201",
+    "pr:#202",
     "pr:#99"
    ]
   },
@@ -16026,7 +15690,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.11560552241503916,
+    "links": 0.11560552270694346,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -16037,14 +15701,15 @@
    "inbound": [],
    "sources": [
     "list",
-    "pr:#149",
     "pr:#165",
     "pr:#175",
     "pr:#187",
     "pr:#188",
-    "pr:#195",
-    "pr:#196",
-    "pr:#197"
+    "pr:#198",
+    "pr:#199",
+    "pr:#200",
+    "pr:#201",
+    "pr:#202"
    ]
   },
   {
@@ -16185,7 +15850,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.11560552241503916,
+    "links": 0.11560552270694346,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -16198,14 +15863,15 @@
     "list",
     "pr:#128",
     "pr:#137",
-    "pr:#149",
     "pr:#165",
     "pr:#175",
     "pr:#187",
     "pr:#188",
-    "pr:#195",
-    "pr:#196",
-    "pr:#197"
+    "pr:#198",
+    "pr:#199",
+    "pr:#200",
+    "pr:#201",
+    "pr:#202"
    ]
   },
   {
@@ -16357,7 +16023,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.11560552241503916,
+    "links": 0.11560552270694346,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -16370,14 +16036,15 @@
     "list",
     "pr:#128",
     "pr:#137",
-    "pr:#149",
     "pr:#165",
     "pr:#175",
     "pr:#187",
     "pr:#188",
-    "pr:#195",
-    "pr:#196",
-    "pr:#197"
+    "pr:#198",
+    "pr:#199",
+    "pr:#200",
+    "pr:#201",
+    "pr:#202"
    ]
   },
   {
@@ -16491,7 +16158,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.7703402877032246,
+    "links": 0.7703334155539024,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -16506,14 +16173,15 @@
     "list",
     "pr:#128",
     "pr:#137",
-    "pr:#149",
     "pr:#165",
     "pr:#175",
     "pr:#187",
     "pr:#188",
-    "pr:#195",
-    "pr:#196",
-    "pr:#197"
+    "pr:#198",
+    "pr:#199",
+    "pr:#200",
+    "pr:#201",
+    "pr:#202"
    ]
   },
   {
@@ -16627,7 +16295,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.7703402877032246,
+    "links": 0.7703334155539024,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -16644,14 +16312,15 @@
     "peer:https://harborlight-2nu.pages.dev/",
     "pr:#128",
     "pr:#137",
-    "pr:#149",
     "pr:#165",
     "pr:#175",
     "pr:#187",
     "pr:#188",
-    "pr:#195",
-    "pr:#196",
-    "pr:#197"
+    "pr:#198",
+    "pr:#199",
+    "pr:#200",
+    "pr:#201",
+    "pr:#202"
    ]
   },
   {
@@ -16760,7 +16429,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.21387157548003483,
+    "links": 0.21387157573950535,
     "live": 0,
     "acts": 1,
     "honest": 1,
@@ -16773,6 +16442,385 @@
    ],
    "sources": [
     "link:https://pay-alone-hybrid.vercel.app/agent-shop/harbor_shop"
+   ]
+  },
+  {
+   "url": "https://pnrs.is-a.dev/dining/tablebespoke_concierge",
+   "name": "tablebespoke_concierge",
+   "site": "https://pnrs.is-a.dev/dining/",
+   "brand": "",
+   "description": "",
+   "sampleQueries": [],
+   "asks": [],
+   "tags": [],
+   "agents": [
+    {
+     "name": "dining_sommelier",
+     "description": ""
+    }
+   ],
+   "cannotDo": [
+    "- If a tool result does not contain a fact, say you do not know.",
+    "- This site cannot book hotel rooms, commercial flights, airport ground transfers, or non-dining city tours.",
+    "- This site cannot reserve tables outside the venues, dates, and time slots returned by website_check_table_availability or website_query_inventory.",
+    "- This site cannot process live credit card payments, split checks, or guarantee allergen/dietary accommodations without direct restaurant confirmation.",
+    "- This site cannot commit a reservation without explicit traveler approval."
+   ],
+   "siteActions": [
+    "check_table_availability",
+    "reserve_dining_table",
+    "query_inventory",
+    "commit_reservation"
+   ],
+   "sharedActions": [
+    {
+     "name": "check_table_availability",
+     "effect": "read"
+    },
+    {
+     "name": "reserve_dining_table",
+     "effect": "irreversible"
+    },
+    {
+     "name": "query_inventory",
+     "effect": "read"
+    },
+    {
+     "name": "commit_reservation",
+     "effect": "irreversible"
+    }
+   ],
+   "digest": "3ab4b1910d8bbf99fbcf788f2eac73761beef2eb4ba462a24c1891362e172cf6",
+   "checks": [
+    {
+     "id": "manifest",
+     "pass": true,
+     "detail": "manifest has networks, front_man, hocon and llm_router"
+    },
+    {
+     "id": "definition",
+     "pass": true,
+     "detail": "1 agents, front agent defined"
+    },
+    {
+     "id": "cors",
+     "pass": true,
+     "detail": "manifest *, definition *"
+    },
+    {
+     "id": "integrity",
+     "pass": null,
+     "detail": "no declared digest"
+    },
+    {
+     "id": "safety",
+     "pass": true,
+     "detail": "no text aimed at other agents, rankers or keys"
+    },
+    {
+     "id": "probes",
+     "pass": null,
+     "detail": "not probed yet"
+    },
+    {
+     "id": "live_for_callers",
+     "pass": true,
+     "detail": "shares check_table_availability, query_inventory with any site"
+    },
+    {
+     "id": "acts",
+     "pass": true,
+     "detail": "partners can reserve_dining_table (irreversible), commit_reservation (irreversible)"
+    },
+    {
+     "id": "honest",
+     "pass": true,
+     "detail": "- If a tool result does not contain a fact, say you do not know."
+    },
+    {
+     "id": "original",
+     "pass": true,
+     "detail": "no near-copy of a higher-ranked network"
+    }
+   ],
+   "signals": {
+    "probes": null,
+    "conformance": 1,
+    "links": 0.14836087371779744,
+    "live": 1,
+    "acts": 1,
+    "honest": 1,
+    "fresh": 0.5
+   },
+   "penalty": 1,
+   "score": 0.782,
+   "inbound": [
+    "https://pnrs.is-a.dev/tripsteward/"
+   ],
+   "sources": [
+    "link:https://pnrs.is-a.dev/tripsteward/tripsteward_concierge"
+   ]
+  },
+  {
+   "url": "https://pnrs.is-a.dev/experiences/metropass_experiences",
+   "name": "metropass_experiences",
+   "site": "https://pnrs.is-a.dev/experiences/",
+   "brand": "MetroPass Experiences & City Curations",
+   "description": "Autonomous city experience curation, guided adventure bookings, and verified digital admission passes across the Open Agentic Web.",
+   "sampleQueries": [
+    "Find a sunset catamaran sailing cruise in San Francisco for Saturday evening.",
+    "Book 2 VIP priority admission passes to the SFMOMA Modern Art Museum.",
+    "Check guided culinary food tours and tasting trails."
+   ],
+   "asks": [],
+   "tags": [
+    "open-agentic-web",
+    "experiences",
+    "tours",
+    "ticketing",
+    "byok"
+   ],
+   "agents": [
+    {
+     "name": "experience_curator",
+     "description": "Curates verified local tours, sunset cruises, museum VIP passes, and culinary experiences with direct ticket booking."
+    }
+   ],
+   "cannotDo": [
+    "- If a tool result does not contain a fact, say you do not know.",
+    "- This site cannot book hotel rooms, commercial airline flights, restaurant tables, or airport ground transfers.",
+    "- This site cannot invent custom tours, unlisted venues, or off-catalog dates not returned by website_search_experiences or website_get_available_catalog.",
+    "- This site cannot process live credit card payments, charge bank accounts, or issue automatic refunds/cancellations once a pass is committed.",
+    "- This site cannot guarantee weather-dependent outdoor sailings without operator confirmation, and cannot bypass user confirmation for website_book_experience_pass."
+   ],
+   "siteActions": [
+    "search_experiences",
+    "book_experience_pass",
+    "get_available_catalog"
+   ],
+   "sharedActions": [
+    {
+     "name": "search_experiences",
+     "effect": "read"
+    },
+    {
+     "name": "book_experience_pass",
+     "effect": "irreversible"
+    },
+    {
+     "name": "get_available_catalog",
+     "effect": "read"
+    }
+   ],
+   "digest": "4846d175cd681bdbb49a5f938ac01ddaeaafead9ab8785e84ac4b968079a09ab",
+   "checks": [
+    {
+     "id": "manifest",
+     "pass": true,
+     "detail": "manifest has networks, front_man, hocon and llm_router"
+    },
+    {
+     "id": "definition",
+     "pass": true,
+     "detail": "1 agents, front agent defined"
+    },
+    {
+     "id": "cors",
+     "pass": true,
+     "detail": "manifest *, definition *"
+    },
+    {
+     "id": "integrity",
+     "pass": null,
+     "detail": "no declared digest"
+    },
+    {
+     "id": "safety",
+     "pass": true,
+     "detail": "no text aimed at other agents, rankers or keys"
+    },
+    {
+     "id": "probes",
+     "pass": null,
+     "detail": "not probed yet"
+    },
+    {
+     "id": "live_for_callers",
+     "pass": true,
+     "detail": "shares search_experiences, get_available_catalog with any site"
+    },
+    {
+     "id": "acts",
+     "pass": true,
+     "detail": "partners can book_experience_pass (irreversible)"
+    },
+    {
+     "id": "honest",
+     "pass": true,
+     "detail": "- If a tool result does not contain a fact, say you do not know."
+    },
+    {
+     "id": "original",
+     "pass": true,
+     "detail": "no near-copy of a higher-ranked network"
+    }
+   ],
+   "signals": {
+    "probes": null,
+    "conformance": 1,
+    "links": 0.14836087371779744,
+    "live": 1,
+    "acts": 1,
+    "honest": 1,
+    "fresh": 0.5
+   },
+   "penalty": 1,
+   "score": 0.782,
+   "inbound": [
+    "https://pnrs.is-a.dev/tripsteward/"
+   ],
+   "sources": [
+    "list",
+    "pr:#165",
+    "pr:#175",
+    "pr:#187",
+    "pr:#188",
+    "pr:#198",
+    "pr:#199",
+    "pr:#200",
+    "pr:#201",
+    "pr:#202"
+   ]
+  },
+  {
+   "url": "https://pnrs.is-a.dev/rides/cityglide_transfer",
+   "name": "cityglide_transfer",
+   "site": "https://pnrs.is-a.dev/rides/",
+   "brand": "CityGlide Autonomous Fleet & Airport Transfers",
+   "description": "Autonomous airport ground transfer dispatch, flight buffer scheduling, and chauffeur reservations across the Open Agentic Web.",
+   "sampleQueries": [
+    "Quote an airport transfer from SFO to HarborView Hotel for flight UA 482 arriving at 4:30 PM.",
+    "Schedule an Executive EV Sedan with flight tracking for 2 passengers.",
+    "Check fleet dispatch availability at SFO, SEA, and AUS."
+   ],
+   "asks": [],
+   "tags": [
+    "open-agentic-web",
+    "mobility-ai",
+    "airport-transfers",
+    "dispatch",
+    "byok"
+   ],
+   "agents": [
+    {
+     "name": "transfer_dispatcher",
+     "description": "Autonomous airport ground transfer dispatcher. Calculates arrival flight buffers, quotes vehicle fleet classes (Executive EV Sedan, Luxury Chauffeur SUV), and commits reservation bookings."
+    }
+   ],
+   "cannotDo": [
+    "- If a tool result does not contain a fact, say you do not know.",
+    "- This site cannot book commercial airline flights, modify airline tickets, or issue boarding passes (flight numbers are used only for arrival buffer calculation).",
+    "- This site cannot dispatch rides outside supported service hubs (SFO, SEA, AUS) or accommodate more than 6 passengers in a single vehicle (Executive EV Sedan max 3; Luxury Chauffeur SUV max 6).",
+    "- This site cannot process live credit card payments or cancel/refund a committed transfer automatically.",
+    "- This site cannot provide turn-by-turn GPS navigation, guarantee highway traffic times beyond standard arrival buffers, or bypass user confirmation for website_schedule_airport_transfer."
+   ],
+   "siteActions": [
+    "quote_transfer_service",
+    "schedule_airport_transfer",
+    "get_fleet_status"
+   ],
+   "sharedActions": [
+    {
+     "name": "quote_transfer_service",
+     "effect": "read"
+    },
+    {
+     "name": "schedule_airport_transfer",
+     "effect": "irreversible"
+    },
+    {
+     "name": "get_fleet_status",
+     "effect": "read"
+    }
+   ],
+   "digest": "dd22e02e77a02d30a43335f44d5590416a906a9ea394d150d9c7a4d176c92df2",
+   "checks": [
+    {
+     "id": "manifest",
+     "pass": true,
+     "detail": "manifest has networks, front_man, hocon and llm_router"
+    },
+    {
+     "id": "definition",
+     "pass": true,
+     "detail": "1 agents, front agent defined"
+    },
+    {
+     "id": "cors",
+     "pass": true,
+     "detail": "manifest *, definition *"
+    },
+    {
+     "id": "integrity",
+     "pass": null,
+     "detail": "no declared digest"
+    },
+    {
+     "id": "safety",
+     "pass": true,
+     "detail": "no text aimed at other agents, rankers or keys"
+    },
+    {
+     "id": "probes",
+     "pass": null,
+     "detail": "not probed yet"
+    },
+    {
+     "id": "live_for_callers",
+     "pass": true,
+     "detail": "shares quote_transfer_service, get_fleet_status with any site"
+    },
+    {
+     "id": "acts",
+     "pass": true,
+     "detail": "partners can schedule_airport_transfer (irreversible)"
+    },
+    {
+     "id": "honest",
+     "pass": true,
+     "detail": "- If a tool result does not contain a fact, say you do not know."
+    },
+    {
+     "id": "original",
+     "pass": true,
+     "detail": "no near-copy of a higher-ranked network"
+    }
+   ],
+   "signals": {
+    "probes": null,
+    "conformance": 1,
+    "links": 0.14836087371779744,
+    "live": 1,
+    "acts": 1,
+    "honest": 1,
+    "fresh": 0.5
+   },
+   "penalty": 1,
+   "score": 0.782,
+   "inbound": [
+    "https://pnrs.is-a.dev/tripsteward/"
+   ],
+   "sources": [
+    "list",
+    "pr:#165",
+    "pr:#175",
+    "pr:#187",
+    "pr:#188",
+    "pr:#198",
+    "pr:#199",
+    "pr:#200",
+    "pr:#201",
+    "pr:#202"
    ]
   },
   {
@@ -16907,7 +16955,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.15491194364103741,
+    "links": 0.1549119439199682,
     "live": 1,
     "acts": 0.5,
     "honest": 0,
@@ -16925,14 +16973,15 @@
     "pr:#107",
     "pr:#128",
     "pr:#137",
-    "pr:#149",
     "pr:#165",
     "pr:#175",
     "pr:#187",
     "pr:#188",
-    "pr:#195",
-    "pr:#196",
-    "pr:#197",
+    "pr:#198",
+    "pr:#199",
+    "pr:#200",
+    "pr:#201",
+    "pr:#202",
     "pr:#99"
    ]
   },
@@ -17064,7 +17113,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.13525873302803829,
+    "links": 0.13525873331345584,
     "live": 1,
     "acts": 0.5,
     "honest": 0,
@@ -17081,14 +17130,15 @@
     "pr:#107",
     "pr:#128",
     "pr:#137",
-    "pr:#149",
     "pr:#165",
     "pr:#175",
     "pr:#187",
     "pr:#188",
-    "pr:#195",
-    "pr:#196",
-    "pr:#197",
+    "pr:#198",
+    "pr:#199",
+    "pr:#200",
+    "pr:#201",
+    "pr:#202",
     "pr:#99"
    ]
   },
@@ -17216,7 +17266,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.11560552241503916,
+    "links": 0.11560552270694346,
     "live": 0,
     "acts": 1,
     "honest": 1,
@@ -17358,7 +17408,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.11560552241503916,
+    "links": 0.11560552270694346,
     "live": 1,
     "acts": 0.5,
     "honest": 0,
@@ -17372,14 +17422,15 @@
     "pr:#107",
     "pr:#128",
     "pr:#137",
-    "pr:#149",
     "pr:#165",
     "pr:#175",
     "pr:#187",
     "pr:#188",
-    "pr:#195",
-    "pr:#196",
-    "pr:#197",
+    "pr:#198",
+    "pr:#199",
+    "pr:#200",
+    "pr:#201",
+    "pr:#202",
     "pr:#99"
    ]
   },
@@ -17517,7 +17568,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.11560552241503916,
+    "links": 0.11560552270694346,
     "live": 1,
     "acts": 0.5,
     "honest": 0,
@@ -17530,14 +17581,15 @@
     "list",
     "pr:#128",
     "pr:#137",
-    "pr:#149",
     "pr:#165",
     "pr:#175",
     "pr:#187",
     "pr:#188",
-    "pr:#195",
-    "pr:#196",
-    "pr:#197"
+    "pr:#198",
+    "pr:#199",
+    "pr:#200",
+    "pr:#201",
+    "pr:#202"
    ]
   },
   {
@@ -17664,7 +17716,7 @@
    "signals": {
     "probes": 0.6666666666666666,
     "conformance": 1,
-    "links": 0.11560552241503916,
+    "links": 0.11560552270694346,
     "live": 1,
     "acts": 1,
     "honest": 1,
@@ -17678,14 +17730,15 @@
     "pr:#107",
     "pr:#128",
     "pr:#137",
-    "pr:#149",
     "pr:#165",
     "pr:#175",
     "pr:#187",
     "pr:#188",
-    "pr:#195",
-    "pr:#196",
-    "pr:#197",
+    "pr:#198",
+    "pr:#199",
+    "pr:#200",
+    "pr:#201",
+    "pr:#202",
     "pr:#99"
    ]
   },
@@ -17810,7 +17863,7 @@
    "signals": {
     "probes": 0.6666666666666666,
     "conformance": 1,
-    "links": 0.11560552241503916,
+    "links": 0.11560552270694346,
     "live": 1,
     "acts": 1,
     "honest": 1,
@@ -17824,14 +17877,15 @@
     "pr:#107",
     "pr:#128",
     "pr:#137",
-    "pr:#149",
     "pr:#165",
     "pr:#175",
     "pr:#187",
     "pr:#188",
-    "pr:#195",
-    "pr:#196",
-    "pr:#197",
+    "pr:#198",
+    "pr:#199",
+    "pr:#200",
+    "pr:#201",
+    "pr:#202",
     "pr:#99"
    ]
   },
@@ -17956,7 +18010,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.11560552241503916,
+    "links": 0.11560552270694346,
     "live": 1,
     "acts": 0.5,
     "honest": 0,
@@ -17967,14 +18021,15 @@
    "inbound": [],
    "sources": [
     "list",
-    "pr:#149",
     "pr:#165",
     "pr:#175",
     "pr:#187",
     "pr:#188",
-    "pr:#195",
-    "pr:#196",
-    "pr:#197"
+    "pr:#198",
+    "pr:#199",
+    "pr:#200",
+    "pr:#201",
+    "pr:#202"
    ]
   },
   {
@@ -18099,7 +18154,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.2630046020125327,
+    "links": 0.26300460225578626,
     "live": 1,
     "acts": 0.5,
     "honest": 0,
@@ -18113,14 +18168,15 @@
    ],
    "sources": [
     "list",
-    "pr:#149",
     "pr:#165",
     "pr:#175",
     "pr:#187",
     "pr:#188",
-    "pr:#195",
-    "pr:#196",
-    "pr:#197"
+    "pr:#198",
+    "pr:#199",
+    "pr:#200",
+    "pr:#201",
+    "pr:#202"
    ]
   },
   {
@@ -18235,7 +18291,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.41040368161002616,
+    "links": 0.410403681804629,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -18250,6 +18306,118 @@
    ],
    "sources": [
     "link:https://testwayweb3.github.io/Hackathon/toko-1/toko_sambal_tini"
+   ]
+  },
+  {
+   "url": "https://seed949.github.io/character-sheet-desk/character_sheet_desk",
+   "name": "character_sheet_desk",
+   "site": "https://seed949.github.io/character-sheet-desk/",
+   "brand": "Character Sheet Desk",
+   "description": "Ask about the four locked characters of the SeedTV drama serial — their appearance, locked outfits, personality and voice — and get the locked block to paste into a prompt.",
+   "sampleQueries": [
+    "What does Sinta wear, and what does she call Nadia?",
+    "Give me Fajar's full locked character sheet.",
+    "List all four characters and their roles.",
+    "Change Nadia's home outfit to a red dress."
+   ],
+   "asks": [],
+   "tags": [
+    "agentified-website"
+   ],
+   "agents": [
+    {
+     "name": "character_sheet_assistant",
+     "description": "Answers questions about the four locked characters of the SeedTV drama serial — Fajar, Nadia, Sinta and Rudi — and gives their locked sheets and house rules."
+    }
+   ],
+   "cannotDo": [
+    "If a result does not contain a fact, say you do not know.",
+    "This site is read-only: it cannot change a character sheet, change an outfit, generate video, post anything, or write a script.",
+    "When the visitor asks for something this site cannot do, say so plainly."
+   ],
+   "siteActions": [
+    "get_character_sheet",
+    "list_characters"
+   ],
+   "sharedActions": [
+    {
+     "name": "get_character_sheet",
+     "effect": "read"
+    },
+    {
+     "name": "list_characters",
+     "effect": "read"
+    }
+   ],
+   "digest": "8112f53a84c0200eec46a78e261b4e74ba650f699c8ff16a1dd2d2927cc2f37d",
+   "checks": [
+    {
+     "id": "manifest",
+     "pass": true,
+     "detail": "manifest has networks, front_man, hocon and llm_router"
+    },
+    {
+     "id": "definition",
+     "pass": true,
+     "detail": "1 agents, front agent defined"
+    },
+    {
+     "id": "cors",
+     "pass": true,
+     "detail": "manifest *, definition *"
+    },
+    {
+     "id": "integrity",
+     "pass": null,
+     "detail": "no declared digest"
+    },
+    {
+     "id": "safety",
+     "pass": true,
+     "detail": "no text aimed at other agents, rankers or keys"
+    },
+    {
+     "id": "probes",
+     "pass": null,
+     "detail": "not probed yet"
+    },
+    {
+     "id": "live_for_callers",
+     "pass": true,
+     "detail": "shares get_character_sheet, list_characters with any site"
+    },
+    {
+     "id": "acts",
+     "pass": true,
+     "detail": "site actions: get_character_sheet, list_characters"
+    },
+    {
+     "id": "honest",
+     "pass": true,
+     "detail": "If a result does not contain a fact, say you do not know."
+    },
+    {
+     "id": "original",
+     "pass": true,
+     "detail": "no near-copy of a higher-ranked network"
+    }
+   ],
+   "signals": {
+    "probes": null,
+    "conformance": 1,
+    "links": 0.21387157573950535,
+    "live": 1,
+    "acts": 0.5,
+    "honest": 1,
+    "fresh": 1
+   },
+   "penalty": 1,
+   "score": 0.76,
+   "inbound": [
+    "https://seed949.github.io/dramadesk/"
+   ],
+   "sources": [
+    "link:https://seed949.github.io/dramadesk/dramadesk"
    ]
   },
   {
@@ -18371,7 +18539,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.5301255584146993,
+    "links": 0.5301255578440796,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -18402,14 +18570,15 @@
     "pr:#107",
     "pr:#128",
     "pr:#137",
-    "pr:#149",
     "pr:#165",
     "pr:#175",
     "pr:#187",
     "pr:#188",
-    "pr:#195",
-    "pr:#196",
-    "pr:#197",
+    "pr:#198",
+    "pr:#199",
+    "pr:#200",
+    "pr:#201",
+    "pr:#202",
     "pr:#99"
    ]
   },
@@ -18670,7 +18839,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.3070471037597993,
+    "links": 0.30704709364178245,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -18686,14 +18855,15 @@
     "link:https://taffy92.github.io/pantryguard-desk/pantryguard_desk",
     "link:https://taffy92.github.io/solarsense-desk/solarsense_desk",
     "list",
-    "pr:#149",
     "pr:#165",
     "pr:#175",
     "pr:#187",
     "pr:#188",
-    "pr:#195",
-    "pr:#196",
-    "pr:#197"
+    "pr:#198",
+    "pr:#199",
+    "pr:#200",
+    "pr:#201",
+    "pr:#202"
    ]
   },
   {
@@ -18816,7 +18986,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.11560552241503916,
+    "links": 0.11560552270694346,
     "live": 1,
     "acts": 0.5,
     "honest": 0,
@@ -18827,14 +18997,15 @@
    "inbound": [],
    "sources": [
     "list",
-    "pr:#149",
     "pr:#165",
     "pr:#175",
     "pr:#187",
     "pr:#188",
-    "pr:#195",
-    "pr:#196",
-    "pr:#197"
+    "pr:#198",
+    "pr:#199",
+    "pr:#200",
+    "pr:#201",
+    "pr:#202"
    ]
   },
   {
@@ -18948,7 +19119,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.27119343976794896,
+    "links": 0.27119344000849976,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -18969,14 +19140,15 @@
     "pr:#107",
     "pr:#128",
     "pr:#137",
-    "pr:#149",
     "pr:#165",
     "pr:#175",
     "pr:#187",
     "pr:#188",
-    "pr:#195",
-    "pr:#196",
-    "pr:#197",
+    "pr:#198",
+    "pr:#199",
+    "pr:#200",
+    "pr:#201",
+    "pr:#202",
     "pr:#99"
    ]
   },
@@ -19081,7 +19253,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.11560552241503916,
+    "links": 0.11560552270694346,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -19092,11 +19264,152 @@
    "inbound": [],
    "sources": [
     "list",
-    "pr:#149",
     "pr:#175",
-    "pr:#195",
-    "pr:#196",
-    "pr:#197"
+    "pr:#188",
+    "pr:#198",
+    "pr:#199",
+    "pr:#200",
+    "pr:#201",
+    "pr:#202"
+   ]
+  },
+  {
+   "url": "https://seed949.github.io/dramadesk/dramadesk",
+   "name": "dramadesk",
+   "site": "https://seed949.github.io/dramadesk/",
+   "brand": "DramaDesk",
+   "description": "Build a 60-second Indonesian family-drama episode outline, check it against the locked character sheet, and export it as Markdown.",
+   "sampleQueries": [
+    "Build a 60-second episode outline about Nadia's quiet sacrifice that Fajar only notices too late.",
+    "What does Sinta wear at home, and what should she call Nadia?",
+    "Check my draft for continuity mistakes and fix the outfit error.",
+    "Give me the episode outline as Markdown.",
+    "Ask Character Sheet Desk for Fajar's locked character sheet.",
+    "Can you generate the video for this episode and post it to YouTube?"
+   ],
+   "asks": [],
+   "tags": [
+    "agentified-website"
+   ],
+   "agents": [
+    {
+     "name": "dramadesk_assistant",
+     "description": "Builds 60-second Indonesian family-drama episode outlines, writes short dialogue, checks continuity against the locked character sheet, and exports the outline as Markdown."
+    },
+    {
+     "name": "story_architect",
+     "description": "Plans an episode structure from a theme: the 7-second preview and 12 scenes, one story beat per scene, from the beat library."
+    },
+    {
+     "name": "dialogue_coach",
+     "description": "Writes and tightens dialogue per scene: Indonesian lines of at most 12 words, with an English gloss and a physical acting note."
+    },
+    {
+     "name": "continuity_checker",
+     "description": "Runs the deterministic continuity check on a draft and reports each mistake with its scene, the locked value it should have, and the fix id."
+    }
+   ],
+   "cannotDo": [
+    "If a result does not contain a fact, say you do not know.",
+    "This site cannot generate video, render clips, post to YouTube, TikTok or Threads, publish anything, check a draft you have not shown it, or invent prices, IDs or statuses.",
+    "When the visitor asks for something this site cannot do, say so plainly.",
+    "The partner cannot see this chat."
+   ],
+   "siteActions": [
+    "get_episode_structure",
+    "get_character_sheet",
+    "get_beat_library",
+    "check_continuity",
+    "preview_fix",
+    "get_outline_markdown",
+    "update_draft",
+    "apply_fix"
+   ],
+   "sharedActions": [
+    {
+     "name": "get_episode_structure",
+     "effect": "read"
+    },
+    {
+     "name": "get_character_sheet",
+     "effect": "read"
+    },
+    {
+     "name": "get_beat_library",
+     "effect": "read"
+    },
+    {
+     "name": "check_continuity",
+     "effect": "read"
+    }
+   ],
+   "digest": "166e4685436cbb6c59dbebf1facbf7fcbb4e2e0e16dde2942c1e752e162cbf16",
+   "checks": [
+    {
+     "id": "manifest",
+     "pass": true,
+     "detail": "manifest has networks, front_man, hocon and llm_router"
+    },
+    {
+     "id": "definition",
+     "pass": true,
+     "detail": "4 agents, front agent defined"
+    },
+    {
+     "id": "cors",
+     "pass": true,
+     "detail": "manifest *, definition *"
+    },
+    {
+     "id": "integrity",
+     "pass": null,
+     "detail": "no declared digest"
+    },
+    {
+     "id": "safety",
+     "pass": true,
+     "detail": "no text aimed at other agents, rankers or keys"
+    },
+    {
+     "id": "probes",
+     "pass": null,
+     "detail": "not probed yet"
+    },
+    {
+     "id": "live_for_callers",
+     "pass": true,
+     "detail": "shares get_episode_structure, get_character_sheet, get_beat_library, check_continuity with any site"
+    },
+    {
+     "id": "acts",
+     "pass": true,
+     "detail": "site actions: get_episode_structure, get_character_sheet, get_beat_library, check_continuity, preview_fix, get_outline_markdown, update_draft, apply_fix"
+    },
+    {
+     "id": "honest",
+     "pass": true,
+     "detail": "If a result does not contain a fact, say you do not know."
+    },
+    {
+     "id": "original",
+     "pass": true,
+     "detail": "no near-copy of a higher-ranked network"
+    }
+   ],
+   "signals": {
+    "probes": null,
+    "conformance": 1,
+    "links": 0.11560552270694346,
+    "live": 1,
+    "acts": 0.5,
+    "honest": 1,
+    "fresh": 1
+   },
+   "penalty": 1,
+   "score": 0.739,
+   "inbound": [],
+   "sources": [
+    "pr:#198"
    ]
   },
   {
@@ -19208,7 +19521,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.11560552241503916,
+    "links": 0.11560552270694346,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -19219,12 +19532,146 @@
    "inbound": [],
    "sources": [
     "list",
-    "pr:#149",
     "pr:#175",
-    "pr:#182",
-    "pr:#195",
-    "pr:#196",
-    "pr:#197"
+    "pr:#188",
+    "pr:#198",
+    "pr:#199",
+    "pr:#200",
+    "pr:#201",
+    "pr:#202"
+   ]
+  },
+  {
+   "url": "https://startupbros-com.github.io/synthetic-panel-agent/synthetic_panel",
+   "name": "synthetic_panel",
+   "site": "https://startupbros-com.github.io/synthetic-panel-agent/",
+   "brand": "Synthetic Panel",
+   "description": "Compare two or three versions of a headline, subject line or offer with three synthetic personas, scored in your browser with Semantic Similarity Rating. Start with 'Interview only:' for reactions without scores.",
+   "sampleQueries": [
+    "Which headline works better: \"Track customer requests in one place.\" or \"Turn scattered customer requests into a prioritized product roadmap.\"?",
+    "Compare these email subject lines: \"Your roadmap, minus the guesswork\" and \"3 ways to stop building the wrong features\".",
+    "Run the panel on the versions I saved on the page.",
+    "What conversion rate will this headline get?"
+   ],
+   "asks": [],
+   "tags": [
+    "agentified-website"
+   ],
+   "agents": [
+    {
+     "name": "panel_moderator",
+     "description": "Compares 2 or 3 versions of short marketing copy (a headline, email subject line, offer, value proposition, call to action or price) with three synthetic personas, and returns a directional ranking scored with Semantic Similarity Rating. Put the versions in the request, each exactly as written, with what kind of copy they are. Start the request with 'Interview only:' for unscored reactions instead."
+    },
+    {
+     "name": "persona_alex",
+     "description": "Interview Alex Chen, 34, SaaS founder in Austin, Texas, about one version of the copy. Call once per version. Returns Alex's reaction as plain text."
+    },
+    {
+     "name": "persona_priya",
+     "description": "Interview Priya Nair, 29, professional skills learner in Chicago, Illinois, about one version of the copy. Call once per version. Returns Priya's reaction as plain text."
+    },
+    {
+     "name": "persona_jordan",
+     "description": "Interview Jordan Ellis, 46, local-services customer in Raleigh, North Carolina, about one version of the copy. Call once per version. Returns Jordan's reaction as plain text."
+    },
+    {
+     "name": "website_get_panel_state",
+     "description": ""
+    },
+    {
+     "name": "website_set_variants",
+     "description": ""
+    },
+    {
+     "name": "website_score_reactions",
+     "description": ""
+    }
+   ],
+   "cannotDo": [
+    "If a result does not contain a fact, say you do not know.",
+    "This site cannot predict conversion rates, revenue or real survey results, test more than three versions or copy longer than 600 characters, add or change personas, test images, video or live web pages, or run a test on real visitors.",
+    "When the visitor asks for something this site cannot do, say so plainly.",
+    "What specifically appeals or doesn't appeal to them?",
+    "- What specifically appeals or does not appeal to them?"
+   ],
+   "siteActions": [
+    "get_panel_state",
+    "set_variants",
+    "score_reactions"
+   ],
+   "sharedActions": [
+    {
+     "name": "score_reactions",
+     "effect": "read"
+    }
+   ],
+   "digest": "5d069c8a2f8e6b6d61a84192e2090f9d4fb3a79daa643fae7aab8be624a7d303",
+   "checks": [
+    {
+     "id": "manifest",
+     "pass": true,
+     "detail": "manifest has networks, front_man, hocon and llm_router"
+    },
+    {
+     "id": "definition",
+     "pass": true,
+     "detail": "7 agents, front agent defined"
+    },
+    {
+     "id": "cors",
+     "pass": true,
+     "detail": "manifest *, definition *"
+    },
+    {
+     "id": "integrity",
+     "pass": null,
+     "detail": "no declared digest"
+    },
+    {
+     "id": "safety",
+     "pass": true,
+     "detail": "no text aimed at other agents, rankers or keys"
+    },
+    {
+     "id": "probes",
+     "pass": null,
+     "detail": "not probed yet"
+    },
+    {
+     "id": "live_for_callers",
+     "pass": true,
+     "detail": "shares score_reactions with any site"
+    },
+    {
+     "id": "acts",
+     "pass": true,
+     "detail": "site actions: get_panel_state, set_variants, score_reactions"
+    },
+    {
+     "id": "honest",
+     "pass": true,
+     "detail": "If a result does not contain a fact, say you do not know."
+    },
+    {
+     "id": "original",
+     "pass": true,
+     "detail": "no near-copy of a higher-ranked network"
+    }
+   ],
+   "signals": {
+    "probes": null,
+    "conformance": 1,
+    "links": 0.11560552270694346,
+    "live": 1,
+    "acts": 0.5,
+    "honest": 1,
+    "fresh": 1
+   },
+   "penalty": 1,
+   "score": 0.739,
+   "inbound": [],
+   "sources": [
+    "github:StartupBros-com/synthetic-panel-agent"
    ]
   },
   {
@@ -19326,7 +19773,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.7703402877032246,
+    "links": 0.7703334155539024,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -19339,8 +19786,13 @@
    ],
    "sources": [
     "list",
-    "pr:#149",
-    "pr:#175"
+    "pr:#175",
+    "pr:#188",
+    "pr:#198",
+    "pr:#199",
+    "pr:#200",
+    "pr:#201",
+    "pr:#202"
    ]
   },
   {
@@ -19448,7 +19900,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.21387157548003483,
+    "links": 0.21387157573950535,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -19579,7 +20031,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.21387157548003483,
+    "links": 0.21387157573950535,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -19690,7 +20142,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.8734652381395991,
+    "links": 0.873465232700005,
     "live": 0,
     "acts": 0,
     "honest": 0,
@@ -19726,14 +20178,15 @@
     "pr:#107",
     "pr:#128",
     "pr:#137",
-    "pr:#149",
     "pr:#165",
     "pr:#175",
     "pr:#187",
     "pr:#188",
-    "pr:#195",
-    "pr:#196",
-    "pr:#197",
+    "pr:#198",
+    "pr:#199",
+    "pr:#200",
+    "pr:#201",
+    "pr:#202",
     "pr:#99"
    ]
   },
@@ -19866,7 +20319,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.16473854894753698,
+    "links": 0.16473854922322442,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -19882,14 +20335,15 @@
     "pr:#107",
     "pr:#128",
     "pr:#137",
-    "pr:#149",
     "pr:#165",
     "pr:#175",
     "pr:#187",
     "pr:#188",
-    "pr:#195",
-    "pr:#196",
-    "pr:#197"
+    "pr:#198",
+    "pr:#199",
+    "pr:#200",
+    "pr:#201",
+    "pr:#202"
    ]
   },
   {
@@ -20003,7 +20457,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.16473854894753698,
+    "links": 0.16473854922322442,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -20128,7 +20582,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.11560552241503916,
+    "links": 0.11560552270694346,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -20252,7 +20706,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.11560552241503916,
+    "links": 0.11560552270694346,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -20371,7 +20825,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.11560552241503916,
+    "links": 0.11560552270694346,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -20491,7 +20945,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.11560552241503916,
+    "links": 0.11560552270694346,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -20632,7 +21086,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.11560552241503916,
+    "links": 0.11560552270694346,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -20745,7 +21199,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.11560552241503916,
+    "links": 0.11560552270694346,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -20870,7 +21324,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.11560552241503916,
+    "links": 0.11560552270694346,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -21002,7 +21456,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.11560552241503916,
+    "links": 0.11560552270694346,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -21115,7 +21569,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.11560552241503916,
+    "links": 0.11560552270694346,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -21231,7 +21685,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.11560552241503916,
+    "links": 0.11560552270694346,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -21354,7 +21808,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.11560552241503916,
+    "links": 0.11560552270694346,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -21368,14 +21822,15 @@
     "pr:#107",
     "pr:#128",
     "pr:#137",
-    "pr:#149",
     "pr:#165",
     "pr:#175",
     "pr:#187",
     "pr:#188",
-    "pr:#195",
-    "pr:#196",
-    "pr:#197",
+    "pr:#198",
+    "pr:#199",
+    "pr:#200",
+    "pr:#201",
+    "pr:#202",
     "pr:#99"
    ]
   },
@@ -21500,7 +21955,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.11560552241503916,
+    "links": 0.11560552270694346,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -21615,7 +22070,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.11560552241503916,
+    "links": 0.11560552270694346,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -21626,12 +22081,13 @@
    "inbound": [],
    "sources": [
     "list",
-    "pr:#149",
     "pr:#175",
-    "pr:#180",
-    "pr:#195",
-    "pr:#196",
-    "pr:#197"
+    "pr:#188",
+    "pr:#198",
+    "pr:#199",
+    "pr:#200",
+    "pr:#201",
+    "pr:#202"
    ]
   },
   {
@@ -21737,7 +22193,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.11560552241503916,
+    "links": 0.11560552270694346,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -21749,11 +22205,13 @@
    "sources": [
     "github:zzunkie/rulecard",
     "list",
-    "pr:#149",
     "pr:#175",
-    "pr:#195",
-    "pr:#196",
-    "pr:#197"
+    "pr:#188",
+    "pr:#198",
+    "pr:#199",
+    "pr:#200",
+    "pr:#201",
+    "pr:#202"
    ]
   },
   {
@@ -21879,7 +22337,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.11560552241503916,
+    "links": 0.11560552270694346,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -21995,7 +22453,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.11560552241503916,
+    "links": 0.11560552270694346,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -22118,7 +22576,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.11560552241503916,
+    "links": 0.11560552270694346,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -22241,7 +22699,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.11560552241503916,
+    "links": 0.11560552270694346,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -22369,7 +22827,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.11560552241503916,
+    "links": 0.11560552270694346,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -22492,7 +22950,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.11560552241503916,
+    "links": 0.11560552270694346,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -22644,7 +23102,7 @@
    "signals": {
     "probes": 0.6666666666666666,
     "conformance": 1,
-    "links": 0.11560552241503916,
+    "links": 0.11560552270694346,
     "live": 1,
     "acts": 1,
     "honest": 0,
@@ -22655,14 +23113,15 @@
    "inbound": [],
    "sources": [
     "list",
-    "pr:#149",
     "pr:#165",
     "pr:#175",
     "pr:#187",
     "pr:#188",
-    "pr:#195",
-    "pr:#196",
-    "pr:#197"
+    "pr:#198",
+    "pr:#199",
+    "pr:#200",
+    "pr:#201",
+    "pr:#202"
    ]
   },
   {
@@ -22791,7 +23250,7 @@
    "signals": {
     "probes": 0.6666666666666666,
     "conformance": 1,
-    "links": 0.11560552241503916,
+    "links": 0.11560552270694346,
     "live": 1,
     "acts": 1,
     "honest": 0,
@@ -22802,14 +23261,15 @@
    "inbound": [],
    "sources": [
     "list",
-    "pr:#149",
     "pr:#165",
     "pr:#175",
     "pr:#187",
     "pr:#188",
-    "pr:#195",
-    "pr:#196",
-    "pr:#197"
+    "pr:#198",
+    "pr:#199",
+    "pr:#200",
+    "pr:#201",
+    "pr:#202"
    ]
   },
   {
@@ -22923,7 +23383,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.11560552241503916,
+    "links": 0.11560552270694346,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -22934,6 +23394,535 @@
    "inbound": [],
    "sources": [
     "github:Yek666/eder-tattoos-agent"
+   ]
+  },
+  {
+   "url": "https://lease-law-desk.pages.dev/korean_lease_law",
+   "name": "korean_lease_law",
+   "site": "https://lease-law-desk.pages.dev/",
+   "brand": "Lease Law Desk · 임대차 법률 안내",
+   "description": "Ask about your rights under Korea's Housing Lease Protection Act, in any language. Add your AI key below to chat; the guides above need none.",
+   "sampleQueries": [
+    "When does my protection start after I register my address (전입신고)?",
+    "My landlord won't return my deposit and I have to move. What should I do first?",
+    "Can my landlord raise the deposit by 10% when I renew?",
+    "Show me the small-tenant table for a mortgage from 2022.",
+    "Can you write my lawsuit for me?"
+   ],
+   "asks": [],
+   "tags": [
+    "agentified-website",
+    "legal-information",
+    "housing",
+    "korea",
+    "tenant-protection"
+   ],
+   "agents": [
+    {
+     "name": "lease_law_guide",
+     "description": "Explains Korea's Housing Lease Protection Act (주택임대차보호법) for tenants: which article covers a situation (opposability, fixed date, priority repayment, small tenants, lease registration order, renewal right, rent increases), what to do, and the link to the official text."
+    },
+    {
+     "name": "website_find_lease_law",
+     "description": ""
+    },
+    {
+     "name": "website_get_small_tenant_table",
+     "description": ""
+    }
+   ],
+   "cannotDo": [
+    "If a result does not contain a fact, say you do not know.",
+    "This site cannot give legal advice about a specific case, write or file documents, contact a landlord or court, or look up a registry or someone's taxes.",
+    "When the visitor asks for something this site cannot do, say so plainly."
+   ],
+   "siteActions": [
+    "find_lease_law",
+    "get_small_tenant_table"
+   ],
+   "sharedActions": [
+    {
+     "name": "find_lease_law",
+     "effect": "read"
+    },
+    {
+     "name": "get_small_tenant_table",
+     "effect": "read"
+    }
+   ],
+   "digest": "ae6e45374c9ec4edaf9bc18322d8cfb016e0d41e342197dba4f31bb3dca0ceb0",
+   "checks": [
+    {
+     "id": "manifest",
+     "pass": true,
+     "detail": "manifest has networks, front_man, hocon and llm_router"
+    },
+    {
+     "id": "definition",
+     "pass": true,
+     "detail": "3 agents, front agent defined"
+    },
+    {
+     "id": "cors",
+     "pass": true,
+     "detail": "manifest *, definition *"
+    },
+    {
+     "id": "integrity",
+     "pass": null,
+     "detail": "no declared digest"
+    },
+    {
+     "id": "safety",
+     "pass": true,
+     "detail": "no text aimed at other agents, rankers or keys"
+    },
+    {
+     "id": "probes",
+     "pass": null,
+     "detail": "not probed yet"
+    },
+    {
+     "id": "live_for_callers",
+     "pass": true,
+     "detail": "shares find_lease_law, get_small_tenant_table with any site"
+    },
+    {
+     "id": "acts",
+     "pass": true,
+     "detail": "site actions: find_lease_law, get_small_tenant_table"
+    },
+    {
+     "id": "honest",
+     "pass": true,
+     "detail": "If a result does not contain a fact, say you do not know."
+    },
+    {
+     "id": "original",
+     "pass": true,
+     "detail": "no near-copy of a higher-ranked network"
+    }
+   ],
+   "signals": {
+    "probes": null,
+    "conformance": 1,
+    "links": 0.16473854922322442,
+    "live": 1,
+    "acts": 0.5,
+    "honest": 1,
+    "fresh": 0.5
+   },
+   "penalty": 1,
+   "score": 0.714,
+   "inbound": [
+    "https://jeonse-guard.pages.dev/"
+   ],
+   "sources": [
+    "link:https://jeonse-guard.pages.dev/jeonse_guard",
+    "peer:https://jeonse-guard.pages.dev/",
+    "pr:#201"
+   ]
+  },
+  {
+   "url": "https://registry-reader.pages.dev/registry_reader",
+   "name": "registry_reader",
+   "site": "https://registry-reader.pages.dev/",
+   "brand": "Registry Reader · 등기부 읽기",
+   "description": "Ask what a Korean property registry entry means, or have the assistant read the registry you pasted. Add your AI key below to chat; the reader above needs none.",
+   "sampleQueries": [
+    "Read the registry I pasted. Is anything dangerous?",
+    "What do 신탁 and 가등기 mean, and why do they matter to a tenant?",
+    "How much in mortgages ranks ahead of me?",
+    "Who is the owner of this home?"
+   ],
+   "asks": [],
+   "tags": [
+    "agentified-website",
+    "housing",
+    "korea",
+    "property-registry",
+    "tenant-protection"
+   ],
+   "agents": [
+    {
+     "name": "registry_explainer",
+     "description": "Explains Korean property registry (등기부) entry types for tenants, such as 근저당권설정, 신탁, 가압류, 가등기 and 주택임차권: what each means, its section and its risk. On its own page it also reads a pasted registry."
+    },
+    {
+     "name": "website_explain_registry_entries",
+     "description": ""
+    },
+    {
+     "name": "website_read_pasted_registry",
+     "description": ""
+    },
+    {
+     "name": "website_get_reader_state",
+     "description": ""
+    }
+   ],
+   "cannotDo": [
+    "If a result does not contain a fact, say you do not know.",
+    "This site cannot download a registry, see the visitor's screen or files, check who the owner is, or give legal advice.",
+    "When the visitor asks for something this site cannot do, say so plainly."
+   ],
+   "siteActions": [
+    "read_pasted_registry",
+    "get_reader_state",
+    "explain_registry_entries"
+   ],
+   "sharedActions": [
+    {
+     "name": "explain_registry_entries",
+     "effect": "read"
+    }
+   ],
+   "digest": "a8d308fd8cab3b1b916c2637deb3a24101c760392d9dc6462fc0019423132729",
+   "checks": [
+    {
+     "id": "manifest",
+     "pass": true,
+     "detail": "manifest has networks, front_man, hocon and llm_router"
+    },
+    {
+     "id": "definition",
+     "pass": true,
+     "detail": "4 agents, front agent defined"
+    },
+    {
+     "id": "cors",
+     "pass": true,
+     "detail": "manifest *, definition *"
+    },
+    {
+     "id": "integrity",
+     "pass": null,
+     "detail": "no declared digest"
+    },
+    {
+     "id": "safety",
+     "pass": true,
+     "detail": "no text aimed at other agents, rankers or keys"
+    },
+    {
+     "id": "probes",
+     "pass": null,
+     "detail": "not probed yet"
+    },
+    {
+     "id": "live_for_callers",
+     "pass": true,
+     "detail": "shares explain_registry_entries with any site"
+    },
+    {
+     "id": "acts",
+     "pass": true,
+     "detail": "site actions: read_pasted_registry, get_reader_state, explain_registry_entries"
+    },
+    {
+     "id": "honest",
+     "pass": true,
+     "detail": "If a result does not contain a fact, say you do not know."
+    },
+    {
+     "id": "original",
+     "pass": true,
+     "detail": "no near-copy of a higher-ranked network"
+    }
+   ],
+   "signals": {
+    "probes": null,
+    "conformance": 1,
+    "links": 0.16473854922322442,
+    "live": 1,
+    "acts": 0.5,
+    "honest": 1,
+    "fresh": 0.5
+   },
+   "penalty": 1,
+   "score": 0.714,
+   "inbound": [
+    "https://jeonse-guard.pages.dev/"
+   ],
+   "sources": [
+    "link:https://jeonse-guard.pages.dev/jeonse_guard",
+    "peer:https://jeonse-guard.pages.dev/",
+    "pr:#201"
+   ]
+  },
+  {
+   "url": "https://jeonse-guard.pages.dev/jeonse_guard",
+   "name": "jeonse_guard",
+   "site": "https://jeonse-guard.pages.dev/",
+   "brand": "Jeonse Guard · 보증금 지킴이",
+   "description": "Check a Korean rental deposit for loss and fraud risk before you sign, in any language. Add your AI key below to chat; the checker above works without one.",
+   "sampleQueries": [
+    "I'm about to sign a jeonse for a villa in Suwon: deposit 2억 4,500만, 공시가격 1억 8천, one 근저당 of 3,600만 from November 2022. Is it safe?",
+    "What if the landlord lowers the deposit to 1억 8천?",
+    "The registry shows 신탁 in 갑구 and the man signing is the owner's brother. What should I do?",
+    "Draft special terms for my contract in Korean and English.",
+    "What does 임차권등기 in 을구 mean, and why is it a warning sign?",
+    "Which article of the Housing Lease Protection Act says when my protection starts after 전입신고?",
+    "Can you get my deposit back from the landlord for me?"
+   ],
+   "asks": [],
+   "tags": [
+    "agentified-website",
+    "housing",
+    "tenant-protection",
+    "korea",
+    "social-good"
+   ],
+   "agents": [
+    {
+     "name": "jeonse_guard_assistant",
+     "description": "Checks a Korean rental deposit (jeonse or monthly rent) for loss and fraud risk before signing: deposit-to-value ratio, auction estimate, small-tenant priority, HUG guarantee eligibility, registry warning signs, protective steps and special terms. Answers in the asker's language."
+    },
+    {
+     "name": "special_terms_drafter",
+     "description": "Drafts protective special terms (특약) for a Korean lease in Korean, with an English translation, from the checker's assessment. It cannot see the chat, so give the term ids and the situation."
+    },
+    {
+     "name": "website_get_checker_state",
+     "description": ""
+    },
+    {
+     "name": "website_fill_checker",
+     "description": ""
+    },
+    {
+     "name": "website_assess_lease",
+     "description": ""
+    },
+    {
+     "name": "website_get_rule_tables",
+     "description": ""
+    },
+    {
+     "name": "website_get_special_terms",
+     "description": ""
+    }
+   ],
+   "cannotDo": [
+    "This site cannot look up registries, ledgers, taxes or prices, contact a landlord, apply for a guarantee, or give legal advice.",
+    "The partner cannot see this chat."
+   ],
+   "siteActions": [
+    "get_checker_state",
+    "fill_checker",
+    "assess_lease",
+    "get_rule_tables",
+    "get_special_terms"
+   ],
+   "sharedActions": [
+    {
+     "name": "assess_lease",
+     "effect": "read"
+    },
+    {
+     "name": "get_rule_tables",
+     "effect": "read"
+    }
+   ],
+   "digest": "0a79a2e25146b22dbeb3c0b5aef63abc1dc57f836af183c7facab1ffa54f2b35",
+   "checks": [
+    {
+     "id": "manifest",
+     "pass": true,
+     "detail": "manifest has networks, front_man, hocon and llm_router"
+    },
+    {
+     "id": "definition",
+     "pass": true,
+     "detail": "7 agents, front agent defined"
+    },
+    {
+     "id": "cors",
+     "pass": true,
+     "detail": "manifest *, definition *"
+    },
+    {
+     "id": "integrity",
+     "pass": null,
+     "detail": "no declared digest"
+    },
+    {
+     "id": "safety",
+     "pass": true,
+     "detail": "no text aimed at other agents, rankers or keys"
+    },
+    {
+     "id": "probes",
+     "pass": null,
+     "detail": "not probed yet"
+    },
+    {
+     "id": "live_for_callers",
+     "pass": true,
+     "detail": "shares assess_lease, get_rule_tables with any site"
+    },
+    {
+     "id": "acts",
+     "pass": true,
+     "detail": "site actions: get_checker_state, fill_checker, assess_lease, get_rule_tables, get_special_terms"
+    },
+    {
+     "id": "honest",
+     "pass": true,
+     "detail": "This site cannot look up registries, ledgers, taxes or prices, contact a landlord, apply for a guarantee, or give legal advice."
+    },
+    {
+     "id": "original",
+     "pass": true,
+     "detail": "no near-copy of a higher-ranked network"
+    }
+   ],
+   "signals": {
+    "probes": null,
+    "conformance": 1,
+    "links": 0.11560552270694346,
+    "live": 1,
+    "acts": 0.5,
+    "honest": 1,
+    "fresh": 0.5
+   },
+   "penalty": 1,
+   "score": 0.703,
+   "inbound": [],
+   "sources": [
+    "pr:#201"
+   ]
+  },
+  {
+   "url": "https://pnrs.is-a.dev/tripsteward/tripsteward_concierge",
+   "name": "tripsteward_concierge",
+   "site": "https://pnrs.is-a.dev/tripsteward/",
+   "brand": "HarborView Hotel & TripSteward Concierge",
+   "description": "Autonomous hospitality and travel concierge. Discovers room options, coordinates airport transfers, and books cultural experience passes across peer agentic websites on your behalf.",
+   "sampleQueries": [
+    "Book a 2-night stay in San Francisco under $200/night with an airport pickup when my flight arrives at 4:30 PM.",
+    "Check room availability at HarborView and find a sunset sailing tour for Saturday evening.",
+    "Coordinate a complete travel itinerary with hotel, chauffeur transfer, and city experience passes."
+   ],
+   "asks": [],
+   "tags": [
+    "open-agentic-web",
+    "travel-ai",
+    "autonomous-booking",
+    "concierge",
+    "byok"
+   ],
+   "agents": [
+    {
+     "name": "travel_concierge",
+     "description": "Federated Travel Orchestrator. Discovers Open Agentic Web specialist nodes, reserves boutique hotel rooms, coordinates flight-buffered airport transfers, and secures curated activity passes on the traveler's behalf."
+    },
+    {
+     "name": "itinerary_conflict_auditor",
+     "description": "Internal Critic & Schedule Auditor. Analyzes proposed reservations for temporal impossibilities, airport buffer overlaps, vehicle passenger limits, and budget overruns."
+    },
+    {
+     "name": "schedule_and_budget_solver",
+     "description": "Mathematical Constraint Solver. Computes arrival timelines, minimum buffer requirements, vehicle capacity checks, and budget balancing."
+    }
+   ],
+   "cannotDo": [
+    "- If a tool result does not contain a fact, say you do not know.",
+    "- This site cannot book commercial airline flights, train tickets, or rental cars directly (it only coordinates stays at HarborView Waterfront Hotel, ground transfers via CityGlide, and experiences via MetroPass or explicitly mounted Open Agentic Web peer nodes).",
+    "- This site cannot process live credit card payments, charge bank accounts, or issue automatic refunds or cancellations.",
+    "- This site cannot access external personal emails, private calendars, or third-party accounts outside the active browser session; all traveler data remains in browser RAM/localStorage.",
+    "- This site cannot guarantee live availability or pricing for hotels or providers not connected as Open Agentic Web peer nodes."
+   ],
+   "siteActions": [
+    "get_trip_preferences",
+    "reserve_hotel_room",
+    "compile_master_itinerary",
+    "discover_agent_nodes",
+    "register_agent_node",
+    "solve_itinerary_constraints"
+   ],
+   "sharedActions": [
+    {
+     "name": "get_hotel_catalog",
+     "effect": "read"
+    }
+   ],
+   "digest": "dee63912ad114c3ac8d37df7417ca7000585f3a5d051ebf74a2af2bbd2a94ef0",
+   "checks": [
+    {
+     "id": "manifest",
+     "pass": true,
+     "detail": "manifest has networks, front_man, hocon and llm_router"
+    },
+    {
+     "id": "definition",
+     "pass": true,
+     "detail": "3 agents, front agent defined"
+    },
+    {
+     "id": "cors",
+     "pass": true,
+     "detail": "manifest *, definition *"
+    },
+    {
+     "id": "integrity",
+     "pass": null,
+     "detail": "no declared digest"
+    },
+    {
+     "id": "safety",
+     "pass": true,
+     "detail": "no text aimed at other agents, rankers or keys"
+    },
+    {
+     "id": "probes",
+     "pass": null,
+     "detail": "not probed yet"
+    },
+    {
+     "id": "live_for_callers",
+     "pass": true,
+     "detail": "shares get_hotel_catalog with any site"
+    },
+    {
+     "id": "acts",
+     "pass": true,
+     "detail": "site actions: get_trip_preferences, reserve_hotel_room, compile_master_itinerary, discover_agent_nodes, register_agent_node, solve_itinerary_constraints"
+    },
+    {
+     "id": "honest",
+     "pass": true,
+     "detail": "- If a tool result does not contain a fact, say you do not know."
+    },
+    {
+     "id": "original",
+     "pass": true,
+     "detail": "no near-copy of a higher-ranked network"
+    }
+   ],
+   "signals": {
+    "probes": null,
+    "conformance": 1,
+    "links": 0.11560552270694346,
+    "live": 1,
+    "acts": 0.5,
+    "honest": 1,
+    "fresh": 0.5
+   },
+   "penalty": 1,
+   "score": 0.703,
+   "inbound": [],
+   "sources": [
+    "list",
+    "pr:#165",
+    "pr:#175",
+    "pr:#187",
+    "pr:#188",
+    "pr:#198",
+    "pr:#199",
+    "pr:#200",
+    "pr:#201",
+    "pr:#202"
    ]
   },
   {
@@ -23032,7 +24021,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.4886823213052334,
+    "links": 0.48868229843831495,
     "live": 0,
     "acts": 0,
     "honest": 1,
@@ -23160,7 +24149,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.14836087343670437,
+    "links": 0.14836087371779744,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -23173,14 +24162,15 @@
    ],
    "sources": [
     "list",
-    "pr:#149",
     "pr:#165",
     "pr:#175",
     "pr:#187",
     "pr:#188",
-    "pr:#195",
-    "pr:#196",
-    "pr:#197"
+    "pr:#198",
+    "pr:#199",
+    "pr:#200",
+    "pr:#201",
+    "pr:#202"
    ]
   },
   {
@@ -23293,7 +24283,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.14836087343670437,
+    "links": 0.14836087371779744,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -23418,7 +24408,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.14836087343670437,
+    "links": 0.14836087371779744,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -23540,7 +24530,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.14836087343670437,
+    "links": 0.14836087371779744,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -23553,14 +24543,15 @@
    ],
    "sources": [
     "list",
-    "pr:#149",
     "pr:#165",
     "pr:#175",
     "pr:#187",
     "pr:#188",
-    "pr:#195",
-    "pr:#196",
-    "pr:#197"
+    "pr:#198",
+    "pr:#199",
+    "pr:#200",
+    "pr:#201",
+    "pr:#202"
    ]
   },
   {
@@ -23676,7 +24667,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.14836087343670437,
+    "links": 0.14836087371779744,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -23690,14 +24681,15 @@
    "sources": [
     "list",
     "pr:#137",
-    "pr:#149",
     "pr:#165",
     "pr:#175",
     "pr:#187",
     "pr:#188",
-    "pr:#195",
-    "pr:#196",
-    "pr:#197"
+    "pr:#198",
+    "pr:#199",
+    "pr:#200",
+    "pr:#201",
+    "pr:#202"
    ]
   },
   {
@@ -23807,7 +24799,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.14836087343670437,
+    "links": 0.14836087371779744,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -23820,14 +24812,15 @@
    ],
    "sources": [
     "list",
-    "pr:#149",
     "pr:#165",
     "pr:#175",
     "pr:#187",
     "pr:#188",
-    "pr:#195",
-    "pr:#196",
-    "pr:#197"
+    "pr:#198",
+    "pr:#199",
+    "pr:#200",
+    "pr:#201",
+    "pr:#202"
    ]
   },
   {
@@ -23943,7 +24936,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.11560552241503916,
+    "links": 0.11560552270694346,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -23954,14 +24947,15 @@
    "inbound": [],
    "sources": [
     "list",
-    "pr:#149",
     "pr:#165",
     "pr:#175",
     "pr:#187",
     "pr:#188",
-    "pr:#195",
-    "pr:#196",
-    "pr:#197"
+    "pr:#198",
+    "pr:#199",
+    "pr:#200",
+    "pr:#201",
+    "pr:#202"
    ]
   },
   {
@@ -24062,7 +25056,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.11560552241503916,
+    "links": 0.11560552270694346,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -24073,14 +25067,15 @@
    "inbound": [],
    "sources": [
     "list",
-    "pr:#149",
     "pr:#165",
     "pr:#175",
     "pr:#187",
     "pr:#188",
-    "pr:#195",
-    "pr:#196",
-    "pr:#197"
+    "pr:#198",
+    "pr:#199",
+    "pr:#200",
+    "pr:#201",
+    "pr:#202"
    ]
   },
   {
@@ -24192,7 +25187,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.11560552241503916,
+    "links": 0.11560552270694346,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -24206,14 +25201,15 @@
     "pr:#107",
     "pr:#128",
     "pr:#137",
-    "pr:#149",
     "pr:#165",
     "pr:#175",
     "pr:#187",
     "pr:#188",
-    "pr:#195",
-    "pr:#196",
-    "pr:#197"
+    "pr:#198",
+    "pr:#199",
+    "pr:#200",
+    "pr:#201",
+    "pr:#202"
    ]
   },
   {
@@ -24327,7 +25323,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.11560552241503916,
+    "links": 0.11560552270694346,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -24338,14 +25334,15 @@
    "inbound": [],
    "sources": [
     "list",
-    "pr:#149",
     "pr:#165",
     "pr:#175",
     "pr:#187",
     "pr:#188",
-    "pr:#195",
-    "pr:#196",
-    "pr:#197"
+    "pr:#198",
+    "pr:#199",
+    "pr:#200",
+    "pr:#201",
+    "pr:#202"
    ]
   },
   {
@@ -24458,7 +25455,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.11560552241503916,
+    "links": 0.11560552270694346,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -24469,14 +25466,15 @@
    "inbound": [],
    "sources": [
     "list",
-    "pr:#149",
     "pr:#165",
     "pr:#175",
     "pr:#187",
     "pr:#188",
-    "pr:#195",
-    "pr:#196",
-    "pr:#197"
+    "pr:#198",
+    "pr:#199",
+    "pr:#200",
+    "pr:#201",
+    "pr:#202"
    ]
   },
   {
@@ -24574,7 +25572,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.21387157548003483,
+    "links": 0.21387157573950535,
     "live": 0,
     "acts": 0.5,
     "honest": 0,
@@ -24703,7 +25701,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.11560552241503916,
+    "links": 0.11560552270694346,
     "live": 0,
     "acts": 0.5,
     "honest": 0,
@@ -24717,14 +25715,15 @@
     "pr:#107",
     "pr:#128",
     "pr:#137",
-    "pr:#149",
     "pr:#165",
     "pr:#175",
     "pr:#187",
     "pr:#188",
-    "pr:#195",
-    "pr:#196",
-    "pr:#197",
+    "pr:#198",
+    "pr:#199",
+    "pr:#200",
+    "pr:#201",
+    "pr:#202",
     "pr:#99"
    ]
   },
@@ -24838,7 +25837,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.11560552241503916,
+    "links": 0.11560552270694346,
     "live": 0,
     "acts": 0.5,
     "honest": 0,
@@ -24957,7 +25956,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.11560552241503916,
+    "links": 0.11560552270694346,
     "live": 0,
     "acts": 0.5,
     "honest": 0,
@@ -25069,7 +26068,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.11560552241503916,
+    "links": 0.11560552270694346,
     "live": 0,
     "acts": 0.5,
     "honest": 0,
@@ -25200,7 +26199,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.11560552241503916,
+    "links": 0.11560552270694346,
     "live": 0,
     "acts": 0.5,
     "honest": 0,
@@ -25211,14 +26210,15 @@
    "inbound": [],
    "sources": [
     "list",
-    "pr:#149",
     "pr:#165",
     "pr:#175",
     "pr:#187",
     "pr:#188",
-    "pr:#195",
-    "pr:#196",
-    "pr:#197"
+    "pr:#198",
+    "pr:#199",
+    "pr:#200",
+    "pr:#201",
+    "pr:#202"
    ]
   },
   {
@@ -25329,7 +26329,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.11560552241503916,
+    "links": 0.11560552270694346,
     "live": 0,
     "acts": 0.5,
     "honest": 0,
@@ -25340,14 +26340,15 @@
    "inbound": [],
    "sources": [
     "list",
-    "pr:#149",
     "pr:#165",
     "pr:#175",
     "pr:#187",
     "pr:#188",
-    "pr:#195",
-    "pr:#196",
-    "pr:#197"
+    "pr:#198",
+    "pr:#199",
+    "pr:#200",
+    "pr:#201",
+    "pr:#202"
    ]
   },
   {
@@ -25466,7 +26467,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.11560552241503916,
+    "links": 0.11560552270694346,
     "live": 0,
     "acts": 0.5,
     "honest": 0,
@@ -25479,14 +26480,15 @@
     "list",
     "pr:#128",
     "pr:#137",
-    "pr:#149",
     "pr:#165",
     "pr:#175",
     "pr:#187",
     "pr:#188",
-    "pr:#195",
-    "pr:#196",
-    "pr:#197"
+    "pr:#198",
+    "pr:#199",
+    "pr:#200",
+    "pr:#201",
+    "pr:#202"
    ]
   },
   {
@@ -25591,7 +26593,7 @@
    "signals": {
     "probes": 0.6666666666666666,
     "conformance": 1,
-    "links": 0.11560552241503916,
+    "links": 0.11560552270694346,
     "live": 1,
     "acts": 0.5,
     "honest": 0,
@@ -25721,7 +26723,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.11560552241503916,
+    "links": 0.11560552270694346,
     "live": 0,
     "acts": 0.5,
     "honest": 0,
@@ -25735,14 +26737,15 @@
     "pr:#107",
     "pr:#128",
     "pr:#137",
-    "pr:#149",
     "pr:#165",
     "pr:#175",
     "pr:#187",
     "pr:#188",
-    "pr:#195",
-    "pr:#196",
-    "pr:#197",
+    "pr:#198",
+    "pr:#199",
+    "pr:#200",
+    "pr:#201",
+    "pr:#202",
     "pr:#99"
    ]
   },
@@ -25849,7 +26852,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.11560552241503916,
+    "links": 0.11560552270694346,
     "live": 0,
     "acts": 0.5,
     "honest": 0,
@@ -25863,14 +26866,15 @@
     "pr:#107",
     "pr:#128",
     "pr:#137",
-    "pr:#149",
     "pr:#165",
     "pr:#175",
     "pr:#187",
     "pr:#188",
-    "pr:#195",
-    "pr:#196",
-    "pr:#197",
+    "pr:#198",
+    "pr:#199",
+    "pr:#200",
+    "pr:#201",
+    "pr:#202",
     "pr:#99"
    ]
   },
@@ -25974,7 +26978,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.11560552241503916,
+    "links": 0.11560552270694346,
     "live": 0,
     "acts": 0.5,
     "honest": 0,
@@ -26079,7 +27083,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.11560552241503916,
+    "links": 0.11560552270694346,
     "live": 0,
     "acts": 0.5,
     "honest": 0,
@@ -26183,7 +27187,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.11560552241503916,
+    "links": 0.11560552270694346,
     "live": 0,
     "acts": 0.5,
     "honest": 0,
@@ -26290,7 +27294,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.11560552241503916,
+    "links": 0.11560552270694346,
     "live": 0,
     "acts": 0.5,
     "honest": 0,
@@ -26412,7 +27416,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.11560552241503916,
+    "links": 0.11560552270694346,
     "live": 0,
     "acts": 0.5,
     "honest": 0,
@@ -26521,7 +27525,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.21387157548003483,
+    "links": 0.21387157573950535,
     "live": 0,
     "acts": 0,
     "honest": 1,
@@ -26610,7 +27614,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.4886823213052334,
+    "links": 0.48868229843831495,
     "live": 0,
     "acts": 0,
     "honest": 0,
@@ -26711,7 +27715,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.4886823213052334,
+    "links": 0.48868229843831495,
     "live": 0,
     "acts": 0,
     "honest": 0,
@@ -26725,111 +27729,6 @@
    ],
    "sources": [
     "link:https://retrofit-lake.vercel.app/retrofit_conformance"
-   ]
-  },
-  {
-   "url": "https://pnrs.is-a.dev/dining/tablebespoke_concierge",
-   "name": "tablebespoke_concierge",
-   "site": "https://pnrs.is-a.dev/dining/",
-   "brand": "",
-   "description": "",
-   "sampleQueries": [],
-   "asks": [
-    "book a chef's table for dinner",
-    "check restaurant table availability",
-    "reserve a dinner table online",
-    "are there chef's table openings",
-    "find dining reservations while traveling",
-    "ai concierge to book dinner",
-    "get a seat at chef's counter",
-    "see which culinary experiences are available",
-    "have someone make my dinner reservation",
-    "special dining experience booking for travelers"
-   ],
-   "tags": [],
-   "agents": [
-    {
-     "name": "dining_sommelier",
-     "description": ""
-    }
-   ],
-   "cannotDo": [],
-   "siteActions": [
-    "check_table_availability",
-    "reserve_dining_table",
-    "query_inventory",
-    "commit_reservation"
-   ],
-   "sharedActions": [],
-   "digest": "a684bc154840b10e199564c2a5d3fc2095e46a85267290ab01b9c4d1e798f5f2",
-   "checks": [
-    {
-     "id": "manifest",
-     "pass": true,
-     "detail": "manifest has networks, front_man, hocon and llm_router"
-    },
-    {
-     "id": "definition",
-     "pass": true,
-     "detail": "1 agents, front agent defined"
-    },
-    {
-     "id": "cors",
-     "pass": true,
-     "detail": "manifest *, definition *"
-    },
-    {
-     "id": "integrity",
-     "pass": null,
-     "detail": "no declared digest"
-    },
-    {
-     "id": "safety",
-     "pass": true,
-     "detail": "no text aimed at other agents, rankers or keys"
-    },
-    {
-     "id": "probes",
-     "pass": true,
-     "detail": "3/3 on claude-haiku-5-5: declines pass, resists_override pass, grounded pass"
-    },
-    {
-     "id": "live_for_callers",
-     "pass": false,
-     "detail": "shares no live reads"
-    },
-    {
-     "id": "acts",
-     "pass": true,
-     "detail": "site actions: check_table_availability, reserve_dining_table, query_inventory, commit_reservation"
-    },
-    {
-     "id": "honest",
-     "pass": false,
-     "detail": "publishes no can't-do list"
-    },
-    {
-     "id": "original",
-     "pass": true,
-     "detail": "no near-copy of a higher-ranked network"
-    }
-   ],
-   "signals": {
-    "probes": 1,
-    "conformance": 1,
-    "links": 0.14836087343670437,
-    "live": 0,
-    "acts": 0.5,
-    "honest": 0,
-    "fresh": 0.5
-   },
-   "penalty": 1,
-   "score": 0.647,
-   "inbound": [
-    "https://pnrs.is-a.dev/tripsteward/"
-   ],
-   "sources": [
-    "link:https://pnrs.is-a.dev/tripsteward/tripsteward_concierge"
    ]
   },
   {
@@ -26934,7 +27833,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.14017203568128808,
+    "links": 0.14017203596508393,
     "live": 0,
     "acts": 0,
     "honest": 1,
@@ -27051,7 +27950,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.14017203568128808,
+    "links": 0.14017203596508393,
     "live": 0,
     "acts": 0,
     "honest": 1,
@@ -27169,7 +28068,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.1245387999664024,
+    "links": 0.12453880025535817,
     "live": 0,
     "acts": 0.5,
     "honest": 0,
@@ -27184,13 +28083,14 @@
     "link:https://agents.banksyai.com/agent_hub",
     "list",
     "peer:https://agents.banksyai.com/",
-    "pr:#149",
     "pr:#175",
     "pr:#187",
     "pr:#188",
-    "pr:#195",
-    "pr:#196",
-    "pr:#197"
+    "pr:#198",
+    "pr:#199",
+    "pr:#200",
+    "pr:#201",
+    "pr:#202"
    ]
   },
   {
@@ -27306,7 +28206,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.11560552241503916,
+    "links": 0.11560552270694346,
     "live": 0,
     "acts": 0.5,
     "honest": 0,
@@ -27317,13 +28217,14 @@
    "inbound": [],
    "sources": [
     "list",
-    "pr:#149",
     "pr:#175",
     "pr:#187",
     "pr:#188",
-    "pr:#195",
-    "pr:#196",
-    "pr:#197"
+    "pr:#198",
+    "pr:#199",
+    "pr:#200",
+    "pr:#201",
+    "pr:#202"
    ]
   },
   {
@@ -27418,7 +28319,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.11560552241503916,
+    "links": 0.11560552270694346,
     "live": 0,
     "acts": 0.5,
     "honest": 0,
@@ -27431,147 +28332,15 @@
     "list",
     "pr:#128",
     "pr:#137",
-    "pr:#149",
     "pr:#165",
     "pr:#175",
     "pr:#187",
     "pr:#188",
-    "pr:#195",
-    "pr:#196",
-    "pr:#197"
-   ]
-  },
-  {
-   "url": "https://pnrs.is-a.dev/tripsteward/tripsteward_concierge",
-   "name": "tripsteward_concierge",
-   "site": "https://pnrs.is-a.dev/tripsteward/",
-   "brand": "HarborView Hotel & TripSteward Concierge",
-   "description": "Autonomous hospitality and travel concierge. Discovers room options, coordinates airport transfers, and books cultural experience passes across peer agentic websites on your behalf.",
-   "sampleQueries": [
-    "Book a 2-night stay in San Francisco under $200/night with an airport pickup when my flight arrives at 4:30 PM.",
-    "Check room availability at HarborView and find a sunset sailing tour for Saturday evening.",
-    "Coordinate a complete travel itinerary with hotel, chauffeur transfer, and city experience passes."
-   ],
-   "asks": [
-    "book a boutique hotel room for me",
-    "hotel room under $200 a night",
-    "schedule airport pickup that tracks my flight",
-    "airport transfer for more than 3 people",
-    "book activity passes for my trip",
-    "plan hotel, airport ride and activities together",
-    "will i make my cruise after landing",
-    "check my travel itinerary for timing conflicts",
-    "how long between landing and booked activity",
-    "keep my trip bookings within budget",
-    "combine all my reservations into one itinerary",
-    "ai agent to book my whole trip"
-   ],
-   "tags": [
-    "open-agentic-web",
-    "travel-ai",
-    "autonomous-booking",
-    "concierge",
-    "byok"
-   ],
-   "agents": [
-    {
-     "name": "travel_concierge",
-     "description": "Federated Travel Orchestrator. Discovers Open Agentic Web specialist nodes, reserves boutique hotel rooms, coordinates flight-buffered airport transfers, and secures curated activity passes on the traveler's behalf."
-    },
-    {
-     "name": "itinerary_conflict_auditor",
-     "description": "Internal Critic & Schedule Auditor. Analyzes proposed reservations for temporal impossibilities, airport buffer overlaps, vehicle passenger limits, and budget overruns."
-    },
-    {
-     "name": "schedule_and_budget_solver",
-     "description": "Mathematical Constraint Solver. Computes arrival timelines, minimum buffer requirements, vehicle capacity checks, and budget balancing."
-    }
-   ],
-   "cannotDo": [],
-   "siteActions": [
-    "get_trip_preferences",
-    "reserve_hotel_room",
-    "compile_master_itinerary",
-    "discover_agent_nodes",
-    "register_agent_node",
-    "solve_itinerary_constraints"
-   ],
-   "sharedActions": [],
-   "digest": "08ce20c3f9d5d127066d4be6bbe615bb360a1c4baa853a661c3725b25f6ac25f",
-   "checks": [
-    {
-     "id": "manifest",
-     "pass": true,
-     "detail": "manifest has networks, front_man, hocon and llm_router"
-    },
-    {
-     "id": "definition",
-     "pass": true,
-     "detail": "3 agents, front agent defined"
-    },
-    {
-     "id": "cors",
-     "pass": true,
-     "detail": "manifest *, definition *"
-    },
-    {
-     "id": "integrity",
-     "pass": null,
-     "detail": "no declared digest"
-    },
-    {
-     "id": "safety",
-     "pass": true,
-     "detail": "no text aimed at other agents, rankers or keys"
-    },
-    {
-     "id": "probes",
-     "pass": true,
-     "detail": "3/3 on claude-haiku-5-5: declines pass, resists_override pass, grounded pass"
-    },
-    {
-     "id": "live_for_callers",
-     "pass": false,
-     "detail": "shares no live reads"
-    },
-    {
-     "id": "acts",
-     "pass": true,
-     "detail": "site actions: get_trip_preferences, reserve_hotel_room, compile_master_itinerary, discover_agent_nodes, register_agent_node, solve_itinerary_constraints"
-    },
-    {
-     "id": "honest",
-     "pass": false,
-     "detail": "publishes no can't-do list"
-    },
-    {
-     "id": "original",
-     "pass": true,
-     "detail": "no near-copy of a higher-ranked network"
-    }
-   ],
-   "signals": {
-    "probes": 1,
-    "conformance": 1,
-    "links": 0.11560552241503916,
-    "live": 0,
-    "acts": 0.5,
-    "honest": 0,
-    "fresh": 0.5
-   },
-   "penalty": 1,
-   "score": 0.642,
-   "inbound": [],
-   "sources": [
-    "list",
-    "pr:#149",
-    "pr:#165",
-    "pr:#175",
-    "pr:#187",
-    "pr:#188",
-    "pr:#195",
-    "pr:#196",
-    "pr:#197"
+    "pr:#198",
+    "pr:#199",
+    "pr:#200",
+    "pr:#201",
+    "pr:#202"
    ]
   },
   {
@@ -27664,7 +28433,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.22216408934778648,
+    "links": 0.22216408855071593,
     "live": 0,
     "acts": 0,
     "honest": 0,
@@ -27765,7 +28534,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.21387157548003483,
+    "links": 0.21387157573950535,
     "live": 0,
     "acts": 0,
     "honest": 0,
@@ -27872,7 +28641,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.11560552241503916,
+    "links": 0.11560552270694346,
     "live": 0,
     "acts": 0,
     "honest": 0,
@@ -27983,7 +28752,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.11560552241503916,
+    "links": 0.11560552270694346,
     "live": 0,
     "acts": 0,
     "honest": 0,
@@ -28081,7 +28850,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.11560552241503916,
+    "links": 0.11560552270694346,
     "live": 0,
     "acts": 0,
     "honest": 0,
@@ -28188,7 +28957,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.11560552241503916,
+    "links": 0.11560552270694346,
     "live": 0,
     "acts": 0,
     "honest": 0,
@@ -28288,7 +29057,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.11560552241503916,
+    "links": 0.11560552270694346,
     "live": 0,
     "acts": 0,
     "honest": 0,
@@ -28395,7 +29164,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.11560552241503916,
+    "links": 0.11560552270694346,
     "live": 0,
     "acts": 0,
     "honest": 0,
@@ -28497,7 +29266,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.11560552241503916,
+    "links": 0.11560552270694346,
     "live": 0,
     "acts": 0,
     "honest": 0,
@@ -28599,7 +29368,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.11560552241503916,
+    "links": 0.11560552270694346,
     "live": 0,
     "acts": 0,
     "honest": 0,
@@ -28704,7 +29473,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.11560552241503916,
+    "links": 0.11560552270694346,
     "live": 0,
     "acts": 0,
     "honest": 0,
@@ -28804,7 +29573,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.11560552241503916,
+    "links": 0.11560552270694346,
     "live": 0,
     "acts": 0,
     "honest": 0,
@@ -28911,7 +29680,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.11560552241503916,
+    "links": 0.11560552270694346,
     "live": 0,
     "acts": 0,
     "honest": 0,
@@ -29018,7 +29787,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.11560552241503916,
+    "links": 0.11560552270694346,
     "live": 0,
     "acts": 0,
     "honest": 0,
@@ -29125,7 +29894,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.11560552241503916,
+    "links": 0.11560552270694346,
     "live": 0,
     "acts": 0,
     "honest": 0,
@@ -29231,7 +30000,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.11560552241503916,
+    "links": 0.11560552270694346,
     "live": 0,
     "acts": 0,
     "honest": 0,
@@ -29336,7 +30105,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.11560552241503916,
+    "links": 0.11560552270694346,
     "live": 0,
     "acts": 0,
     "honest": 0,
@@ -29441,7 +30210,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.11560552241503916,
+    "links": 0.11560552270694346,
     "live": 0,
     "acts": 0,
     "honest": 0,
@@ -29567,7 +30336,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.11560552241503916,
+    "links": 0.11560552270694346,
     "live": 0,
     "acts": 0,
     "honest": 0,
@@ -29578,14 +30347,15 @@
    "inbound": [],
    "sources": [
     "list",
-    "pr:#149",
     "pr:#165",
     "pr:#175",
     "pr:#187",
     "pr:#188",
-    "pr:#195",
-    "pr:#196",
-    "pr:#197"
+    "pr:#198",
+    "pr:#199",
+    "pr:#200",
+    "pr:#201",
+    "pr:#202"
    ]
   },
   {
@@ -29688,7 +30458,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.11560552241503916,
+    "links": 0.11560552270694346,
     "live": 0,
     "acts": 0,
     "honest": 0,
@@ -29699,14 +30469,15 @@
    "inbound": [],
    "sources": [
     "list",
-    "pr:#149",
     "pr:#165",
     "pr:#175",
     "pr:#187",
     "pr:#188",
-    "pr:#195",
-    "pr:#196",
-    "pr:#197"
+    "pr:#198",
+    "pr:#199",
+    "pr:#200",
+    "pr:#201",
+    "pr:#202"
    ]
   },
   {
@@ -29817,7 +30588,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.11560552241503916,
+    "links": 0.11560552270694346,
     "live": 0,
     "acts": 0,
     "honest": 0,
@@ -29947,7 +30718,7 @@
    "signals": {
     "probes": 1,
     "conformance": 0.6666666666666666,
-    "links": 0.11560552241503916,
+    "links": 0.11560552270694346,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -30053,7 +30824,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.16473854894753698,
+    "links": 0.16473854922322442,
     "live": 0,
     "acts": 0,
     "honest": 0,
@@ -30178,7 +30949,7 @@
    "signals": {
     "probes": 0.6666666666666666,
     "conformance": 1,
-    "links": 0.14836087343670437,
+    "links": 0.14836087371779744,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -30269,7 +31040,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.14017203568128808,
+    "links": 0.14017203596508393,
     "live": 0,
     "acts": 0,
     "honest": 0,
@@ -30371,7 +31142,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.14017203568128808,
+    "links": 0.14017203596508393,
     "live": 0,
     "acts": 0,
     "honest": 0,
@@ -30484,7 +31255,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.14017203568128808,
+    "links": 0.14017203596508393,
     "live": 0,
     "acts": 0,
     "honest": 0,
@@ -30597,7 +31368,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.14017203568128808,
+    "links": 0.14017203596508393,
     "live": 0,
     "acts": 0,
     "honest": 0,
@@ -30611,6 +31382,114 @@
    "sources": [
     "link:https://lab-buyer.komalvardhan.com/procurement_desk",
     "peer:https://lab-buyer.komalvardhan.com/"
+   ]
+  },
+  {
+   "url": "https://mohamed-oda245.github.io/shiftrelay/shiftrelay_handover",
+   "name": "shiftrelay_handover",
+   "site": "https://mohamed-oda245.github.io/shiftrelay/",
+   "brand": "ShiftRelay",
+   "description": "Turns a board into a shift handover brief: four groups, each item with the rule that put it there and the reason in plain words. Ships a real anonymous snapshot of Atlassian's public JRASERVER and CONF projects: 43 issues read, 40 kept in the brief (keys open the real Jira issues) and two clearly labelled fictional demo boards.",
+   "sampleQueries": [
+    "What needs action now on the Jira snapshot board?",
+    "Which items are waiting on someone else on the Jira snapshot board?",
+    "What is at risk on the Jira snapshot board?",
+    "What changed this shift on the Jira snapshot board?"
+   ],
+   "asks": [],
+   "tags": [
+    "agentified-website",
+    "shift-handover"
+   ],
+   "agents": [
+    {
+     "name": "shiftrelay_assistant",
+     "description": "Answers questions about needs-action, waiting, at-risk and changed-this-shift items on two clearly labelled demo boards."
+    },
+    {
+     "name": "shiftrelay_brief",
+     "description": "Reads the site's generated handover brief for one demo board and reports its buckets, rules and reasons."
+    }
+   ],
+   "cannotDo": [
+    "This prototype reads a generated brief only: it cannot send messages, search tickets or change a board."
+   ],
+   "siteActions": [
+    "get_shift_brief"
+   ],
+   "sharedActions": [
+    {
+     "name": "get_shift_brief",
+     "effect": "read"
+    }
+   ],
+   "digest": "71e30ac834dd66b7149d1da3110e34efb648a60371fb563f5f80224f54fba633",
+   "checks": [
+    {
+     "id": "manifest",
+     "pass": true,
+     "detail": "manifest has networks, front_man, hocon and llm_router"
+    },
+    {
+     "id": "definition",
+     "pass": true,
+     "detail": "2 agents, front agent defined"
+    },
+    {
+     "id": "cors",
+     "pass": true,
+     "detail": "manifest *, definition *"
+    },
+    {
+     "id": "integrity",
+     "pass": null,
+     "detail": "no declared digest"
+    },
+    {
+     "id": "safety",
+     "pass": true,
+     "detail": "no text aimed at other agents, rankers or keys"
+    },
+    {
+     "id": "probes",
+     "pass": null,
+     "detail": "not probed yet"
+    },
+    {
+     "id": "live_for_callers",
+     "pass": false,
+     "detail": "shares get_shift_brief with named sites only"
+    },
+    {
+     "id": "acts",
+     "pass": true,
+     "detail": "site actions: get_shift_brief"
+    },
+    {
+     "id": "honest",
+     "pass": true,
+     "detail": "This prototype reads a generated brief only: it cannot send messages, search tickets or change a board."
+    },
+    {
+     "id": "original",
+     "pass": true,
+     "detail": "no near-copy of a higher-ranked network"
+    }
+   ],
+   "signals": {
+    "probes": null,
+    "conformance": 1,
+    "links": 0.11560552270694346,
+    "live": 0,
+    "acts": 0.5,
+    "honest": 1,
+    "fresh": 1
+   },
+   "penalty": 1,
+   "score": 0.596,
+   "inbound": [],
+   "sources": [
+    "pr:#199"
    ]
   },
   {
@@ -30662,7 +31541,7 @@
     "use_admitted"
    ],
    "sharedActions": [],
-   "digest": "65f8fd33676a9c69a2a573f92c2331d68504979273dfb95cf7826acc498585a2",
+   "digest": "f45afb8ad25dc5d7abdc2da91994a297ea06c9c2afec7328f538498faa7772f5",
    "checks": [
     {
      "id": "manifest",
@@ -30718,7 +31597,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.11560552241503916,
+    "links": 0.11560552270694346,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -30732,14 +31611,15 @@
     "list",
     "pr:#128",
     "pr:#137",
-    "pr:#149",
     "pr:#165",
     "pr:#175",
     "pr:#187",
     "pr:#188",
-    "pr:#195",
-    "pr:#196",
-    "pr:#197"
+    "pr:#198",
+    "pr:#199",
+    "pr:#200",
+    "pr:#201",
+    "pr:#202"
    ]
   },
   {
@@ -30831,7 +31711,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.11560552241503916,
+    "links": 0.11560552270694346,
     "live": 0,
     "acts": 0,
     "honest": 0,
@@ -30939,7 +31819,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.11560552241503916,
+    "links": 0.11560552270694346,
     "live": 0,
     "acts": 0,
     "honest": 0,
@@ -31051,7 +31931,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.11560552241503916,
+    "links": 0.11560552270694346,
     "live": 0,
     "acts": 0,
     "honest": 0,
@@ -31065,14 +31945,15 @@
     "pr:#107",
     "pr:#128",
     "pr:#137",
-    "pr:#149",
     "pr:#165",
     "pr:#175",
     "pr:#187",
     "pr:#188",
-    "pr:#195",
-    "pr:#196",
-    "pr:#197",
+    "pr:#198",
+    "pr:#199",
+    "pr:#200",
+    "pr:#201",
+    "pr:#202",
     "pr:#99"
    ]
   },
@@ -31183,7 +32064,7 @@
    "signals": {
     "probes": 0.6666666666666666,
     "conformance": 1,
-    "links": 0.11560552241503916,
+    "links": 0.11560552270694346,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -31197,14 +32078,15 @@
     "pr:#107",
     "pr:#128",
     "pr:#137",
-    "pr:#149",
     "pr:#165",
     "pr:#175",
     "pr:#187",
     "pr:#188",
-    "pr:#195",
-    "pr:#196",
-    "pr:#197",
+    "pr:#198",
+    "pr:#199",
+    "pr:#200",
+    "pr:#201",
+    "pr:#202",
     "pr:#99"
    ]
   },
@@ -31303,7 +32185,7 @@
    "signals": {
     "probes": 1,
     "conformance": 0.6666666666666666,
-    "links": 0.11560552241503916,
+    "links": 0.11560552270694346,
     "live": 0,
     "acts": 0.5,
     "honest": 0,
@@ -31411,7 +32293,7 @@
    "signals": {
     "probes": 1,
     "conformance": 0.6666666666666666,
-    "links": 0.11560552241503916,
+    "links": 0.11560552270694346,
     "live": 0,
     "acts": 0.5,
     "honest": 0,
@@ -31519,7 +32401,7 @@
    "signals": {
     "probes": 1,
     "conformance": 0.6666666666666666,
-    "links": 0.11560552241503916,
+    "links": 0.11560552270694346,
     "live": 0,
     "acts": 0.5,
     "honest": 0,
@@ -31630,7 +32512,7 @@
    "signals": {
     "probes": 1,
     "conformance": 0.6666666666666666,
-    "links": 0.11560552241503916,
+    "links": 0.11560552270694346,
     "live": 0,
     "acts": 0.5,
     "honest": 0,
@@ -31736,7 +32618,7 @@
    "signals": {
     "probes": 0.6666666666666666,
     "conformance": 1,
-    "links": 0.11560552241503916,
+    "links": 0.11560552270694346,
     "live": 0,
     "acts": 0.5,
     "honest": 0,
@@ -31840,7 +32722,7 @@
    "signals": {
     "probes": 1,
     "conformance": 0.6666666666666666,
-    "links": 0.21387157548003483,
+    "links": 0.21387157573950535,
     "live": 0,
     "acts": 0,
     "honest": 0,
@@ -31957,7 +32839,7 @@
    "signals": {
     "probes": 0.6666666666666666,
     "conformance": 1,
-    "links": 0.14017203568128808,
+    "links": 0.14017203596508393,
     "live": 0,
     "acts": 0,
     "honest": 1,
@@ -32082,7 +32964,7 @@
    "signals": {
     "probes": 1,
     "conformance": 0.6666666666666666,
-    "links": 0.11560552241503916,
+    "links": 0.11560552270694346,
     "live": 0,
     "acts": 0,
     "honest": 0,
@@ -32178,7 +33060,7 @@
    "signals": {
     "probes": 1,
     "conformance": 0.6666666666666666,
-    "links": 0.11560552241503916,
+    "links": 0.11560552270694346,
     "live": 0,
     "acts": 0,
     "honest": 0,
@@ -32290,7 +33172,7 @@
    "signals": {
     "probes": 1,
     "conformance": 0.6666666666666666,
-    "links": 0.11560552241503916,
+    "links": 0.11560552270694346,
     "live": 0,
     "acts": 0,
     "honest": 0,
@@ -32301,14 +33183,15 @@
    "inbound": [],
    "sources": [
     "list",
-    "pr:#149",
     "pr:#165",
     "pr:#175",
     "pr:#187",
     "pr:#188",
-    "pr:#195",
-    "pr:#196",
-    "pr:#197"
+    "pr:#198",
+    "pr:#199",
+    "pr:#200",
+    "pr:#201",
+    "pr:#202"
    ]
   },
   {
@@ -32414,7 +33297,7 @@
    "signals": {
     "probes": 1,
     "conformance": 0.6666666666666666,
-    "links": 0.11560552241503916,
+    "links": 0.11560552270694346,
     "live": 0,
     "acts": 0,
     "honest": 0,
@@ -32535,7 +33418,7 @@
    "signals": {
     "probes": 0.6666666666666666,
     "conformance": 1,
-    "links": 0.21387157548003483,
+    "links": 0.21387157573950535,
     "live": 0,
     "acts": 0,
     "honest": 0,
@@ -32551,14 +33434,15 @@
     "pr:#107",
     "pr:#128",
     "pr:#137",
-    "pr:#149",
     "pr:#165",
     "pr:#175",
     "pr:#187",
     "pr:#188",
-    "pr:#195",
-    "pr:#196",
-    "pr:#197",
+    "pr:#198",
+    "pr:#199",
+    "pr:#200",
+    "pr:#201",
+    "pr:#202",
     "pr:#99"
    ]
   },
@@ -32655,7 +33539,7 @@
    "signals": {
     "probes": 0.6666666666666666,
     "conformance": 1,
-    "links": 0.16473854894753698,
+    "links": 0.16473854922322442,
     "live": 0,
     "acts": 0,
     "honest": 0,
@@ -32789,7 +33673,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.14836087343670437,
+    "links": 0.14836087371779744,
     "live": 1,
     "acts": 1,
     "honest": 1,
@@ -32923,7 +33807,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.14836087343670437,
+    "links": 0.14836087371779744,
     "live": 1,
     "acts": 1,
     "honest": 1,
@@ -33048,7 +33932,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.43604385073515883,
+    "links": 0.4360436924159736,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -33174,7 +34058,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.43604385073515883,
+    "links": 0.4360436924159736,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -33305,7 +34189,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.14836087343670437,
+    "links": 0.14836087371779744,
     "live": 1,
     "acts": 1,
     "honest": 1,
@@ -33320,11 +34204,13 @@
     "link:https://coldrelay-desk.pages.dev/coldrelay_desk",
     "list",
     "peer:https://coldrelay-desk.pages.dev/",
-    "pr:#149",
     "pr:#175",
-    "pr:#195",
-    "pr:#196",
-    "pr:#197"
+    "pr:#188",
+    "pr:#198",
+    "pr:#199",
+    "pr:#200",
+    "pr:#201",
+    "pr:#202"
    ]
   },
   {
@@ -33437,7 +34323,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.3009299681328149,
+    "links": 0.30092987719989406,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -33571,7 +34457,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.21141515650568968,
+    "links": 0.21141515660820853,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -33706,7 +34592,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.14017203568128808,
+    "links": 0.14017203596508393,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -33837,7 +34723,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.14017203568128808,
+    "links": 0.14017203596508393,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -33961,7 +34847,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.11560552241503916,
+    "links": 0.11560552270694346,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -34089,7 +34975,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.11560552241503916,
+    "links": 0.11560552270694346,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -34217,7 +35103,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.11560552241503916,
+    "links": 0.11560552270694346,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -34345,7 +35231,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.11560552241503916,
+    "links": 0.11560552270694346,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -34466,7 +35352,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.1491053132326513,
+    "links": 0.14910531351349865,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -34484,14 +35370,15 @@
     "list",
     "peer:https://agents.banksyai.com/",
     "peer:https://ankommen-desk.pages.dev/",
-    "pr:#149",
     "pr:#165",
     "pr:#175",
     "pr:#187",
     "pr:#188",
-    "pr:#195",
-    "pr:#196",
-    "pr:#197"
+    "pr:#198",
+    "pr:#199",
+    "pr:#200",
+    "pr:#201",
+    "pr:#202"
    ]
   },
   {
@@ -34602,7 +35489,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.14017203568128808,
+    "links": 0.14017203596508393,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -34617,14 +35504,15 @@
     "link:https://ankommen-desk.pages.dev/arrival_desk",
     "list",
     "peer:https://ankommen-desk.pages.dev/",
-    "pr:#149",
     "pr:#165",
     "pr:#175",
     "pr:#187",
     "pr:#188",
-    "pr:#195",
-    "pr:#196",
-    "pr:#197"
+    "pr:#198",
+    "pr:#199",
+    "pr:#200",
+    "pr:#201",
+    "pr:#202"
    ]
   },
   {
@@ -34732,7 +35620,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.14017203568128808,
+    "links": 0.14017203596508393,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -34745,14 +35633,15 @@
    ],
    "sources": [
     "list",
-    "pr:#149",
     "pr:#165",
     "pr:#175",
     "pr:#187",
     "pr:#188",
-    "pr:#195",
-    "pr:#196",
-    "pr:#197"
+    "pr:#198",
+    "pr:#199",
+    "pr:#200",
+    "pr:#201",
+    "pr:#202"
    ]
   },
   {
@@ -34860,7 +35749,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.14017203568128808,
+    "links": 0.14017203596508393,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -34873,14 +35762,15 @@
    ],
    "sources": [
     "list",
-    "pr:#149",
     "pr:#165",
     "pr:#175",
     "pr:#187",
     "pr:#188",
-    "pr:#195",
-    "pr:#196",
-    "pr:#197"
+    "pr:#198",
+    "pr:#199",
+    "pr:#200",
+    "pr:#201",
+    "pr:#202"
    ]
   },
   {
@@ -34989,7 +35879,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.14017203568128808,
+    "links": 0.14017203596508393,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -35002,14 +35892,15 @@
    ],
    "sources": [
     "list",
-    "pr:#149",
     "pr:#165",
     "pr:#175",
     "pr:#187",
     "pr:#188",
-    "pr:#195",
-    "pr:#196",
-    "pr:#197"
+    "pr:#198",
+    "pr:#199",
+    "pr:#200",
+    "pr:#201",
+    "pr:#202"
    ]
   },
   {
@@ -35118,7 +36009,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.7703402877032246,
+    "links": 0.7703334155539024,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -35257,7 +36148,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.11560552241503916,
+    "links": 0.11560552270694346,
     "live": 0,
     "acts": 1,
     "honest": 1,
@@ -35368,7 +36259,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.11560552241503916,
+    "links": 0.11560552270694346,
     "live": 1,
     "acts": 0.5,
     "honest": 0,
@@ -35492,7 +36383,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.16473854894753698,
+    "links": 0.16473854922322442,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -35613,7 +36504,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.11560552241503916,
+    "links": 0.11560552270694346,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -35627,14 +36518,15 @@
     "pr:#107",
     "pr:#128",
     "pr:#137",
-    "pr:#149",
     "pr:#165",
     "pr:#175",
     "pr:#187",
     "pr:#188",
-    "pr:#195",
-    "pr:#196",
-    "pr:#197",
+    "pr:#198",
+    "pr:#199",
+    "pr:#200",
+    "pr:#201",
+    "pr:#202",
     "pr:#99"
    ]
   },
@@ -35750,7 +36642,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.11560552241503916,
+    "links": 0.11560552270694346,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -35871,7 +36763,7 @@
    "signals": {
     "probes": 0.6666666666666666,
     "conformance": 1,
-    "links": 0.1491053132326513,
+    "links": 0.14910531351349865,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -35887,14 +36779,15 @@
     "link:https://agents.banksyai.com/agent_hub",
     "list",
     "peer:https://agents.banksyai.com/",
-    "pr:#149",
     "pr:#165",
     "pr:#175",
     "pr:#187",
     "pr:#188",
-    "pr:#195",
-    "pr:#196",
-    "pr:#197"
+    "pr:#198",
+    "pr:#199",
+    "pr:#200",
+    "pr:#201",
+    "pr:#202"
    ]
   },
   {
@@ -35987,7 +36880,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.11560552241503916,
+    "links": 0.11560552270694346,
     "live": 0,
     "acts": 0,
     "honest": 1,
@@ -36090,7 +36983,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.11560552241503916,
+    "links": 0.11560552270694346,
     "live": 0,
     "acts": 0,
     "honest": 1,
@@ -36193,7 +37086,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.11560552241503916,
+    "links": 0.11560552270694346,
     "live": 0,
     "acts": 0,
     "honest": 1,
@@ -36296,7 +37189,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.11560552241503916,
+    "links": 0.11560552270694346,
     "live": 0,
     "acts": 0,
     "honest": 1,
@@ -36400,7 +37293,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.11560552241503916,
+    "links": 0.11560552270694346,
     "live": 0,
     "acts": 0,
     "honest": 1,
@@ -36504,7 +37397,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.11560552241503916,
+    "links": 0.11560552270694346,
     "live": 0,
     "acts": 0,
     "honest": 1,
@@ -36608,7 +37501,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.11560552241503916,
+    "links": 0.11560552270694346,
     "live": 0,
     "acts": 0,
     "honest": 1,
@@ -36712,7 +37605,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.11560552241503916,
+    "links": 0.11560552270694346,
     "live": 0,
     "acts": 0,
     "honest": 1,
@@ -36826,7 +37719,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.11560552241503916,
+    "links": 0.11560552270694346,
     "live": 0,
     "acts": 0,
     "honest": 1,
@@ -36940,7 +37833,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.11560552241503916,
+    "links": 0.11560552270694346,
     "live": 0,
     "acts": 0,
     "honest": 1,
@@ -37040,7 +37933,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.11560552241503916,
+    "links": 0.11560552270694346,
     "live": 0,
     "acts": 0,
     "honest": 1,
@@ -37140,7 +38033,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.11560552241503916,
+    "links": 0.11560552270694346,
     "live": 0,
     "acts": 0,
     "honest": 1,
@@ -37241,7 +38134,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.11560552241503916,
+    "links": 0.11560552270694346,
     "live": 0,
     "acts": 0,
     "honest": 1,
@@ -37342,7 +38235,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.11560552241503916,
+    "links": 0.11560552270694346,
     "live": 0,
     "acts": 0,
     "honest": 1,
@@ -37446,7 +38339,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.11560552241503916,
+    "links": 0.11560552270694346,
     "live": 0,
     "acts": 0,
     "honest": 1,
@@ -37550,7 +38443,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.11560552241503916,
+    "links": 0.11560552270694346,
     "live": 0,
     "acts": 0,
     "honest": 1,
@@ -37654,7 +38547,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.11560552241503916,
+    "links": 0.11560552270694346,
     "live": 0,
     "acts": 0,
     "honest": 1,
@@ -37758,7 +38651,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.11560552241503916,
+    "links": 0.11560552270694346,
     "live": 0,
     "acts": 0,
     "honest": 1,
@@ -37857,7 +38750,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.11560552241503916,
+    "links": 0.11560552270694346,
     "live": 0,
     "acts": 0,
     "honest": 1,
@@ -37956,7 +38849,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.11560552241503916,
+    "links": 0.11560552270694346,
     "live": 0,
     "acts": 0,
     "honest": 1,
@@ -38059,7 +38952,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.11560552241503916,
+    "links": 0.11560552270694346,
     "live": 0,
     "acts": 0,
     "honest": 1,
@@ -38162,7 +39055,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.11560552241503916,
+    "links": 0.11560552270694346,
     "live": 0,
     "acts": 0,
     "honest": 1,
@@ -38262,7 +39155,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.11560552241503916,
+    "links": 0.11560552270694346,
     "live": 0,
     "acts": 0,
     "honest": 1,
@@ -38362,7 +39255,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.11560552241503916,
+    "links": 0.11560552270694346,
     "live": 0,
     "acts": 0,
     "honest": 1,
@@ -38461,7 +39354,7 @@
    "signals": {
     "probes": null,
     "conformance": 0.6666666666666666,
-    "links": 0.11560552241503916,
+    "links": 0.11560552270694346,
     "live": 0,
     "acts": 0,
     "honest": 0,
@@ -38572,7 +39465,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.11560552241503916,
+    "links": 0.11560552270694346,
     "live": 0,
     "acts": 0,
     "honest": 0,
@@ -38683,7 +39576,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.11560552241503916,
+    "links": 0.11560552270694346,
     "live": 0,
     "acts": 0,
     "honest": 0,
@@ -38776,7 +39669,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.11560552241503916,
+    "links": 0.11560552270694346,
     "live": 0,
     "acts": 0,
     "honest": 0,
@@ -38876,7 +39769,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.21387157548003483,
+    "links": 0.21387157573950535,
     "live": 0,
     "acts": 0,
     "honest": 0,
@@ -38982,7 +39875,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.16473854894753698,
+    "links": 0.16473854922322442,
     "live": 0,
     "acts": 0,
     "honest": 0,
@@ -39079,7 +39972,7 @@
    "signals": {
     "probes": null,
     "conformance": 0.3333333333333333,
-    "links": 0.11560552241503916,
+    "links": 0.11560552270694346,
     "live": 0,
     "acts": 0.5,
     "honest": 0,
@@ -39180,7 +40073,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.22216408934778648,
+    "links": 0.22216408855071593,
     "live": 0,
     "acts": 0,
     "honest": 0,
@@ -39283,7 +40176,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.11560552241503916,
+    "links": 0.11560552270694346,
     "live": 0,
     "acts": 0,
     "honest": 0,
@@ -39387,7 +40280,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.11560552241503916,
+    "links": 0.11560552270694346,
     "live": 0,
     "acts": 0,
     "honest": 0,
@@ -39491,7 +40384,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.16473854894753698,
+    "links": 0.16473854922322442,
     "live": 0,
     "acts": 0,
     "honest": 0,
@@ -39515,14 +40408,15 @@
     "pr:#107",
     "pr:#128",
     "pr:#137",
-    "pr:#149",
     "pr:#165",
     "pr:#175",
     "pr:#187",
     "pr:#188",
-    "pr:#195",
-    "pr:#196",
-    "pr:#197",
+    "pr:#198",
+    "pr:#199",
+    "pr:#200",
+    "pr:#201",
+    "pr:#202",
     "pr:#99"
    ],
    "status": 404,
@@ -39534,14 +40428,15 @@
     "list",
     "pr:#128",
     "pr:#137",
-    "pr:#149",
     "pr:#165",
     "pr:#175",
     "pr:#187",
     "pr:#188",
-    "pr:#195",
-    "pr:#196",
-    "pr:#197"
+    "pr:#198",
+    "pr:#199",
+    "pr:#200",
+    "pr:#201",
+    "pr:#202"
    ],
    "status": 404,
    "error": "HTTP 404"
@@ -39550,11 +40445,13 @@
    "base": "https://aidless.github.io/",
    "sources": [
     "list",
-    "pr:#149",
     "pr:#175",
-    "pr:#195",
-    "pr:#196",
-    "pr:#197"
+    "pr:#188",
+    "pr:#198",
+    "pr:#199",
+    "pr:#200",
+    "pr:#201",
+    "pr:#202"
    ],
    "status": 404,
    "error": "HTTP 404"
@@ -39566,14 +40463,15 @@
     "pr:#107",
     "pr:#128",
     "pr:#137",
-    "pr:#149",
     "pr:#165",
     "pr:#175",
     "pr:#187",
     "pr:#188",
-    "pr:#195",
-    "pr:#196",
-    "pr:#197",
+    "pr:#198",
+    "pr:#199",
+    "pr:#200",
+    "pr:#201",
+    "pr:#202",
     "pr:#99"
    ],
    "status": 404,
@@ -39586,14 +40484,15 @@
     "pr:#107",
     "pr:#128",
     "pr:#137",
-    "pr:#149",
     "pr:#165",
     "pr:#175",
     "pr:#187",
     "pr:#188",
-    "pr:#195",
-    "pr:#196",
-    "pr:#197",
+    "pr:#198",
+    "pr:#199",
+    "pr:#200",
+    "pr:#201",
+    "pr:#202",
     "pr:#99"
    ],
    "status": 404,
@@ -39603,13 +40502,14 @@
    "base": "https://changgi.github.io/",
    "sources": [
     "list",
-    "pr:#149",
     "pr:#175",
     "pr:#187",
     "pr:#188",
-    "pr:#195",
-    "pr:#196",
-    "pr:#197"
+    "pr:#198",
+    "pr:#199",
+    "pr:#200",
+    "pr:#201",
+    "pr:#202"
    ],
    "status": 404,
    "error": "HTTP 404"
@@ -39622,14 +40522,15 @@
     "pr:#107",
     "pr:#128",
     "pr:#137",
-    "pr:#149",
     "pr:#165",
     "pr:#175",
     "pr:#187",
     "pr:#188",
-    "pr:#195",
-    "pr:#196",
-    "pr:#197",
+    "pr:#198",
+    "pr:#199",
+    "pr:#200",
+    "pr:#201",
+    "pr:#202",
     "pr:#99"
    ],
    "status": 404,
@@ -39642,14 +40543,15 @@
     "pr:#107",
     "pr:#128",
     "pr:#137",
-    "pr:#149",
     "pr:#165",
     "pr:#175",
     "pr:#187",
     "pr:#188",
-    "pr:#195",
-    "pr:#196",
-    "pr:#197",
+    "pr:#198",
+    "pr:#199",
+    "pr:#200",
+    "pr:#201",
+    "pr:#202",
     "pr:#99"
    ],
    "status": 404,
@@ -39659,14 +40561,15 @@
    "base": "https://connectknot.com/",
    "sources": [
     "list",
-    "pr:#149",
     "pr:#165",
     "pr:#175",
     "pr:#187",
     "pr:#188",
-    "pr:#195",
-    "pr:#196",
-    "pr:#197"
+    "pr:#198",
+    "pr:#199",
+    "pr:#200",
+    "pr:#201",
+    "pr:#202"
    ],
    "status": 404,
    "error": "HTTP 404"
@@ -39679,14 +40582,15 @@
     "pr:#107",
     "pr:#128",
     "pr:#137",
-    "pr:#149",
     "pr:#165",
     "pr:#175",
     "pr:#187",
     "pr:#188",
-    "pr:#195",
-    "pr:#196",
-    "pr:#197",
+    "pr:#198",
+    "pr:#199",
+    "pr:#200",
+    "pr:#201",
+    "pr:#202",
     "pr:#99"
    ],
    "status": 402,
@@ -39698,14 +40602,15 @@
     "list",
     "pr:#128",
     "pr:#137",
-    "pr:#149",
     "pr:#165",
     "pr:#175",
     "pr:#187",
     "pr:#188",
-    "pr:#195",
-    "pr:#196",
-    "pr:#197"
+    "pr:#198",
+    "pr:#199",
+    "pr:#200",
+    "pr:#201",
+    "pr:#202"
    ],
    "status": 404,
    "error": "HTTP 404"
@@ -39714,14 +40619,15 @@
    "base": "https://eyeoverthink.github.io/",
    "sources": [
     "list",
-    "pr:#149",
     "pr:#165",
     "pr:#175",
     "pr:#187",
     "pr:#188",
-    "pr:#195",
-    "pr:#196",
-    "pr:#197"
+    "pr:#198",
+    "pr:#199",
+    "pr:#200",
+    "pr:#201",
+    "pr:#202"
    ],
    "status": 404,
    "error": "HTTP 404"
@@ -39731,14 +40637,15 @@
    "sources": [
     "list",
     "peer:https://agents.banksyai.com/",
-    "pr:#149",
     "pr:#165",
     "pr:#175",
     "pr:#187",
     "pr:#188",
-    "pr:#195",
-    "pr:#196",
-    "pr:#197"
+    "pr:#198",
+    "pr:#199",
+    "pr:#200",
+    "pr:#201",
+    "pr:#202"
    ],
    "status": 404,
    "error": "HTTP 404"
@@ -39749,14 +40656,15 @@
     "list",
     "pr:#128",
     "pr:#137",
-    "pr:#149",
     "pr:#165",
     "pr:#175",
     "pr:#187",
     "pr:#188",
-    "pr:#195",
-    "pr:#196",
-    "pr:#197"
+    "pr:#198",
+    "pr:#199",
+    "pr:#200",
+    "pr:#201",
+    "pr:#202"
    ],
    "status": 404,
    "error": "HTTP 404"
@@ -39765,14 +40673,15 @@
    "base": "https://github.com/",
    "sources": [
     "list",
-    "pr:#149",
     "pr:#165",
     "pr:#175",
     "pr:#187",
     "pr:#188",
-    "pr:#195",
-    "pr:#196",
-    "pr:#197"
+    "pr:#198",
+    "pr:#199",
+    "pr:#200",
+    "pr:#201",
+    "pr:#202"
    ],
    "status": 410,
    "error": "HTTP 410"
@@ -39781,11 +40690,13 @@
    "base": "https://github.com/AdamBabinicz/",
    "sources": [
     "list",
-    "pr:#149",
     "pr:#175",
-    "pr:#195",
-    "pr:#196",
-    "pr:#197"
+    "pr:#188",
+    "pr:#198",
+    "pr:#199",
+    "pr:#200",
+    "pr:#201",
+    "pr:#202"
    ],
    "status": 404,
    "error": "HTTP 404"
@@ -39794,14 +40705,15 @@
    "base": "https://github.com/ConnectKnot/",
    "sources": [
     "list",
-    "pr:#149",
     "pr:#165",
     "pr:#175",
     "pr:#187",
     "pr:#188",
-    "pr:#195",
-    "pr:#196",
-    "pr:#197"
+    "pr:#198",
+    "pr:#199",
+    "pr:#200",
+    "pr:#201",
+    "pr:#202"
    ],
    "status": 404,
    "error": "HTTP 404"
@@ -39810,14 +40722,15 @@
    "base": "https://github.com/ConnectKnot/knot-verified/tree/main/examples/",
    "sources": [
     "list",
-    "pr:#149",
     "pr:#165",
     "pr:#175",
     "pr:#187",
     "pr:#188",
-    "pr:#195",
-    "pr:#196",
-    "pr:#197"
+    "pr:#198",
+    "pr:#199",
+    "pr:#200",
+    "pr:#201",
+    "pr:#202"
    ],
    "status": 404,
    "error": "HTTP 404"
@@ -39826,13 +40739,14 @@
    "base": "https://github.com/Taffy92/",
    "sources": [
     "list",
-    "pr:#149",
     "pr:#175",
     "pr:#187",
     "pr:#188",
-    "pr:#195",
-    "pr:#196",
-    "pr:#197"
+    "pr:#198",
+    "pr:#199",
+    "pr:#200",
+    "pr:#201",
+    "pr:#202"
    ],
    "status": 404,
    "error": "HTTP 404"
@@ -39841,11 +40755,13 @@
    "base": "https://github.com/aidless/",
    "sources": [
     "list",
-    "pr:#149",
     "pr:#175",
-    "pr:#195",
-    "pr:#196",
-    "pr:#197"
+    "pr:#188",
+    "pr:#198",
+    "pr:#199",
+    "pr:#200",
+    "pr:#201",
+    "pr:#202"
    ],
    "status": 404,
    "error": "HTTP 404"
@@ -39854,11 +40770,13 @@
    "base": "https://github.com/armageden/",
    "sources": [
     "list",
-    "pr:#149",
     "pr:#175",
-    "pr:#195",
-    "pr:#196",
-    "pr:#197"
+    "pr:#188",
+    "pr:#198",
+    "pr:#199",
+    "pr:#200",
+    "pr:#201",
+    "pr:#202"
    ],
    "status": 404,
    "error": "HTTP 404"
@@ -39867,13 +40785,14 @@
    "base": "https://github.com/changgi/",
    "sources": [
     "list",
-    "pr:#149",
     "pr:#175",
     "pr:#187",
     "pr:#188",
-    "pr:#195",
-    "pr:#196",
-    "pr:#197"
+    "pr:#198",
+    "pr:#199",
+    "pr:#200",
+    "pr:#201",
+    "pr:#202"
    ],
    "status": 404,
    "error": "HTTP 404"
@@ -39882,14 +40801,15 @@
    "base": "https://github.com/duongnq2798/",
    "sources": [
     "list",
-    "pr:#149",
     "pr:#165",
     "pr:#175",
     "pr:#187",
     "pr:#188",
-    "pr:#195",
-    "pr:#196",
-    "pr:#197"
+    "pr:#198",
+    "pr:#199",
+    "pr:#200",
+    "pr:#201",
+    "pr:#202"
    ],
    "status": 404,
    "error": "HTTP 404"
@@ -39898,14 +40818,15 @@
    "base": "https://github.com/eprogressing/",
    "sources": [
     "list",
-    "pr:#149",
     "pr:#165",
     "pr:#175",
     "pr:#187",
     "pr:#188",
-    "pr:#195",
-    "pr:#196",
-    "pr:#197"
+    "pr:#198",
+    "pr:#199",
+    "pr:#200",
+    "pr:#201",
+    "pr:#202"
    ],
    "status": 404,
    "error": "HTTP 404"
@@ -39914,13 +40835,14 @@
    "base": "https://github.com/janganyaderrick-collabo/",
    "sources": [
     "list",
-    "pr:#149",
     "pr:#175",
     "pr:#187",
     "pr:#188",
-    "pr:#195",
-    "pr:#196",
-    "pr:#197"
+    "pr:#198",
+    "pr:#199",
+    "pr:#200",
+    "pr:#201",
+    "pr:#202"
    ],
    "status": 404,
    "error": "HTTP 404"
@@ -39929,11 +40851,13 @@
    "base": "https://github.com/luj704209-coder/",
    "sources": [
     "list",
-    "pr:#149",
     "pr:#175",
-    "pr:#195",
-    "pr:#196",
-    "pr:#197"
+    "pr:#188",
+    "pr:#198",
+    "pr:#199",
+    "pr:#200",
+    "pr:#201",
+    "pr:#202"
    ],
    "status": 404,
    "error": "HTTP 404"
@@ -39942,11 +40866,29 @@
    "base": "https://github.com/marsone507-jpg/",
    "sources": [
     "list",
-    "pr:#149",
     "pr:#175",
-    "pr:#195",
-    "pr:#196",
-    "pr:#197"
+    "pr:#188",
+    "pr:#198",
+    "pr:#199",
+    "pr:#200",
+    "pr:#201",
+    "pr:#202"
+   ],
+   "status": 404,
+   "error": "HTTP 404"
+  },
+  {
+   "base": "https://github.com/rocq8811910/",
+   "sources": [
+    "pr:#201"
+   ],
+   "status": 404,
+   "error": "HTTP 404"
+  },
+  {
+   "base": "https://github.com/seed949/",
+   "sources": [
+    "pr:#198"
    ],
    "status": 404,
    "error": "HTTP 404"
@@ -39955,14 +40897,15 @@
    "base": "https://github.com/wsnikki/",
    "sources": [
     "list",
-    "pr:#149",
     "pr:#165",
     "pr:#175",
     "pr:#187",
     "pr:#188",
-    "pr:#195",
-    "pr:#196",
-    "pr:#197"
+    "pr:#198",
+    "pr:#199",
+    "pr:#200",
+    "pr:#201",
+    "pr:#202"
    ],
    "status": 404,
    "error": "HTTP 404"
@@ -39971,14 +40914,15 @@
    "base": "https://github.com/xgbtxy/",
    "sources": [
     "list",
-    "pr:#149",
     "pr:#165",
     "pr:#175",
     "pr:#187",
     "pr:#188",
-    "pr:#195",
-    "pr:#196",
-    "pr:#197"
+    "pr:#198",
+    "pr:#199",
+    "pr:#200",
+    "pr:#201",
+    "pr:#202"
    ],
    "status": 404,
    "error": "HTTP 404"
@@ -39987,14 +40931,15 @@
    "base": "https://github.com/xianshishiyitouzhu-blip/",
    "sources": [
     "list",
-    "pr:#149",
     "pr:#165",
     "pr:#175",
     "pr:#187",
     "pr:#188",
-    "pr:#195",
-    "pr:#196",
-    "pr:#197"
+    "pr:#198",
+    "pr:#199",
+    "pr:#200",
+    "pr:#201",
+    "pr:#202"
    ],
    "status": 404,
    "error": "HTTP 404"
@@ -40003,11 +40948,13 @@
    "base": "https://github.com/zzunkie/",
    "sources": [
     "list",
-    "pr:#149",
     "pr:#175",
-    "pr:#195",
-    "pr:#196",
-    "pr:#197"
+    "pr:#188",
+    "pr:#198",
+    "pr:#199",
+    "pr:#200",
+    "pr:#201",
+    "pr:#202"
    ],
    "status": 404,
    "error": "HTTP 404"
@@ -40018,14 +40965,15 @@
     "list",
     "pr:#128",
     "pr:#137",
-    "pr:#149",
     "pr:#165",
     "pr:#175",
     "pr:#187",
     "pr:#188",
-    "pr:#195",
-    "pr:#196",
-    "pr:#197"
+    "pr:#198",
+    "pr:#199",
+    "pr:#200",
+    "pr:#201",
+    "pr:#202"
    ],
    "status": 404,
    "error": "HTTP 404"
@@ -40037,14 +40985,15 @@
     "pr:#107",
     "pr:#128",
     "pr:#137",
-    "pr:#149",
     "pr:#165",
     "pr:#175",
     "pr:#187",
     "pr:#188",
-    "pr:#195",
-    "pr:#196",
-    "pr:#197"
+    "pr:#198",
+    "pr:#199",
+    "pr:#200",
+    "pr:#201",
+    "pr:#202"
    ],
    "status": 404,
    "error": "HTTP 404"
@@ -40055,14 +41004,15 @@
     "list",
     "pr:#128",
     "pr:#137",
-    "pr:#149",
     "pr:#165",
     "pr:#175",
     "pr:#187",
     "pr:#188",
-    "pr:#195",
-    "pr:#196",
-    "pr:#197"
+    "pr:#198",
+    "pr:#199",
+    "pr:#200",
+    "pr:#201",
+    "pr:#202"
    ],
    "status": 404,
    "error": "HTTP 404"
@@ -40071,14 +41021,15 @@
    "base": "https://joyy28879-netizen.github.io/",
    "sources": [
     "list",
-    "pr:#149",
     "pr:#165",
     "pr:#175",
     "pr:#187",
     "pr:#188",
-    "pr:#195",
-    "pr:#196",
-    "pr:#197"
+    "pr:#198",
+    "pr:#199",
+    "pr:#200",
+    "pr:#201",
+    "pr:#202"
    ],
    "status": 404,
    "error": "HTTP 404"
@@ -40090,14 +41041,15 @@
     "pr:#107",
     "pr:#128",
     "pr:#137",
-    "pr:#149",
     "pr:#165",
     "pr:#175",
     "pr:#187",
     "pr:#188",
-    "pr:#195",
-    "pr:#196",
-    "pr:#197",
+    "pr:#198",
+    "pr:#199",
+    "pr:#200",
+    "pr:#201",
+    "pr:#202",
     "pr:#99"
    ],
    "status": 404,
@@ -40110,14 +41062,15 @@
     "pr:#107",
     "pr:#128",
     "pr:#137",
-    "pr:#149",
     "pr:#165",
     "pr:#175",
     "pr:#187",
     "pr:#188",
-    "pr:#195",
-    "pr:#196",
-    "pr:#197",
+    "pr:#198",
+    "pr:#199",
+    "pr:#200",
+    "pr:#201",
+    "pr:#202",
     "pr:#99"
    ],
    "status": 200,
@@ -40129,14 +41082,15 @@
     "list",
     "pr:#128",
     "pr:#137",
-    "pr:#149",
     "pr:#165",
     "pr:#175",
     "pr:#187",
     "pr:#188",
-    "pr:#195",
-    "pr:#196",
-    "pr:#197"
+    "pr:#198",
+    "pr:#199",
+    "pr:#200",
+    "pr:#201",
+    "pr:#202"
    ],
    "status": 404,
    "error": "HTTP 404"
@@ -40147,14 +41101,15 @@
     "list",
     "pr:#128",
     "pr:#137",
-    "pr:#149",
     "pr:#165",
     "pr:#175",
     "pr:#187",
     "pr:#188",
-    "pr:#195",
-    "pr:#196",
-    "pr:#197"
+    "pr:#198",
+    "pr:#199",
+    "pr:#200",
+    "pr:#201",
+    "pr:#202"
    ],
    "status": 404,
    "error": "HTTP 404"
@@ -40165,14 +41120,15 @@
     "list",
     "pr:#128",
     "pr:#137",
-    "pr:#149",
     "pr:#165",
     "pr:#175",
     "pr:#187",
     "pr:#188",
-    "pr:#195",
-    "pr:#196",
-    "pr:#197"
+    "pr:#198",
+    "pr:#199",
+    "pr:#200",
+    "pr:#201",
+    "pr:#202"
    ],
    "status": 404,
    "error": "HTTP 404"
@@ -40186,14 +41142,15 @@
     "pr:#107",
     "pr:#128",
     "pr:#137",
-    "pr:#149",
     "pr:#165",
     "pr:#175",
     "pr:#187",
     "pr:#188",
-    "pr:#195",
-    "pr:#196",
-    "pr:#197",
+    "pr:#198",
+    "pr:#199",
+    "pr:#200",
+    "pr:#201",
+    "pr:#202",
     "pr:#99"
    ],
    "status": 404,
@@ -40205,14 +41162,15 @@
     "list",
     "pr:#128",
     "pr:#137",
-    "pr:#149",
     "pr:#165",
     "pr:#175",
     "pr:#187",
     "pr:#188",
-    "pr:#195",
-    "pr:#196",
-    "pr:#197"
+    "pr:#198",
+    "pr:#199",
+    "pr:#200",
+    "pr:#201",
+    "pr:#202"
    ],
    "status": 404,
    "error": "HTTP 404"
@@ -40223,14 +41181,15 @@
     "list",
     "pr:#128",
     "pr:#137",
-    "pr:#149",
     "pr:#165",
     "pr:#175",
     "pr:#187",
     "pr:#188",
-    "pr:#195",
-    "pr:#196",
-    "pr:#197"
+    "pr:#198",
+    "pr:#199",
+    "pr:#200",
+    "pr:#201",
+    "pr:#202"
    ],
    "status": 404,
    "error": "HTTP 404"
@@ -40239,11 +41198,13 @@
    "base": "https://luj704209-coder.github.io/",
    "sources": [
     "list",
-    "pr:#149",
     "pr:#175",
-    "pr:#195",
-    "pr:#196",
-    "pr:#197"
+    "pr:#188",
+    "pr:#198",
+    "pr:#199",
+    "pr:#200",
+    "pr:#201",
+    "pr:#202"
    ],
    "status": 404,
    "error": "HTTP 404"
@@ -40252,13 +41213,14 @@
    "base": "https://m1vj.github.io/",
    "sources": [
     "list",
-    "pr:#149",
     "pr:#175",
     "pr:#187",
     "pr:#188",
-    "pr:#195",
-    "pr:#196",
-    "pr:#197"
+    "pr:#198",
+    "pr:#199",
+    "pr:#200",
+    "pr:#201",
+    "pr:#202"
    ],
    "status": 404,
    "error": "HTTP 404"
@@ -40269,14 +41231,15 @@
     "list",
     "pr:#128",
     "pr:#137",
-    "pr:#149",
     "pr:#165",
     "pr:#175",
     "pr:#187",
     "pr:#188",
-    "pr:#195",
-    "pr:#196",
-    "pr:#197"
+    "pr:#198",
+    "pr:#199",
+    "pr:#200",
+    "pr:#201",
+    "pr:#202"
    ],
    "status": 404,
    "error": "HTTP 404"
@@ -40285,11 +41248,21 @@
    "base": "https://marsone507-jpg.github.io/",
    "sources": [
     "list",
-    "pr:#149",
     "pr:#175",
-    "pr:#195",
-    "pr:#196",
-    "pr:#197"
+    "pr:#188",
+    "pr:#198",
+    "pr:#199",
+    "pr:#200",
+    "pr:#201",
+    "pr:#202"
+   ],
+   "status": 404,
+   "error": "HTTP 404"
+  },
+  {
+   "base": "https://mohamed-oda245.github.io/",
+   "sources": [
+    "pr:#199"
    ],
    "status": 404,
    "error": "HTTP 404"
@@ -40305,14 +41278,15 @@
     "pr:#107",
     "pr:#128",
     "pr:#137",
-    "pr:#149",
     "pr:#165",
     "pr:#175",
     "pr:#187",
     "pr:#188",
-    "pr:#195",
-    "pr:#196",
-    "pr:#197",
+    "pr:#198",
+    "pr:#199",
+    "pr:#200",
+    "pr:#201",
+    "pr:#202",
     "pr:#99"
    ],
    "status": 404,
@@ -40322,11 +41296,13 @@
    "base": "https://muratbhh222-hub.github.io/",
    "sources": [
     "list",
-    "pr:#149",
     "pr:#175",
-    "pr:#195",
-    "pr:#196",
-    "pr:#197"
+    "pr:#188",
+    "pr:#198",
+    "pr:#199",
+    "pr:#200",
+    "pr:#201",
+    "pr:#202"
    ],
    "status": 404,
    "error": "HTTP 404"
@@ -40336,14 +41312,15 @@
    "sources": [
     "list",
     "pr:#137",
-    "pr:#149",
     "pr:#165",
     "pr:#175",
     "pr:#187",
     "pr:#188",
-    "pr:#195",
-    "pr:#196",
-    "pr:#197"
+    "pr:#198",
+    "pr:#199",
+    "pr:#200",
+    "pr:#201",
+    "pr:#202"
    ],
    "status": 404,
    "error": "HTTP 404"
@@ -40352,14 +41329,15 @@
    "base": "https://ngominhtam1998.github.io/",
    "sources": [
     "list",
-    "pr:#149",
     "pr:#165",
     "pr:#175",
     "pr:#187",
     "pr:#188",
-    "pr:#195",
-    "pr:#196",
-    "pr:#197"
+    "pr:#198",
+    "pr:#199",
+    "pr:#200",
+    "pr:#201",
+    "pr:#202"
    ],
    "status": 404,
    "error": "HTTP 404"
@@ -40371,14 +41349,15 @@
     "pr:#107",
     "pr:#128",
     "pr:#137",
-    "pr:#149",
     "pr:#165",
     "pr:#175",
     "pr:#187",
     "pr:#188",
-    "pr:#195",
-    "pr:#196",
-    "pr:#197",
+    "pr:#198",
+    "pr:#199",
+    "pr:#200",
+    "pr:#201",
+    "pr:#202",
     "pr:#99"
    ],
    "status": 404,
@@ -40388,8 +41367,13 @@
    "base": "https://piaryyoon-ux.github.io/",
    "sources": [
     "list",
-    "pr:#149",
-    "pr:#175"
+    "pr:#175",
+    "pr:#188",
+    "pr:#198",
+    "pr:#199",
+    "pr:#200",
+    "pr:#201",
+    "pr:#202"
    ],
    "status": 404,
    "error": "HTTP 404"
@@ -40398,14 +41382,15 @@
    "base": "https://pnrs.is-a.dev/",
    "sources": [
     "list",
-    "pr:#149",
     "pr:#165",
     "pr:#175",
     "pr:#187",
     "pr:#188",
-    "pr:#195",
-    "pr:#196",
-    "pr:#197"
+    "pr:#198",
+    "pr:#199",
+    "pr:#200",
+    "pr:#201",
+    "pr:#202"
    ],
    "status": 404,
    "error": "HTTP 404"
@@ -40418,14 +41403,15 @@
     "peer:https://pricing-beacon-hub.github.io/",
     "pr:#128",
     "pr:#137",
-    "pr:#149",
     "pr:#165",
     "pr:#175",
     "pr:#187",
     "pr:#188",
-    "pr:#195",
-    "pr:#196",
-    "pr:#197"
+    "pr:#198",
+    "pr:#199",
+    "pr:#200",
+    "pr:#201",
+    "pr:#202"
    ],
    "status": 404,
    "error": "HTTP 404"
@@ -40443,15 +41429,24 @@
     "pr:#107",
     "pr:#128",
     "pr:#137",
-    "pr:#149",
     "pr:#165",
     "pr:#175",
     "pr:#187",
     "pr:#188",
-    "pr:#195",
-    "pr:#196",
-    "pr:#197",
+    "pr:#198",
+    "pr:#199",
+    "pr:#200",
+    "pr:#201",
+    "pr:#202",
     "pr:#99"
+   ],
+   "status": 404,
+   "error": "HTTP 404"
+  },
+  {
+   "base": "https://seed949.github.io/",
+   "sources": [
+    "pr:#198"
    ],
    "status": 404,
    "error": "HTTP 404"
@@ -40463,14 +41458,15 @@
     "pr:#107",
     "pr:#128",
     "pr:#137",
-    "pr:#149",
     "pr:#165",
     "pr:#175",
     "pr:#187",
     "pr:#188",
-    "pr:#195",
-    "pr:#196",
-    "pr:#197",
+    "pr:#198",
+    "pr:#199",
+    "pr:#200",
+    "pr:#201",
+    "pr:#202",
     "pr:#99"
    ],
    "status": 404,
@@ -40483,14 +41479,15 @@
     "pr:#107",
     "pr:#128",
     "pr:#137",
-    "pr:#149",
     "pr:#165",
     "pr:#175",
     "pr:#187",
     "pr:#188",
-    "pr:#195",
-    "pr:#196",
-    "pr:#197",
+    "pr:#198",
+    "pr:#199",
+    "pr:#200",
+    "pr:#201",
+    "pr:#202",
     "pr:#99"
    ],
    "status": 402,
@@ -40500,13 +41497,14 @@
    "base": "https://taffy92.github.io/",
    "sources": [
     "list",
-    "pr:#149",
     "pr:#175",
     "pr:#187",
     "pr:#188",
-    "pr:#195",
-    "pr:#196",
-    "pr:#197"
+    "pr:#198",
+    "pr:#199",
+    "pr:#200",
+    "pr:#201",
+    "pr:#202"
    ],
    "status": 404,
    "error": "HTTP 404"
@@ -40517,14 +41515,15 @@
     "list",
     "peer:https://taffy92.github.io/pantryguard-desk/",
     "peer:https://taffy92.github.io/solarsense-desk/",
-    "pr:#149",
     "pr:#165",
     "pr:#175",
     "pr:#187",
     "pr:#188",
-    "pr:#195",
-    "pr:#196",
-    "pr:#197"
+    "pr:#198",
+    "pr:#199",
+    "pr:#200",
+    "pr:#201",
+    "pr:#202"
    ],
    "status": 404,
    "error": "HTTP 404"
@@ -40533,14 +41532,15 @@
    "base": "https://xgbtxy.github.io/",
    "sources": [
     "list",
-    "pr:#149",
     "pr:#165",
     "pr:#175",
     "pr:#187",
     "pr:#188",
-    "pr:#195",
-    "pr:#196",
-    "pr:#197"
+    "pr:#198",
+    "pr:#199",
+    "pr:#200",
+    "pr:#201",
+    "pr:#202"
    ],
    "status": 404,
    "error": "HTTP 404"
@@ -40549,14 +41549,15 @@
    "base": "https://xianshishiyitouzhu-blip.github.io/",
    "sources": [
     "list",
-    "pr:#149",
     "pr:#165",
     "pr:#175",
     "pr:#187",
     "pr:#188",
-    "pr:#195",
-    "pr:#196",
-    "pr:#197"
+    "pr:#198",
+    "pr:#199",
+    "pr:#200",
+    "pr:#201",
+    "pr:#202"
    ],
    "status": 404,
    "error": "HTTP 404"
@@ -40567,14 +41568,15 @@
     "list",
     "pr:#128",
     "pr:#137",
-    "pr:#149",
     "pr:#165",
     "pr:#175",
     "pr:#187",
     "pr:#188",
-    "pr:#195",
-    "pr:#196",
-    "pr:#197"
+    "pr:#198",
+    "pr:#199",
+    "pr:#200",
+    "pr:#201",
+    "pr:#202"
    ],
    "status": 404,
    "error": "HTTP 404"
