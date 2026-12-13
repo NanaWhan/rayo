@@ -2,9 +2,93 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://akshit9162.github.io/rayo/feeds/all.xml</id>
   <title>Rayo: changes on the open agentic web</title>
-  <updated>2026-12-12T00:00:00Z</updated>
+  <updated>2026-12-13T00:00:00Z</updated>
   <link rel="self" href="https://akshit9162.github.io/rayo/feeds/all.xml"/>
   <link href="https://akshit9162.github.io/rayo/"/>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/all.xml#2026-12-13-added-https://agentcontract-judge-79059d8.pages.dev/probe</id>
+    <title>Added to Rayo: https://agentcontract-judge-79059d8.pages.dev</title>
+    <updated>2026-12-13T00:00:00Z</updated>
+    <link href="https://agentcontract-judge-79059d8.pages.dev/probe"/>
+    <summary>probe, ranked 271 of 324</summary>
+  </entry>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/all.xml#2026-12-13-added-https://agentcontract-orchid-79059d8.pages.dev/baseline/store</id>
+    <title>Added to Rayo: https://agentcontract-orchid-79059d8.pages.dev</title>
+    <updated>2026-12-13T00:00:00Z</updated>
+    <link href="https://agentcontract-orchid-79059d8.pages.dev/baseline/store"/>
+    <summary>store, ranked 262 of 324</summary>
+  </entry>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/all.xml#2026-12-13-dropped-https://aura-agentic-web.vercel.app/aura-core</id>
+    <title>Dropped from Rayo: https://aura-agentic-web.vercel.app</title>
+    <updated>2026-12-13T00:00:00Z</updated>
+    <link href="https://aura-agentic-web.vercel.app/aura-core"/>
+    <summary>the crawl could not read https://aura-agentic-web.vercel.app/agent-manifest.json: HTTP 404</summary>
+  </entry>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/all.xml#2026-12-13-added-https://demo-lender-oaw.vercel.app/demo_lender</id>
+    <title>Added to Rayo: https://demo-lender-oaw.vercel.app</title>
+    <updated>2026-12-13T00:00:00Z</updated>
+    <link href="https://demo-lender-oaw.vercel.app/demo_lender"/>
+    <summary>demo_lender, ranked 115 of 324</summary>
+  </entry>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/all.xml#2026-12-13-added-https://momo-proof-oaw.vercel.app/momo_proof</id>
+    <title>Added to Rayo: https://momo-proof-oaw.vercel.app</title>
+    <updated>2026-12-13T00:00:00Z</updated>
+    <link href="https://momo-proof-oaw.vercel.app/momo_proof"/>
+    <summary>momo_proof, ranked 190 of 324</summary>
+  </entry>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/all.xml#2026-12-13-added-https://openweb-trust-hub-493778987621.us-central1.run.app/openweb_trust_hub</id>
+    <title>Added to Rayo: https://openweb-trust-hub-493778987621.us-central1.run.app</title>
+    <updated>2026-12-13T00:00:00Z</updated>
+    <link href="https://openweb-trust-hub-493778987621.us-central1.run.app/openweb_trust_hub"/>
+    <summary>openweb_trust_hub, ranked 176 of 324</summary>
+  </entry>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/all.xml#2026-12-13-added-https://saffron-table-demo-87x.pages.dev/saffron_table</id>
+    <title>Added to Rayo: https://saffron-table-demo-87x.pages.dev</title>
+    <updated>2026-12-13T00:00:00Z</updated>
+    <link href="https://saffron-table-demo-87x.pages.dev/saffron_table"/>
+    <summary>saffron_table, ranked 105 of 324</summary>
+  </entry>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/all.xml#2026-12-13-added-https://steward-home.pages.dev/steward</id>
+    <title>Added to Rayo: https://steward-home.pages.dev</title>
+    <updated>2026-12-13T00:00:00Z</updated>
+    <link href="https://steward-home.pages.dev/steward"/>
+    <summary>steward, ranked 177 of 324</summary>
+  </entry>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/all.xml#2026-12-13-added-https://trido.vercel.app/trido_classroom</id>
+    <title>Added to Rayo: https://trido.vercel.app</title>
+    <updated>2026-12-13T00:00:00Z</updated>
+    <link href="https://trido.vercel.app/trido_classroom"/>
+    <summary>trido_classroom, ranked 140 of 324</summary>
+  </entry>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/all.xml#2026-12-13-added-https://vipulgote1999.github.io/rera-saathi/peer/clause_desk</id>
+    <title>Added to Rayo: https://vipulgote1999.github.io</title>
+    <updated>2026-12-13T00:00:00Z</updated>
+    <link href="https://vipulgote1999.github.io/rera-saathi/peer/clause_desk"/>
+    <summary>clause_desk, ranked 132 of 324</summary>
+  </entry>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/all.xml#2026-12-13-added-https://vipulgote1999.github.io/rera-saathi/rera_saathi</id>
+    <title>Added to Rayo: https://vipulgote1999.github.io</title>
+    <updated>2026-12-13T00:00:00Z</updated>
+    <link href="https://vipulgote1999.github.io/rera-saathi/rera_saathi"/>
+    <summary>rera_saathi, ranked 141 of 324</summary>
+  </entry>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/all.xml#2026-12-13-added-https://webinstudio-plugins.github.io/webin-agentic-web-hub/webin_intel_hub</id>
+    <title>Added to Rayo: https://webinstudio-plugins.github.io</title>
+    <updated>2026-12-13T00:00:00Z</updated>
+    <link href="https://webinstudio-plugins.github.io/webin-agentic-web-hub/webin_intel_hub"/>
+    <summary>webin_intel_hub, ranked 142 of 324</summary>
+  </entry>
   <entry>
     <id>https://akshit9162.github.io/rayo/feeds/all.xml#2026-12-12-added-https://jeonse-guard.pages.dev/jeonse_guard</id>
     <title>Added to Rayo: https://jeonse-guard.pages.dev</title>
