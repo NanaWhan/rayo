@@ -978,6 +978,31 @@
     "https://nordic-biovault.pages.dev/"
    ],
    "comment": "https://github.com/cognizant-ai-labs/agentic-web/pull/185#issuecomment-7632548165"
+  },
+  {
+   "to": "pr#210",
+   "date": "2026-12-13",
+   "sites": [
+    "https://demo-lender-oaw.vercel.app/",
+    "https://momo-proof-oaw.vercel.app/"
+   ],
+   "comment": "https://github.com/cognizant-ai-labs/agentic-web/pull/210#issuecomment-7677285595"
+  },
+  {
+   "to": "mohamed-oda245/shiftrelay",
+   "date": "2026-12-13",
+   "sites": [
+    "https://mohamed-oda245.github.io/shiftrelay/"
+   ],
+   "issue": "https://github.com/mohamed-oda245/shiftrelay/issues/1"
+  },
+  {
+   "to": "pr#209",
+   "date": "2026-12-13",
+   "sites": [
+    "https://agentcontract-judge-79059d8.pages.dev/"
+   ],
+   "comment": "https://github.com/cognizant-ai-labs/agentic-web/pull/209#issuecomment-7677296095"
   }
  ]
 }
